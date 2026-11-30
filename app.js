@@ -225,82 +225,166 @@
   }
 
   /* ---------- PÁGINA DO EMPREENDIMENTO ---------- */
+  const CATS = [
+    { id: "lazer", label: "Lazer" },
+    { id: "vista", label: "Vista" },
+    { id: "fachada", label: "Fachada" },
+    { id: "apto", label: "Apartamento" }
+  ];
+  function catDe(legenda) {
+    const l = legenda.toLowerCase();
+    if (/apartamento|sala|quarto|suíte|decorad|studio|garden com|terraço da cobertura|cobertura com|coberturas lineares|varanda/.test(l)) return "apto";
+    if (/fachada|acesso|torre|lobby|pórtico/.test(l)) return "fachada";
+    if (/vista|aérea|aerea|parque|golf|península|bairro|lagoa|área preservada/.test(l)) return "vista";
+    return "lazer";
+  }
+
   function renderEmp(e) {
     document.title = e.nome + " " + e.assinatura;
-    const faixas = [...new Set(e.unidades.map((u) => (faixaDe(u.preco) || {}).label))];
+    const t = e.tema || { escuro: "#0D2A30", acento: "#E9A23B" };
+    const p = e.pitch || {};
     const maps = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.endereco);
+    const fotos = [{ src: e.capa, legenda: e.nome + " " + e.assinatura }].concat(e.galeria.filter((g) => g.src !== e.capa))
+      .map((g) => ({ ...g, cat: catDe(g.legenda) }));
+    const catsUsadas = CATS.filter((c) => fotos.some((f) => f.cat === c.id));
+    const tipos = [...new Set(e.unidades.map((u) => tipoLabel(u.tipo)))].join(", ");
+
     app.innerHTML = `
-      <section class="cover">
-        <img src="${esc(e.capa)}" alt="${esc(e.nome + " " + e.assinatura)}">
-        <div class="cover-txt"><div class="wrap">
-          <span class="eyebrow">${esc(e.bairro)}</span>
-          <h1>${esc(e.nome)} <span style="font-weight:500">${esc(e.assinatura)}</span></h1>
-          <p>${esc(e.chamada)}</p>
-        </div></div>
-      </section>
-      <div class="wrap crumbs"><a href="#inicio">← Voltar para a busca</a></div>
-      <div class="wrap detail">
-        <div class="detail-main">
-          <section class="section">
-            <div class="tags">${e.destaques.map((d) => `<span class="tag">${esc(d)}</span>`).join("")}</div>
-            <p style="max-width:68ch">${esc(e.descricao)}</p>
-            <div><button class="btn btn-wa" type="button" data-lead="${e.slug}">${ICON.wa} Quero saber mais pelo WhatsApp</button></div>
-          </section>
-
-          <section class="section" id="precos">
-            <span class="eyebrow">Plantas e faixa de preço</span>
-            <h2>De ${brl(minPreco(e))} a ${brl(maxPreco(e))}</h2>
-            <div class="table-scroll"><table>
-              <thead><tr><th>Tipologia</th><th>Área privativa</th><th>A partir de</th><th></th></tr></thead>
-              <tbody>${e.unidades.map((u) => `
-                <tr><td><b>${esc(u.nome)}</b></td><td>${esc(u.area)}</td><td class="num">${brl(u.preco)}</td>
-                <td style="text-align:right"><button class="linkish" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)}">Receber tabela</button></td></tr>`).join("")}
-              </tbody></table></div>
-            <p class="note">Faixas: ${faixas.map(esc).join(" · ")}. Valores de referência, sujeitos a disponibilidade e alteração.</p>
-          </section>
-
-          <section class="section">
-            <span class="eyebrow">Lazer</span>
-            <h2>${e.lazer.length} itens de lazer</h2>
-            <ul class="lazer">${e.lazer.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
-          </section>
-
-          <section class="section">
-            <span class="eyebrow">Galeria</span>
-            <div class="gallery">${e.galeria.map((g) => `<figure><img src="${esc(g.src)}" alt="${esc(g.legenda)}" loading="lazy"><figcaption>${esc(g.legenda)}</figcaption></figure>`).join("")}</div>
-          </section>
-
-          <section class="section">
-            <span class="eyebrow">Localização</span>
-            <div class="where">
-              <div style="display:grid;gap:10px;align-content:start">
-                <h3>Endereço</h3>
-                <p>${esc(e.endereco)}</p>
-                <div><a class="btn btn-ghost" href="${maps}" target="_blank" rel="noopener">${ICON.pin} Abrir no Google Maps</a></div>
-              </div>
-              <div style="display:grid;gap:10px;align-content:start">
-                <h3>Perto de tudo</h3>
-                <ul>${e.proximidades.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>
-              </div>
+      <div class="emp" style="--e-dark:${t.escuro};--e-acc:${t.acento};--e-cor:${e.cor}">
+      <section class="e-hero">
+        <img class="e-hero-img" src="${esc(e.capa)}" alt="" fetchpriority="high">
+        <div class="wrap e-hero-in">
+          <a class="e-back" href="#inicio">← Todos os lançamentos</a>
+          <span class="e-eyebrow">${esc(e.bairro)}</span>
+          <h1>${esc(e.nome)} <span>${esc(e.assinatura)}</span></h1>
+          <p class="e-claim">${esc(p.titulo || e.chamada)}</p>
+          <div class="e-hero-row">
+            <div class="e-price"><small>Unidades a partir de</small><b>${brl(minPreco(e))}</b><small>${esc(tipos)}</small></div>
+            <div class="e-hero-cta">
+              <button class="btn e-btn-acc" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela e plantas</button>
+              <button class="btn btn-wa" type="button" data-lead="${e.slug}">${ICON.wa} WhatsApp</button>
             </div>
-          </section>
+          </div>
+          ${p.escassez ? `<p class="e-scarcity"><span class="dot"></span>${esc(p.escassez)}</p>` : ""}
         </div>
+      </section>
 
-        <aside class="side" aria-label="Contato">
-          <span class="eyebrow">${esc(e.nome)} ${esc(e.assinatura)}</span>
-          <div><div class="small">Unidades a partir de</div><div class="price-big">${brl(minPreco(e))}</div></div>
-          <ul class="facts">
-            <li><span class="muted">Tipologias</span><span>${esc([...new Set(e.unidades.map((u) => tipoLabel(u.tipo)))].join(", "))}</span></li>
-            <li><span class="muted">Áreas</span><span>${esc(e.unidades[0].area.split(" a ")[0])} a ${esc(e.unidades[e.unidades.length - 1].area.split(" a ").pop())}</span></li>
-            <li><span class="muted">Realização</span><span>${esc(e.incorporadora)}</span></li>
-          </ul>
-          <button class="btn btn-wa btn-block" type="button" data-lead="${e.slug}">${ICON.wa} Falar no WhatsApp</button>
-          <button class="btn btn-ghost btn-block" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela de preços</button>
-        </aside>
+      <section class="wrap e-section">
+        <div class="e-head">
+          <span class="e-kicker">Por que morar aqui</span>
+          <h2>${esc(e.chamada)}</h2>
+        </div>
+        <div class="e-wants">${(p.desejos || []).map((d) => `<article class="e-want"><h3>${esc(d.t)}</h3><p>${esc(d.d)}</p></article>`).join("")}</div>
+      </section>
+
+      <section class="e-gallery-band">
+        <div class="wrap e-section">
+          <div class="e-head e-head-row">
+            <div><span class="e-kicker e-kicker-light">Galeria</span><h2>Conheça cada espaço</h2></div>
+            <div class="e-chips" role="tablist" aria-label="Filtrar fotos">
+              <button type="button" class="e-chip" data-cat="" aria-pressed="true">Todas</button>
+              ${catsUsadas.map((c) => `<button type="button" class="e-chip" data-cat="${c.id}" aria-pressed="false">${c.label}</button>`).join("")}
+            </div>
+          </div>
+          <div class="carousel" id="carousel">
+            <div class="c-track" id="cTrack"></div>
+            <button class="c-nav c-prev" type="button" aria-label="Foto anterior">‹</button>
+            <button class="c-nav c-next" type="button" aria-label="Próxima foto">›</button>
+          </div>
+          <div class="c-bar"><span id="cCap"></span><span id="cCount" class="c-count"></span></div>
+          <div class="c-thumbs" id="cThumbs"></div>
+          <p class="e-note-light">Imagens ilustrativas.</p>
+        </div>
+      </section>
+
+      <section class="wrap e-section" id="precos">
+        <div class="e-head">
+          <span class="e-kicker">Plantas e valores</span>
+          <h2>De ${brl(minPreco(e))} a ${brl(maxPreco(e))}</h2>
+        </div>
+        <div class="e-plans">${e.unidades.map((u) => `
+          <article class="e-plan">
+            <span class="e-plan-type">${esc(tipoLabel(u.tipo))}</span>
+            <h3>${esc(u.nome)}</h3>
+            <p class="muted">${esc(u.area)}</p>
+            <p class="e-plan-price"><small>a partir de</small> ${brl(u.preco)}</p>
+            <button class="btn e-btn-dark btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)}">Quero esta planta</button>
+          </article>`).join("")}
+        </div>
+        ${p.urgencia ? `<div class="e-urgency"><div><b>Atenção</b><p>${esc(p.urgencia)}</p></div><button class="btn e-btn-dark" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Garantir condição atual</button></div>` : ""}
+        <p class="note">Valores de referência, sujeitos a disponibilidade e alteração sem aviso.</p>
+      </section>
+
+      <section class="wrap e-section">
+        <div class="e-head">
+          <span class="e-kicker">Lazer</span>
+          <h2>${e.lazer.length} espaços para viver o condomínio</h2>
+        </div>
+        <ul class="e-lazer">${e.lazer.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
+      </section>
+
+      <section class="wrap e-section">
+        <div class="e-loc">
+          <div class="e-loc-txt">
+            <span class="e-kicker">Localização</span>
+            <h2>${esc(e.bairro.split(" · ")[0])}</h2>
+            <p>${esc(p.local || "")}</p>
+            <p class="e-addr">${ICON.pin}<span>${esc(e.endereco)}</span></p>
+            <a class="btn btn-ghost" href="${maps}" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          </div>
+          <ul class="e-near">${e.proximidades.map((x) => {
+            const m = x.match(/^(.*?)\s+[–-]\s+(\d+\s*min)$/);
+            return m ? `<li><span>${esc(m[1])}</span><b>${esc(m[2])}</b></li>` : `<li><span>${esc(x)}</span></li>`;
+          }).join("")}</ul>
+        </div>
+      </section>
+
+      <section class="e-final">
+        <div class="wrap e-final-in">
+          <span class="e-kicker e-kicker-light">Não fique de fora</span>
+          <h2>${esc(p.fomo || "Fale com um consultor e garanta a sua unidade.")}</h2>
+          <div class="e-hero-cta">
+            <button class="btn e-btn-acc" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela e plantas</button>
+            <button class="btn btn-wa" type="button" data-lead="${e.slug}">${ICON.wa} Falar no WhatsApp</button>
+          </div>
+          <p class="e-final-small">Realização: ${esc(e.incorporadora)}</p>
+        </div>
+      </section>
       </div>
       <div class="mobile-cta"><button class="btn btn-wa btn-block" type="button" data-lead="${e.slug}">${ICON.wa} Falar no WhatsApp</button></div>`;
     document.body.classList.add("has-mobile-cta");
     bindLeadButtons();
+    setupCarousel(fotos);
+  }
+
+  function setupCarousel(all) {
+    let list = all, i = 0, timer = null;
+    const track = $("#cTrack"), thumbs = $("#cThumbs");
+    const draw = () => {
+      track.innerHTML = list.map((f, k) => `<figure class="c-slide${k === 0 ? " on" : ""}"><img src="${esc(f.src)}" alt="${esc(f.legenda)}" ${k > 1 ? 'loading="lazy"' : ""}></figure>`).join("");
+      thumbs.innerHTML = list.map((f, k) => `<button type="button" class="c-thumb" data-k="${k}" aria-label="${esc(f.legenda)}"><img src="${esc(f.src)}" alt="" loading="lazy"></button>`).join("");
+      thumbs.querySelectorAll(".c-thumb").forEach((b) => b.onclick = () => { go(+b.dataset.k); stop(); });
+      go(0);
+    };
+    const go = (k) => {
+      i = (k + list.length) % list.length;
+      track.querySelectorAll(".c-slide").forEach((s, n) => s.classList.toggle("on", n === i));
+      thumbs.querySelectorAll(".c-thumb").forEach((b, n) => b.setAttribute("aria-current", n === i));
+      const cur = thumbs.querySelector(`[data-k="${i}"]`); if (cur) thumbs.scrollTo({ left: cur.offsetLeft - thumbs.clientWidth / 2 + cur.clientWidth / 2, behavior: "smooth" });
+      $("#cCap").textContent = list[i].legenda; $("#cCount").textContent = (i + 1) + " / " + list.length;
+    };
+    const stop = () => { clearInterval(timer); timer = null; };
+    $(".c-prev").onclick = () => { go(i - 1); stop(); };
+    $(".c-next").onclick = () => { go(i + 1); stop(); };
+    let x0 = null;
+    track.addEventListener("touchstart", (ev) => { x0 = ev.touches[0].clientX; }, { passive: true });
+    track.addEventListener("touchend", (ev) => { if (x0 === null) return; const dx = ev.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { go(i + (dx < 0 ? 1 : -1)); stop(); } x0 = null; });
+    document.querySelectorAll(".e-chip").forEach((c) => c.onclick = () => {
+      document.querySelectorAll(".e-chip").forEach((x) => x.setAttribute("aria-pressed", x === c));
+      list = c.dataset.cat ? all.filter((f) => f.cat === c.dataset.cat) : all; draw(); stop();
+    });
+    draw();
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) timer = setInterval(() => { if (!document.getElementById("cTrack")) return stop(); go(i + 1); }, 5000);
   }
 
   /* ---------- POP-UP DE LEAD ---------- */

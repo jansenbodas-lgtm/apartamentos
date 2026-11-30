@@ -65,8 +65,32 @@ window.EMPREENDIMENTOS = [
     chamada: "Studios, 2 e 3 quartos dentro do bairro planejado Cidade Jardim, com pool houses debruçadas no Parque Linear.",
     descricao: "Dois edifícios (Boulevard e Park) num terreno de 14.664 m², com 6 mil m² de lazer e acesso a toda a estrutura do Cidade Jardim: parques, ciclovias, 5 quadras de tênis, campos society e a Jardineira que leva os moradores à praia todos os dias. Unidades compactas e eficientes, pensadas também para quem investe.",
     cor: "#2F6B4F",
+    tema: {"escuro": "#1F3D2E", "acento": "#D2BC86"},
+    pitch: {
+          "titulo": "Acorde com o parque na porta de casa.",
+          "desejos": [
+                {
+                      "t": "Um bairro inteiro como quintal",
+                      "d": "Ciclovias, praças, quadras de tênis e campos society do Cidade Jardim fazem parte da sua rotina."
+                },
+                {
+                      "t": "Pool houses de frente para o verde",
+                      "d": "Lazer de 6 mil m² debruçado sobre o Parque Linear, para receber amigos sem sair do condomínio."
+                },
+                {
+                      "t": "Compacto, eficiente e rentável",
+                      "d": "Studios e plantas de 2 e 3 quartos pensados para morar bem ou alugar com facilidade."
+                }
+          ],
+          "escassez": "Apenas dois edifícios dentro do bairro planejado mais desejado da Barra Olímpica.",
+          "urgencia": "Os studios são a tipologia mais procurada por investidores e costumam sair primeiro na tabela de lançamento.",
+          "fomo": "Quem comprou no início do Cidade Jardim viu o bairro se valorizar a cada novo empreendimento. A próxima etapa começa agora.",
+          "local": "No coração do Cidade Jardim, na Barra Olímpica: um bairro planejado com segurança, áreas verdes e transporte próprio para a praia, a poucos minutos do Shopping Metropolitano e do BarraShopping."
+    },
     capa: "img/itp-hero.jpg",
     galeria: [
+      { src: "img/itp-hero.jpg", legenda: "Piscina com pérgolas e ipês" },
+      { src: "img/itp-bairro.jpg", legenda: "Vista aérea do Cidade Jardim" },
       { src: "img/itp-piscina.jpg",   legenda: "Vista aérea das piscinas" },
       { src: "img/itp-poolhouse.jpg", legenda: "Pool house" },
       { src: "img/itp-bairro.jpg",    legenda: "Bairro planejado Cidade Jardim" },
@@ -105,8 +129,31 @@ window.EMPREENDIMENTOS = [
     chamada: "3 e 4 quartos, gardens e coberturas inspirados nos hotéis W, a um minuto da Av. das Américas.",
     descricao: "Cinco edifícios (Miami, Roma, Maldivas, Dubai e Ibiza) com mais de 5 mil m² de lazer, rooftop com sky lounge e sky gourmet, wellness spa e piscina de raia de 25 m. Plantas de 83 m² a 232 m², com opções de garden com piscina e coberturas duplex e lineares.",
     cor: "#9A6A3A",
+    tema: {"escuro": "#3A2A1C", "acento": "#D4A56A"},
+    pitch: {
+          "titulo": "A sofisticação dos hotéis W, todos os dias.",
+          "desejos": [
+                {
+                      "t": "Rooftop com sky lounge",
+                      "d": "Fim de tarde com vista da Barra, sky gourmet e piscina no alto do edifício."
+                },
+                {
+                      "t": "Wellness de hotel cinco estrelas",
+                      "d": "Spa, massagem, yoga e pilates para cuidar de você sem sair de casa."
+                },
+                {
+                      "t": "Gardens com piscina privativa",
+                      "d": "Plantas com terraço e piscina, ou coberturas duplex para quem quer espaço de verdade."
+                }
+          ],
+          "escassez": "A tipologia de 2 quartos já esgotou. Restam opções de 3 e 4 quartos, gardens e coberturas.",
+          "urgencia": "Quando uma tipologia esgota, a procura migra para as próximas. As melhores posições de 3 e 4 quartos estão saindo agora.",
+          "fomo": "Quem deixou para depois perdeu os 2 quartos. Não deixe a planta que você quer ir pelo mesmo caminho.",
+          "local": "Na Av. das Américas, 12.800, com estação do BRT a 1 minuto, supermercados a 2 minutos, escolas como Escola Parque e Pensi a 5 minutos e as praias da Reserva e da Barra a 10 minutos."
+    },
     capa: "img/we-sky.jpg",
     galeria: [
+      { src: "img/we-hero.jpg", legenda: "Fachada e piscina ao entardecer" },
       { src: "img/we-piscina.jpg",  legenda: "Piscina com deck molhado" },
       { src: "img/we-lounge.jpg",   legenda: "Lounge WE" },
       { src: "img/we-gourmet.jpg",  legenda: "Espaço gourmet" },
@@ -150,8 +197,31 @@ window.EMPREENDIMENTOS = [
     chamada: "3 e 4 quartos, gardens e coberturas em 55 mil m² de terreno para apenas 152 unidades.",
     descricao: "Parque privativo de 7.700 m² assinado pela EDSA (Atlantis, Madinat Jumeirah), área preservada in natura com mais de 19 mil m² e 11 mil m² de lazer com piscina de raia de 50 m, aqua park e cabanas privativas. Quatro edifícios (Breeze, Sky, Air e Wind) com plantas de 132 m² a 345 m².",
     cor: "#3E5A4A",
+    tema: {"escuro": "#24332B", "acento": "#CFA67C"},
+    pitch: {
+          "titulo": "Um parque privativo assinado por quem desenhou Atlantis e Dubai.",
+          "desejos": [
+                {
+                      "t": "Parque de 7.700 m² by EDSA",
+                      "d": "O mesmo escritório de Atlantis e Madinat Jumeirah desenhou o seu quintal."
+                },
+                {
+                      "t": "Natureza preservada ao redor",
+                      "d": "Mais de 19 mil m² de área in natura e 11 mil m² de lazer a céu aberto."
+                },
+                {
+                      "t": "Piscina de 50 m e cabanas",
+                      "d": "Raia olímpica, aqua park e cabanas privativas com piscina e churrasqueira."
+                }
+          ],
+          "escassez": "Apenas 152 unidades em 55 mil m² de terreno. Exclusividade que não se repete.",
+          "urgencia": "Gardens e coberturas são poucas por edifício e concentram a maior procura.",
+          "fomo": "Projetos com essa densidade e esse paisagismo raramente voltam a ser lançados na Barra. Quem fica de fora não encontra outro igual.",
+          "local": "Na Barra da Tijuca, com acesso pela Via 4 e transporte para o metrô Jardim Oceânico, perto das praias da Barra e da Reserva e dos principais colégios e shoppings."
+    },
     capa: "img/ox-parque.jpg",
     galeria: [
+      { src: "img/ox-hero.jpg", legenda: "Vista aérea do lazer e das fachadas Breeze e Sky" },
       { src: "img/ox-parque.jpg",  legenda: "Parque design by EDSA" },
       { src: "img/ox-piscina.jpg", legenda: "Piscina de raia de 50 m" },
       { src: "img/ox-cabana.jpg",  legenda: "Cabana OX" },
@@ -192,8 +262,32 @@ window.EMPREENDIMENTOS = [
     chamada: "Torre de 30 andares com vista para o mar: de 2 suítes a coberturas lineares de até 275 m².",
     descricao: "Dois edifícios (Coupé, com 30 pavimentos, e Cabriolet) somando 170 unidades, com consultoria de engenharia da Porsche Consulting e paisagismo de Benedito Abbud. Lazer com spa, Coupé Bar, Coupé Lounge no 18º andar, beach set, recarga para carros elétricos e bikes elétricas compartilhadas.",
     cor: "#8C6A4F",
+    tema: {"escuro": "#1A1D22", "acento": "#C49268"},
+    pitch: {
+          "titulo": "Viva acima de tudo, de frente para o mar.",
+          "desejos": [
+                {
+                      "t": "Vista para o mar da Barra",
+                      "d": "Varandas amplas com o horizonte azul como paisagem permanente."
+                },
+                {
+                      "t": "Engenharia com Porsche Consulting",
+                      "d": "Precisão de quem entende de alta performance, aplicada à construção."
+                },
+                {
+                      "t": "Coupé Lounge no 18º andar",
+                      "d": "Spa, bar e lounge com vista, além de recarga para carros elétricos."
+                }
+          ],
+          "escassez": "170 unidades em dois edifícios. As coberturas lineares são poucas e muito disputadas.",
+          "urgencia": "Os andares altos com vista livre para o mar costumam ser os primeiros a sair.",
+          "fomo": "Vista definitiva para o mar na Barra é cada vez mais rara. Quem espera acaba escolhendo o que sobrou.",
+          "local": "Na Av. Antônio Evaristo de Moraes, Barra da Tijuca, perto da praia e da orla da Av. Lúcio Costa, com acesso rápido à Av. das Américas."
+    },
     capa: "img/cou-apto.jpg",
     galeria: [
+      { src: "img/cou-capa.jpg", legenda: "Piscina e jardins" },
+      { src: "img/cou-torre.jpg", legenda: "Fachada do Coupé Tower" },
       { src: "img/cou-torre.jpg",     legenda: "Fachada do Coupé Tower" },
       { src: "img/cou-lounge.jpg",    legenda: "Coupé Lounge" },
       { src: "img/cou-jardim.jpg",    legenda: "Jardim e espelhos d'água" },
@@ -232,8 +326,31 @@ window.EMPREENDIMENTOS = [
     chamada: "3 e 4 quartos e coberturas em um lazer de água inspirado nos beach clubs internacionais.",
     descricao: "Quatro edifícios (Navagio, Tulum, Sancho e Venice) com arquitetura de Carlos Rossi e paisagismo de Benedito Abbud. O coração do projeto são as piscinas que se espalham entre ilhas de vegetação: piscina de 50 m, prainha, acqua play e pool houses com piscina própria.",
     cor: "#2E7C8C",
+    tema: {"escuro": "#1E2A2E", "acento": "#CDA86E"},
+    pitch: {
+          "titulo": "Um beach club particular no seu condomínio.",
+          "desejos": [
+                {
+                      "t": "Piscina de 50 m e prainha",
+                      "d": "Águas que se espalham entre ilhas de vegetação, como nos beach clubs internacionais."
+                },
+                {
+                      "t": "Pool houses com piscina",
+                      "d": "Espaços privativos para celebrar com quem você ama."
+                },
+                {
+                      "t": "Assinatura de Carlos Rossi e Benedito Abbud",
+                      "d": "Arquitetura e paisagismo de nomes que definem o alto padrão."
+                }
+          ],
+          "escassez": "Quatro edifícios com plantas de 3 e 4 quartos e coberturas de até 378 m².",
+          "urgencia": "As coberturas são poucas por edifício e são as primeiras a ser reservadas.",
+          "fomo": "Um lazer de água desse tamanho não cabe em qualquer terreno. Quando ele for vendido, não haverá outro igual por perto.",
+          "local": "Na Av. Cândido Portinari, 170, Barra da Tijuca, com acesso fácil à Av. das Américas, ao Parque Olímpico, a shoppings e colégios."
+    },
     capa: "img/ory-capa.jpg",
     galeria: [
+      { src: "img/ory-capa.jpg", legenda: "Piscinas entre ilhas de vegetação" },
       { src: "img/ory-piscinas.jpg",  legenda: "Piscinas entre ilhas vegetadas" },
       { src: "img/ory-poolhouse.jpg", legenda: "Pool house" },
       { src: "img/ory-gourmet.jpg",   legenda: "Espaço gourmet" },
@@ -272,8 +389,31 @@ window.EMPREENDIMENTOS = [
     chamada: "Apartamentos de 4 suítes e coberturas com piscina de até 343 m² no bairro planejado Cidade Jardim.",
     descricao: "Condomínio de alto padrão dentro do Cidade Jardim, ao lado do Shopping Metropolitano. Lobbies monumentais, piscina estrelada de 50 m com iluminação noturna, spa com hidromassagem e saunas, salões por faixa etária e concierge. Todas as coberturas têm piscina.",
     cor: "#B08D3E",
+    tema: {"escuro": "#3B3220", "acento": "#D8B65A"},
+    pitch: {
+          "titulo": "Perfeito em cada detalhe, majestoso em cada espaço.",
+          "desejos": [
+                {
+                      "t": "4 suítes para a família toda",
+                      "d": "Plantas de 143 a 170 m² com conforto de casa."
+                },
+                {
+                      "t": "Coberturas com piscina",
+                      "d": "Todas as coberturas têm piscina privativa, com até 343 m²."
+                },
+                {
+                      "t": "Piscina estrelada de 50 m",
+                      "d": "Iluminação noturna, spa com saunas e concierge."
+                }
+          ],
+          "escassez": "Coberturas com piscina no Cidade Jardim são raras e de alta procura.",
+          "urgencia": "Unidades disponíveis variam a cada semana. Consulte hoje a disponibilidade.",
+          "fomo": "Morar ao lado do Shopping Metropolitano, num bairro planejado, com 4 suítes: quem conhece não quer outra coisa.",
+          "local": "No Cidade Jardim, na Barra Olímpica, ao lado do Shopping Metropolitano, com parques, ciclovias e quadras do bairro planejado."
+    },
     capa: "img/maj-noite.jpg",
     galeria: [
+      { src: "img/maj-capa.jpg", legenda: "Piscina com cabanas" },
       { src: "img/maj-aerea.jpg",     legenda: "Vista aérea do lazer" },
       { src: "img/maj-noite.jpg",     legenda: "Piscina estrelada de 50 m" },
       { src: "img/maj-salao.jpg",     legenda: "Salão de festas" },
@@ -310,8 +450,31 @@ window.EMPREENDIMENTOS = [
     chamada: "1 e 2 quartos e gardens, a 3 minutos do Shopping Metropolitano. O terceiro e último condomínio do Living Parque Jardim.",
     descricao: "400 unidades em blocos de 5 pavimentos num terreno de 19.437 m², com piscina de 25 m, quadra de areia, minimarket e brinquedoteca. Opções garden com quintal privativo e plantas de 41 m² a 86 m², pensadas para morar ou investir.",
     cor: "#1F5B4E",
+    tema: {"escuro": "#0E4A42", "acento": "#D6B46E"},
+    pitch: {
+          "titulo": "A sua escolha inteligente na Barra Olímpica.",
+          "desejos": [
+                {
+                      "t": "Shopping Metropolitano a 3 min",
+                      "d": "Compras, cinema e serviços praticamente na porta."
+                },
+                {
+                      "t": "Lazer completo para a família",
+                      "d": "Piscina de 25 m, quadra de areia, brinquedoteca e minimarket."
+                },
+                {
+                      "t": "Gardens com quintal privativo",
+                      "d": "Espaço ao ar livre para crianças e pets."
+                }
+          ],
+          "escassez": "Terceiro e último condomínio do Living Parque Jardim. Depois dele, o projeto se encerra.",
+          "urgencia": "Os gardens são poucos por bloco e os primeiros a ser escolhidos.",
+          "fomo": "Esta é a última oportunidade de morar no Living Parque Jardim. Quem ficar de fora agora não terá outra fase.",
+          "local": "Na Barra Olímpica, ao lado do Cidade Jardim: Colégio Marista a 2 min, Shopping Metropolitano a 3 min, Parque Olímpico a 5 min e Barra D'Or a 6 min."
+    },
     capa: "img/lir-capa.jpg",
     galeria: [
+      { src: "img/lir-capa.jpg", legenda: "Piscina adulto 25 m ao entardecer" },
       { src: "img/lir-piscina.jpg", legenda: "Piscina adulto 25 m" },
       { src: "img/lir-pool.jpg",    legenda: "Pool lounge" },
       { src: "img/lir-quadra.jpg",  legenda: "Quadra recreativa de areia" },
@@ -351,8 +514,31 @@ window.EMPREENDIMENTOS = [
     chamada: "2 e 3 quartos com suíte e gardens, com vista para o maciço da Pedra Branca.",
     descricao: "498 unidades em 6 blocos de 6 pavimentos, num terreno de 19.576 m² com mais de 1.300 m² de lazer. Piscina com raia de 25 m, pool lounge & barbecue, brinquedoteca e minimarket. Plantas com personalização Flex Home.",
     cor: "#3D7A5E",
+    tema: {"escuro": "#234F45", "acento": "#D08452"},
+    pitch: {
+          "titulo": "Enxergue a vida do melhor ângulo.",
+          "desejos": [
+                {
+                      "t": "Vista para a Pedra Branca",
+                      "d": "Montanhas e verde como paisagem da sua varanda."
+                },
+                {
+                      "t": "Mais de 1.300 m² de lazer",
+                      "d": "Piscina com raia, pool lounge & barbecue e brinquedoteca."
+                },
+                {
+                      "t": "Seu primeiro imóvel na Barra",
+                      "d": "Plantas de 2 e 3 quartos com suíte, ideais para começar."
+                }
+          ],
+          "escassez": "Unidades garden com quintal são as mais limitadas do empreendimento.",
+          "urgencia": "A tabela de lançamento muda a cada etapa de vendas. Quem decide antes paga menos.",
+          "fomo": "Sair do aluguel e morar na Barra Olímpica com lazer de clube: quem adia continua pagando o aluguel de outra pessoa.",
+          "local": "Na Barra Olímpica: Parque Olímpico a 7 min, Shopping Metropolitano a 8 min, Bosque da Barra a 10 min e Praia da Barra a 12 min."
+    },
     capa: "img/lvp-fachada.jpg",
     galeria: [
+      { src: "img/lvp-capa.jpg", legenda: "Pool lounge com pérgolas" },
       { src: "img/lvp-fachada.jpg", legenda: "Fachada" },
       { src: "img/lvp-piscina.jpg", legenda: "Piscina adulto raia 25 m" },
       { src: "img/lvp-gourmet.jpg", legenda: "Barbecue space" },
@@ -390,8 +576,31 @@ window.EMPREENDIMENTOS = [
     chamada: "Studios, 1 e 2 quartos e gardens com lazer de resort no Cidade Jardim, prontos para morar ou alugar por temporada.",
     descricao: "Três edifícios (Caribe, Fiji e Polinésia) num terreno de 14.576 m², com mais de 5 mil m² de lazer: piscina de raia de 25 m, pool bar, spa, coworking e laundry. Projeto pensado para investidor, com unidades que podem ser administradas para locação de curta temporada, e acesso a toda a estrutura do bairro planejado Cidade Jardim.",
     cor: "#A0673C",
+    tema: {"escuro": "#3A2618", "acento": "#D99258"},
+    pitch: {
+          "titulo": "Viva como num resort. Lucre como investidor.",
+          "desejos": [
+                {
+                      "t": "Lazer de resort",
+                      "d": "Mais de 5 mil m² com piscina de raia, pool bar, spa e coworking."
+                },
+                {
+                      "t": "Pronto para alugar",
+                      "d": "Unidades preparadas para locação por temporada e administração profissional."
+                },
+                {
+                      "t": "Bairro planejado",
+                      "d": "Toda a estrutura do Cidade Jardim, com transporte para o metrô."
+                }
+          ],
+          "escassez": "Os studios com garden são poucos e os mais disputados por investidores.",
+          "urgencia": "Quem entra na fase de lançamento compra pelo menor valor e captura a valorização até as chaves.",
+          "fomo": "Cada mês sem um imóvel gerando renda é um mês de aluguel que poderia ser seu.",
+          "local": "Na Av. Vice-Presidente José Alencar, 1.305, no Cidade Jardim, com transporte exclusivo para o metrô e perto do Shopping Metropolitano e do BarraShopping."
+    },
     capa: "img/on-lounge.jpg",
     galeria: [
+      { src: "img/on-capa.jpg", legenda: "Vista aérea das piscinas" },
       { src: "img/on-piscina.jpg", legenda: "Piscina de raia de 25 m" },
       { src: "img/on-poolbar.jpg", legenda: "Pool bar" },
       { src: "img/on-spa.jpg",     legenda: "Spa" },
@@ -433,8 +642,31 @@ window.EMPREENDIMENTOS = [
     chamada: "3 e 4 quartos e coberturas lineares ao lado do campo de golfe, com balsa até a Praia da Barra.",
     descricao: "Quatro edifícios (North, South, East e West) com 204 unidades num terreno de 17.080 m². Os moradores atravessam a Lagoa de Marapendi de balsa até a praia e têm shuttle exclusivo até o metrô Jardim Oceânico. Lazer com piscina recreativa de 25 m, aqua play, pool house com sauna e quadras.",
     cor: "#7A5A66",
+    tema: {"escuro": "#3E2C33", "acento": "#D7AEB4"},
+    pitch: {
+          "titulo": "Golfe na janela, praia de balsa.",
+          "desejos": [
+                {
+                      "t": "Ao lado do campo de golfe",
+                      "d": "Verde permanente e vista aberta para o Riserva Golf."
+                },
+                {
+                      "t": "Praia atravessando a lagoa",
+                      "d": "Balsa exclusiva pela Lagoa de Marapendi até a Praia da Barra."
+                },
+                {
+                      "t": "Shuttle para o metrô",
+                      "d": "Transporte exclusivo até a estação Jardim Oceânico."
+                }
+          ],
+          "escassez": "Apenas 204 unidades em quatro edifícios, com poucas coberturas lineares.",
+          "urgencia": "As coberturas e as plantas de 4 quartos com vista para o golfe concentram a procura.",
+          "fomo": "Morar entre o golfe e a praia é um privilégio de poucos endereços. Quem fica de fora vê pela janela dos outros.",
+          "local": "No Riserva Golf, Barra da Tijuca, com balsa para a Praia da Barra pela Lagoa de Marapendi e shuttle até o metrô Jardim Oceânico."
+    },
     capa: "img/lat-aerea.jpg",
     galeria: [
+      { src: "img/lat-capa.jpg", legenda: "Piscina recreativa de 25 m" },
       { src: "img/lat-aerea.jpg",    legenda: "Riserva Golf e Lagoa de Marapendi" },
       { src: "img/lat-noite.jpg",    legenda: "Vista noturna das piscinas" },
       { src: "img/lat-aquaplay.jpg", legenda: "Piscina infantil com aqua play" },
@@ -474,8 +706,31 @@ window.EMPREENDIMENTOS = [
     chamada: "2 a 4 suítes, gardens e coberturas com design Yoo Studio e vista para a Praia da Barra.",
     descricao: "Quatro edifícios baixos (Sunrise, Sunshine, Sunset e Moonlight) com 166 unidades num terreno de 12.502 m², com design de interiores do Yoo Studio. Piscina de 25 m, Lounge Yoo, Lounge Wave, spa e bicicletário com pranchário para quem vai à praia.",
     cor: "#1F3A5C",
+    tema: {"escuro": "#0F2140", "acento": "#D2A464"},
+    pitch: {
+          "titulo": "Design Yoo de frente para o mar da Barra.",
+          "desejos": [
+                {
+                      "t": "Interiores do Yoo Studio",
+                      "d": "O estúdio de design por trás de residências icônicas pelo mundo."
+                },
+                {
+                      "t": "O mar como vizinho",
+                      "d": "Varandas com vista para a Praia da Barra e pranchário para quem vive a praia."
+                },
+                {
+                      "t": "Edifícios baixos e exclusivos",
+                      "d": "Poucos andares, poucas unidades e privacidade de verdade."
+                }
+          ],
+          "escassez": "Apenas 166 unidades em quatro edifícios baixos.",
+          "urgencia": "As unidades com vista frontal para o mar são limitadas e saem primeiro.",
+          "fomo": "Assinatura Yoo com vista para a praia não volta a aparecer tão cedo na Barra.",
+          "local": "Na Barra da Tijuca, com vista para a praia, perto da Av. Lúcio Costa, do BarraShopping e do metrô Jardim Oceânico."
+    },
     capa: "img/wave-cobertura.jpg",
     galeria: [
+      { src: "img/wave-capa.jpg", legenda: "Piscina de 25 m" },
       { src: "img/wave-fachada.jpg",   legenda: "Fachada" },
       { src: "img/wave-lounge.jpg",    legenda: "Alameda Wave" },
       { src: "img/wave-salao.jpg",     legenda: "Salão de festas" },
@@ -515,8 +770,32 @@ window.EMPREENDIMENTOS = [
     chamada: "3 e 4 suítes e coberturas lineares de até 414 m², com pool houses e balsa até a praia.",
     descricao: "Dois edifícios (Form e Design) com 77 unidades num terreno de 8.573 m², paisagismo de Benedito Abbud e decoração de Carol Miluzzi. Pool houses sobre espelho d'água, spa com sauna e repouso, coworking, central de facilidades e transporte dos moradores à praia e ao metrô.",
     cor: "#3B3F9E",
+    tema: {"escuro": "#1B1F5E", "acento": "#C6A8F0"},
+    pitch: {
+          "titulo": "Poucas unidades. Muito espaço. Nenhuma concessão.",
+          "desejos": [
+                {
+                      "t": "Pool houses sobre espelho d'água",
+                      "d": "Arquitetura que transforma o lazer em cenário."
+                },
+                {
+                      "t": "Suítes amplas",
+                      "d": "Plantas de 151 a 206 m² e coberturas de até 414 m²."
+                },
+                {
+                      "t": "Praia sem estresse",
+                      "d": "Transporte dos moradores para a praia e para o metrô."
+                }
+          ],
+          "escassez": "Apenas 77 unidades em dois edifícios. Exclusividade real.",
+          "urgencia": "Com tão poucas unidades, cada venda reduz muito as opções de andar e posição.",
+          "fomo": "Num projeto de 77 unidades, esperar significa escolher entre o que sobrou.",
+          "local": "Na Av. Rosauro Estellita, 35, Barra da Tijuca, perto do BarraShopping, do Village Mall e das praias da Barra e da Reserva."
+    },
     capa: "img/con-poolhouse.jpg",
     galeria: [
+      { src: "img/con-capa.jpg", legenda: "Pool houses" },
+      { src: "img/con-fachada.jpg", legenda: "Fachada" },
       { src: "img/con-piscinas.jpg",  legenda: "Piscinas e spa" },
       { src: "img/con-poolhouse.jpg", legenda: "Pool house sobre espelho d'água" },
       { src: "img/con-gourmet.jpg",   legenda: "Lounge gourmet" },
@@ -555,8 +834,31 @@ window.EMPREENDIMENTOS = [
     chamada: "3 e 4 quartos, gardens e coberturas no parque privativo assinado pela EDSA, com piscina de 50 m.",
     descricao: "Quatro edifícios (Bush, Park, Garden e Green) num terreno de 54 mil m², dentro do conceito de 110 mil m² de lazer a céu aberto criado pela EDSA. Parque privativo de 8.700 m², área preservada in natura com mais de 18 mil m² e 8.600 m² de lazer com piscina de raia de 50 m, cabanas Woods, spa e quadras.",
     cor: "#4E6B3A",
-    capa: "img/woo-cabana.jpg",
+    tema: {"escuro": "#1F3524", "acento": "#C79A66"},
+    pitch: {
+          "titulo": "Viva dentro de um parque desenhado pela EDSA.",
+          "desejos": [
+                {
+                      "t": "Parque privativo de 8.700 m²",
+                      "d": "Trilhas, gramados e redário integrados à natureza."
+                },
+                {
+                      "t": "18 mil m² preservados",
+                      "d": "Uma floresta in natura como vizinha para sempre."
+                },
+                {
+                      "t": "Piscina de 50 m e cabanas",
+                      "d": "Cabanas Woods com piscina, spa e quadras de tênis e areia."
+                }
+          ],
+          "escassez": "Gardens e coberturas duplex são poucos e muito procurados.",
+          "urgencia": "O vizinho OX já atraiu grande procura. O Woods é a nova chance no mesmo complexo.",
+          "fomo": "Quem perdeu o OX tem agora a chance de morar no mesmo parque. Ela não vai durar muito.",
+          "local": "Na Barra da Tijuca, no complexo Park Design by EDSA, vizinho ao OX, com transporte para o metrô Jardim Oceânico e perto das praias da Barra e da Reserva."
+    },
+    capa: "img/woo-capa.jpg",
     galeria: [
+      { src: "img/woo-capa.jpg", legenda: "Piscina e fachada do Ed. Green" },
       { src: "img/woo-parque.jpg",  legenda: "Parque Woods e área preservada" },
       { src: "img/woo-piscina.jpg", legenda: "Piscina de raia de 50 m" },
       { src: "img/woo-cabana.jpg",  legenda: "Cabana Woods com piscina" },
@@ -598,8 +900,31 @@ window.EMPREENDIMENTOS = [
     chamada: "2 a 4 quartos, gardens e coberturas na Península, com 8 mil m² de lazer e piscina indoor climatizada.",
     descricao: "Quatro edifícios (Lagoa, Pedra da Gávea, Reserva e Parque) num terreno de 16.906 m² dentro da Península, o bairro planejado de 780 mil m² à beira da lagoa. Lazer com piscina de água salgada, piscina recreativa com raia de 25 m, piscina indoor climatizada de 25 m, Endless Bar e beach tennis, além do Endless Mall com lojas no térreo.",
     cor: "#8A6A3E",
+    tema: {"escuro": "#2A2119", "acento": "#D6B47C"},
+    pitch: {
+          "titulo": "Lazer sem fim no bairro mais completo da Barra.",
+          "desejos": [
+                {
+                      "t": "Piscina indoor climatizada",
+                      "d": "Raia de 25 m para nadar o ano inteiro, faça sol ou chuva."
+                },
+                {
+                      "t": "8 mil m² de lazer",
+                      "d": "Piscina de água salgada, Endless Bar, beach tennis e muito mais."
+                },
+                {
+                      "t": "Península",
+                      "d": "Bairro planejado à beira da lagoa, com manguezais preservados e o Endless Mall no térreo."
+                }
+          ],
+          "escassez": "As coberturas e os gardens de 4 quartos são poucos por edifício.",
+          "urgencia": "A tabela de lançamento é a melhor condição do empreendimento. Ela muda a cada etapa.",
+          "fomo": "A Península é um dos bairros mais valorizados da Barra. Quem não entra no lançamento paga mais depois.",
+          "local": "Na Rua Tamarindos da Península, 55, Barra da Tijuca, dentro do bairro planejado Península, perto da Av. das Américas, do BarraShopping e do metrô Jardim Oceânico."
+    },
     capa: "img/end-indoor.jpg",
     galeria: [
+      { src: "img/end-capa.jpg", legenda: "Vista aérea das piscinas ao entardecer" },
       { src: "img/end-piscina.jpg",   legenda: "Vista aérea das piscinas" },
       { src: "img/end-piscinas.jpg",  legenda: "Piscina de água salgada" },
       { src: "img/end-indoor.jpg",    legenda: "Piscina indoor climatizada de 25 m" },
