@@ -102,8 +102,8 @@ window.EMPREENDIMENTOS = [
     incorporadora: "Living (Grupo Cyrela) e Leblon Realty",
     bairro: "Barra da Tijuca · Av. das Américas",
     endereco: "Av. das Américas, 12.800 – Barra da Tijuca, Rio de Janeiro",
-    chamada: "2, 3 e 4 quartos, gardens e coberturas inspirados nos hotéis W, a um minuto da Av. das Américas.",
-    descricao: "Cinco edifícios (Miami, Roma, Maldivas, Dubai e Ibiza) com mais de 5 mil m² de lazer, rooftop com sky lounge e sky gourmet, wellness spa e piscina de raia de 25 m. Plantas de 63 m² a 232 m², com opções de garden com piscina e coberturas duplex e lineares.",
+    chamada: "3 e 4 quartos, gardens e coberturas inspirados nos hotéis W, a um minuto da Av. das Américas.",
+    descricao: "Cinco edifícios (Miami, Roma, Maldivas, Dubai e Ibiza) com mais de 5 mil m² de lazer, rooftop com sky lounge e sky gourmet, wellness spa e piscina de raia de 25 m. Plantas de 83 m² a 232 m², com opções de garden com piscina e coberturas duplex e lineares.",
     cor: "#9A6A3A",
     capa: "img/we-sky.jpg",
     galeria: [
@@ -117,10 +117,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["5.254 m² de lazer", "Rooftop sky lounge", "Gardens e coberturas", "BRT a 1 min"],
     unidades: [
-      { tipo: "2q",        nome: "2 quartos",                 area: "63 a 84 m²",   preco: 850000 },
       { tipo: "3q",        nome: "3 quartos",                 area: "83 a 101 m²",  preco: 1150000 },
       { tipo: "4q",        nome: "4 quartos",                 area: "118 a 126 m²", preco: 1600000 },
-      { tipo: "garden",    nome: "Garden 2 a 4 quartos",      area: "100 a 200 m²", preco: 1350000 },
+      { tipo: "garden",    nome: "Garden 3 e 4 quartos",     area: "100 a 200 m²", preco: 1350000 },
       { tipo: "cobertura", nome: "Cobertura duplex e linear", area: "140 a 232 m²", preco: 2400000 }
     ],
     lazer: [
