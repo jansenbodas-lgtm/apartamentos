@@ -1,0 +1,10 @@
+{
+  "name": "apartamentos",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Funil de leads de imóveis na Barra (site estático, sem compilação)",
+  "scripts": {
+    "build": "echo \"Site estático: nada para compilar\"",
+    "deploy": "wrangler deploy"
+  }
+}

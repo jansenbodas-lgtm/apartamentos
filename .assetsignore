@@ -4,3 +4,5 @@ wrangler.jsonc
 README.md
 crm
 node_modules
+package.json
+package-lock.json
