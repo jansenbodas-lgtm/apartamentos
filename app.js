@@ -41,74 +41,28 @@
   let ultimaBusca = ""; // ex.: "Busca por preço: Até R$ 600 mil"
 
   /* =====================================================================
-     CRM UNIFICADO — um único lugar para os leads de todos os empreendimentos
-     Ordem: 1) Google Apps Script (CONFIG.crmEndpoint)  2) banco do Artifact
-     (claude.ai)  3) navegador (modo teste)
+     CRM UNIFICADO — o lead vai para a API do site (/api/leads, banco D1 na
+     Cloudflare) e aparece em /admin com o empreendimento de origem.
+     Se a API não responder (ex.: prévia local), o lead fica guardado no
+     navegador e é reenviado na próxima visita.
      ===================================================================== */
   const Store = {
-    mode: "local", db: null, ready: null, listeners: new Set(), cache: [],
-    init() {
-      if (this.ready) return this.ready;
-      this.ready = (async () => {
-        if (C.crmEndpoint) { this.mode = "webhook"; return; }
-        if (window.claude && typeof window.claude.use === "function") {
-          try {
-            const db = await Promise.race([window.claude.use("db"), new Promise((r) => setTimeout(() => r(null), 10000))]);
-            if (db) { this.db = db; this.mode = "claude"; return; }
-          } catch (_) {}
-        }
-        this.mode = "local";
-      })();
-      return this.ready;
+    async send(lead) {
+      const r = await fetch("/api/leads", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lead }) });
+      if (!r.ok) throw new Error("API " + r.status);
     },
     async add(lead) {
-      await this.init();
-      if (this.mode === "webhook") {
-        await fetch(C.crmEndpoint, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ action: "add", lead }) });
-        return;
-      }
-      if (this.mode === "claude") {
-        try { await this.db.collection("leads").doc(lead.id).set(lead); return; }
-        catch (e) { console.warn("db indisponível, salvando no navegador", e); }
-      }
-      const all = ls.get("leads", []); all.unshift(lead); ls.set("leads", all); this.emit(all);
+      try { await this.send(lead); }
+      catch (e) { const q = ls.get("leadsPendentes", []); q.push(lead); ls.set("leadsPendentes", q); }
     },
-    async setStatus(id, status) {
-      await this.init();
-      if (this.mode === "webhook") {
-        await fetch(C.crmEndpoint, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ action: "status", id, status, token: C.crmToken }) });
-        this.emit(this.cache.map((l) => l.id === id ? { ...l, status } : l));
-        return;
-      }
-      if (this.mode === "claude") { await this.db.collection("leads").doc(id).update({ status }); return; }
-      const all = ls.get("leads", []).map((l) => l.id === id ? { ...l, status } : l); ls.set("leads", all); this.emit(all);
-    },
-    emit(list) { this.cache = list; this.listeners.forEach((fn) => fn(list, null)); },
-    unsub: null,
-    async watch(fn) {
-      this.listeners.add(fn);
-      await this.init();
-      if (this.mode === "webhook") {
-        try {
-          const r = await fetch(C.crmEndpoint + "?token=" + encodeURIComponent(C.crmToken || ""));
-          const j = await r.json();
-          this.emit((j.leads || []).sort((a, b) => String(b.criadoEm).localeCompare(String(a.criadoEm))));
-        } catch (e) { fn([], "Não foi possível ler a planilha. Confira a URL e o token em data.js."); }
-      } else if (this.mode === "claude") {
-        if (!this.unsub) {
-          const timer = setTimeout(() => this.listeners.forEach((f) => f(this.cache, "Os leads ainda não carregaram. Verifique a conexão.")), 10000);
-          this.unsub = this.db.collection("leads").orderBy("criadoEm", "desc").onSnapshot(
-            (snap) => { clearTimeout(timer); this.emit(snap.docs.map((d) => ({ id: d.id, ...d.data() }))); },
-            (err) => { clearTimeout(timer); this.listeners.forEach((f) => f(this.cache, "Sem acesso aos leads (" + err.code + ").")); }
-          );
-        } else fn(this.cache, null);
-      } else {
-        this.emit(ls.get("leads", []));
-      }
-      return () => this.listeners.delete(fn);
+    async flush() {
+      const q = ls.get("leadsPendentes", []); if (!q.length || location.protocol === "file:") return;
+      const rest = [];
+      for (const l of q) { try { await this.send(l); } catch (_) { rest.push(l); } }
+      ls.set("leadsPendentes", rest);
     }
   };
-  Store.init();
+  Store.flush();
 
   /* ---------- navegação ---------- */
   function navLinks() {
@@ -417,97 +371,6 @@
     a.focus();
   });
 
-  /* ---------- CRM ---------- */
-  const STATUS = ["Novo", "Em atendimento", "Visita agendada", "Proposta", "Vendido", "Perdido"];
-  const crm = { emp: "", q: "", list: [], err: null, stop: null };
-
-  function renderCRM() {
-    document.title = "CRM de Leads";
-    const modeTxt = { webhook: "Google Planilhas", claude: "Banco do Artifact", local: "Modo teste · neste navegador" }[Store.mode] || "";
-    app.innerHTML = `
-      <section class="wrap crm">
-        <div class="crm-head">
-          <div style="display:grid;gap:6px">
-            <span class="eyebrow">Área do corretor</span>
-            <h1 style="font-size:clamp(1.8rem,3.4vw,2.4rem)">Leads de todos os empreendimentos</h1>
-          </div>
-          <span class="mode" id="crmMode">${esc(modeTxt)}</span>
-        </div>
-        <div class="kpis" id="kpis"></div>
-        <div class="toolbar">
-          <input id="crmQ" type="search" placeholder="Buscar por nome, telefone ou e-mail" value="${esc(crm.q)}">
-          <select id="crmEmp" aria-label="Filtrar por empreendimento">
-            <option value="">Todos os empreendimentos</option>
-            ${EMPS.map((e) => `<option value="${e.slug}" ${crm.emp === e.slug ? "selected" : ""}>${esc(e.nome + " " + e.assinatura)}</option>`).join("")}
-            <option value="geral" ${crm.emp === "geral" ? "selected" : ""}>Busca geral</option>
-          </select>
-          <button class="btn btn-ghost" type="button" id="crmCsv">Exportar CSV</button>
-        </div>
-        <div id="crmMsg" class="small" hidden></div>
-        <div class="table-scroll" id="crmTable"></div>
-      </section>`;
-    $("#crmQ").oninput = (ev) => { crm.q = ev.target.value; drawCRM(); };
-    $("#crmEmp").onchange = (ev) => { crm.emp = ev.target.value; drawCRM(); };
-    $("#crmCsv").onclick = exportCSV;
-    drawCRM();
-    if (!crm.stop) Store.watch((list, err) => {
-      crm.list = list; crm.err = err;
-      if (currentRoute() === "crm") {
-        const m = $("#crmMode"); if (m) m.textContent = { webhook: "Google Planilhas", claude: "Banco do Artifact", local: "Modo teste · neste navegador" }[Store.mode];
-        drawCRM();
-      }
-    }).then((s) => crm.stop = s);
-  }
-
-  const empColor = (slug) => (empBySlug(slug) || {}).cor || "#7A8B8E";
-
-  function drawCRM() {
-    const box = $("#crmTable"); if (!box) return;
-    const msg = $("#crmMsg"); msg.hidden = !crm.err; msg.textContent = crm.err || "";
-    const counts = {}; crm.list.forEach((l) => counts[l.empreendimentoSlug] = (counts[l.empreendimentoSlug] || 0) + 1);
-    const hoje = new Date().toISOString().slice(0, 10);
-    $("#kpis").innerHTML =
-      `<div class="kpi"><b>${crm.list.length}</b><span>Leads no total · ${crm.list.filter((l) => String(l.criadoEm).slice(0, 10) === hoje).length} hoje</span></div>` +
-      EMPS.map((e) => `<div class="kpi" style="--c:${e.cor}"><b>${counts[e.slug] || 0}</b><span>${esc(e.nome + " " + e.assinatura)}</span></div>`).join("");
-
-    const q = crm.q.toLowerCase().replace(/\D/g, "") || crm.q.toLowerCase();
-    const rows = crm.list.filter((l) => (!crm.emp || l.empreendimentoSlug === crm.emp) &&
-      (!crm.q || [l.nome, l.email, l.telefone, String(l.telefone).replace(/\D/g, "")].join(" ").toLowerCase().includes(q)));
-
-    if (!crm.list.length) {
-      box.innerHTML = `<div class="empty" style="border:0"><h3>Nenhum lead ainda</h3><p class="muted">Quando alguém preencher o pop-up do WhatsApp em qualquer empreendimento, o lead aparece aqui com a origem.</p><a class="btn btn-primary" href="#inicio">Abrir o site e fazer um teste</a></div>`;
-      return;
-    }
-    const canEdit = Store.mode !== "webhook" || !!C.crmToken;
-    box.innerHTML = `<table>
-      <thead><tr><th>Data</th><th>Empreendimento</th><th>Nome</th><th>Telefone</th><th>E-mail</th><th>Interesse</th><th>Origem</th><th>Status</th></tr></thead>
-      <tbody>${rows.map((l) => `
-        <tr>
-          <td style="white-space:nowrap;font-variant-numeric:tabular-nums">${esc(new Date(l.criadoEm).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" }))}</td>
-          <td><span class="badge" style="--c:${empColor(l.empreendimentoSlug)}">${esc(l.empreendimento)}</span></td>
-          <td><b>${esc(l.nome)}</b></td>
-          <td style="white-space:nowrap"><a href="https://wa.me/55${esc(String(l.telefone).replace(/\D/g, ""))}" target="_blank" rel="noopener">${esc(l.telefone)}</a></td>
-          <td>${esc(l.email)}</td>
-          <td>${esc(l.tipologia || "—")}${l.busca ? `<div class="small">${esc(l.busca)}</div>` : ""}</td>
-          <td>${esc(l.origem || "Site")}</td>
-          <td>${canEdit ? `<select data-id="${esc(l.id)}" aria-label="Status de ${esc(l.nome)}">${STATUS.map((s) => `<option ${s === (l.status || "Novo") ? "selected" : ""}>${s}</option>`).join("")}</select>` : esc(l.status || "Novo")}</td>
-        </tr>`).join("") || `<tr><td colspan="8" class="muted">Nenhum lead com esse filtro.</td></tr>`}
-      </tbody></table>`;
-    box.querySelectorAll("select[data-id]").forEach((s) => s.onchange = () => Store.setStatus(s.dataset.id, s.value).catch((e) => { crm.err = "Não foi possível salvar o status."; drawCRM(); }));
-  }
-
-  async function exportCSV() {
-    const cols = ["criadoEm", "empreendimento", "nome", "telefone", "email", "tipologia", "busca", "origem", "status"];
-    const csv = "﻿" + [cols.join(";")].concat(crm.list.map((l) => cols.map((c) => `"${String(l[c] ?? "").replace(/"/g, '""')}"`).join(";"))).join("\n");
-    const filename = "leads-" + new Date().toISOString().slice(0, 10) + ".csv";
-    try {
-      const dl = window.claude && window.claude.use ? await window.claude.use("downloads") : null;
-      if (dl) { await dl.save({ filename, data: csv }); return; }
-    } catch (_) { return; }
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = filename; a.click();
-  }
-
   /* ---------- roteamento por #hash ---------- */
   function currentRoute() { return decodeURIComponent(location.hash.replace(/^#/, "")); }
   let silent = false;
@@ -520,7 +383,7 @@
     closeLead();
     const e = empBySlug(h);
     if (e) renderEmp(e);
-    else if (h === "crm") renderCRM();
+    else if (h === "crm") { location.href = "/admin"; return; }
     else { parseHomeHash(h); renderHome(); }
     window.scrollTo(0, 0);
   }

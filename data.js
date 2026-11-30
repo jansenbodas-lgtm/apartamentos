@@ -2,16 +2,11 @@
    CONFIGURAÇÃO GERAL
    -------------------------------------------------------------------------
    whatsapp      → número que recebe as conversas (só dígitos, com 55 + DDD)
-   crmEndpoint   → URL do Web App do Google Apps Script (ver crm/README.md).
-                   Vazio = os leads ficam no banco do Artifact (claude.ai)
-                   ou, fora dele, no navegador (modo teste).
-   crmToken      → chave usada pela tela de CRM para ler os leads do endpoint.
+   O CRM com todos os leads fica em /admin.
    ========================================================================= */
 window.CONFIG = {
   marca: "Barra Imóveis",
-  whatsapp: "5521999999999",
-  crmEndpoint: "",
-  crmToken: ""
+  whatsapp: "5521999999999"
 };
 
 /* =========================================================================

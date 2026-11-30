@@ -1,37 +1,30 @@
-# Imóveis na Barra: funil de leads
+# Imóveis na Barra: funil de leads + CRM
 
-Site estático (HTML + JS, sem build) com três etapas:
+Site na Cloudflare (Workers + D1) com três etapas e um CRM único:
 
-1. **Busca** (`#inicio`): o lead escolhe **por tipologia** (Studio, 2, 3, 4 quartos, Garden, Cobertura) ou **por preço** (até R$ 600 mil · R$ 600 mil a 1 mi · R$ 1 a 2 mi · acima de R$ 2 mi) e vê os empreendimentos que combinam com a escolha.
-2. **Página do empreendimento** (`#in-the-park`, `#we-barra-living`, `#ox-park`): faixa de preço por planta, lazer, galeria, localização e botões de WhatsApp.
-3. **Pop-up de WhatsApp**: pede nome, telefone e e-mail, grava o lead no CRM **com o empreendimento de origem** e abre o WhatsApp com a mensagem já preenchida.
+1. **Busca** (`/#inicio`): o lead escolhe **por tipologia** ou **por preço** (até R$ 600 mil · R$ 600 mil a 1 mi · R$ 1 a 2 mi · acima de R$ 2 mi).
+2. **Página do empreendimento** (`/#ox-park`, `/#coupe-tower`…): preço por planta, lazer, galeria, localização e botões de WhatsApp.
+3. **Pop-up de WhatsApp**: pede nome, telefone e e-mail, grava o lead no CRM com o empreendimento de origem e abre o WhatsApp.
 
-A tela **CRM** (`#crm`, link "Área do corretor" no rodapé) mostra os leads de todos os empreendimentos juntos, com total por empreendimento, busca, filtro, status do atendimento e exportação em CSV.
+## CRM: `/admin`
 
-## Links prontos para anúncios
+- Um único CRM para todos os empreendimentos, com banco de dados D1 `apartamentos-crm`.
+- **Funil** em colunas: Novo → Em atendimento → Visita agendada → Proposta → Vendido / Perdido. Arraste o card para mudar de etapa (no celular, use o seletor do card).
+- Cada lead mostra o **empreendimento de onde veio** (etiqueta colorida), a busca que fez, a origem (UTM do anúncio), anotações e botão de WhatsApp.
+- Filtros por empreendimento, período e busca; visão em lista; exportação CSV.
 
-| Link | Abre |
+**Senha:** padrão `admin`. Para trocar sem mexer no código: Cloudflare → Workers → `apartamentos` → Settings → Variables and Secrets → adicionar **Secret** `ADMIN_PASSWORD`.
+
+## Arquivos
+
+| Arquivo | O que é |
 |---|---|
-| `index.html#preco-ate-600` | busca já filtrada até R$ 600 mil |
-| `index.html#preco-600-1m` / `#preco-1m-2m` / `#preco-acima-2m` | demais faixas |
-| `index.html#tipo-2q` / `#tipo-3q` / `#tipo-cobertura` … | busca por tipologia |
-| `index.html?utm_source=instagram&utm_campaign=x#ox-park` | página do OX, com origem registrada no lead |
+| `index.html`, `app.js` | site público |
+| `data.js` | WhatsApp, faixas, tipologias e empreendimentos (preços são de referência) |
+| `admin.html` | tela do CRM |
+| `worker.js` | API dos leads (`/api/leads`) |
+| `wrangler.jsonc` | configuração da Cloudflare (Worker + banco D1) |
 
-Os parâmetros `utm_*` ficam salvos e aparecem na coluna **Origem** do CRM.
+## Links para anúncios
 
-## Onde editar
-
-- **`data.js`**: número do WhatsApp, faixas, tipologias e empreendimentos (textos, plantas, preços, lazer, proximidades, imagens). Para um empreendimento novo, copie um bloco e coloque as imagens em `img/`.
-- Os **preços são valores de referência para teste**: os books não trazem preço. Substitua pela tabela de vendas.
-
-## CRM unificado: onde os leads ficam
-
-O site escolhe sozinho, nesta ordem:
-
-1. **Google Planilhas** quando `CONFIG.crmEndpoint` está preenchido. É o modo de produção: qualquer visitante pode enviar lead. Veja `crm/google-apps-script.gs` (passo a passo no topo do arquivo, uns 5 minutos).
-2. **Banco do Artifact** quando a página roda no claude.ai. Bom para testes internos: só quem está logado na sua organização consegue gravar.
-3. **Navegador** (localStorage) em qualquer outro caso. Serve só para teste no próprio computador.
-
-## Publicar
-
-Qualquer hospedagem estática serve (GitHub Pages, Netlify, Vercel, Hostinger…): envie a pasta inteira.
+`/#preco-ate-600`, `/#tipo-3q`, `/?utm_source=instagram&utm_campaign=x#ox-park` etc. Os `utm_*` aparecem na origem do lead.

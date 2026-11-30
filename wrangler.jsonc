@@ -1,9 +1,18 @@
 {
-  // Site estático servido pela Cloudflare (Workers Static Assets)
+  // Site estático + API do CRM (Cloudflare Workers)
   "name": "apartamentos",
+  "main": "worker.js",
   "compatibility_date": "2025-06-01",
   "assets": {
     "directory": "./",
-    "not_found_handling": "single-page-application"
-  }
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "apartamentos-crm",
+      "database_id": "7a588b36-e24f-4721-97f8-6696feac44d0"
+    }
+  ]
 }

@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>CRM Barra Imóveis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: barra superior + filtros, painéis de números, funil em colunas com rolagem horizontal própria; detalhes do lead em gaveta lateral */
+:root{
+  --bg:#EEF3F2; --surface:#FFFFFF; --surface-2:#E3EBE9; --col:#E6EDEB;
+  --ink:#0D2A30; --muted:#566C70; --line:#D0DCD9;
+  --lagoon:#0E6B66; --lagoon-ink:#FFFFFF; --sun:#E9A23B; --wa:#1E9E52; --danger:#B4232C;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"Manrope","Segoe UI",system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0A171A; --surface:#11262A; --surface-2:#183338; --col:#0F2226;
+  --ink:#E6F0EE; --muted:#9DB4B2; --line:#24423F;
+  --lagoon:#3BB3A9; --lagoon-ink:#04201E; --sun:#F0B556; --wa:#2DBE68; --danger:#F07178; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0A171A; --surface:#11262A; --surface-2:#183338; --col:#0F2226;
+  --ink:#E6F0EE; --muted:#9DB4B2; --line:#24423F;
+  --lagoon:#3BB3A9; --lagoon-ink:#04201E; --sun:#F0B556; --wa:#2DBE68; --danger:#F07178; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--f-body)}
+[hidden]{display:none!important}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+h1,h2,h3{font-family:var(--f-display);margin:0;line-height:1.15}
+.pad{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.btn{border:0;border-radius:999px;padding:10px 18px;font-weight:700;display:inline-flex;gap:8px;align-items:center;justify-content:center;text-decoration:none}
+.btn-primary{background:var(--lagoon);color:var(--lagoon-ink)}
+.btn-ghost{background:var(--surface);border:1.5px solid var(--line)}
+.btn-danger{background:transparent;color:var(--danger);border:1.5px solid currentColor}
+.small{font-size:.8rem;color:var(--muted)}
+
+/* Login */
+.login{min-height:100vh;display:grid;place-items:center;padding:24px}
+.login form{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;width:min(380px,100%);display:grid;gap:14px;box-shadow:0 20px 60px rgba(0,0,0,.12)}
+.login input{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:12px 14px;width:100%}
+.err{color:var(--danger);font-size:.88rem}
+.mark{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 50% 120%,var(--sun) 0 38%,transparent 39%),var(--lagoon)}
+
+/* Topo */
+.top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;flex-wrap:wrap}
+.brand{display:flex;gap:10px;align-items:center;font-family:var(--f-display);font-weight:700;font-size:1.1rem;white-space:nowrap}
+.top-actions{display:flex;gap:8px;flex-wrap:wrap}
+.filters{display:flex;gap:10px;flex-wrap:wrap;padding-block:14px;align-items:center}
+.filters input,.filters select{border:1.5px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 12px}
+.filters input{flex:1;min-width:200px}
+.seg{display:inline-flex;background:var(--surface-2);border-radius:999px;padding:3px}
+.seg button{border:0;background:transparent;padding:7px 14px;border-radius:999px;font-weight:700;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+
+/* Números por empreendimento */
+.kpis{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.kpi{flex:0 0 auto;min-width:150px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px;display:grid;gap:2px;text-align:left;border-top:4px solid var(--c,var(--lagoon))}
+.kpi b{font-family:var(--f-display);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.kpi span{font-size:.8rem;color:var(--muted);font-weight:600;white-space:nowrap}
+.kpi[aria-pressed="true"]{outline:2px solid var(--c,var(--lagoon));outline-offset:1px}
+
+/* Funil */
+.board-wrap{overflow-x:auto;padding-block:14px 40px}
+.board{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(270px,1fr);gap:12px;min-width:min-content}
+.col{background:var(--col);border-radius:16px;display:flex;flex-direction:column;min-height:60vh;max-height:calc(100vh - 260px);border:2px dashed transparent}
+.col.over{border-color:var(--lagoon)}
+.col-head{padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:3px solid var(--s)}
+.col-head h3{font-size:.98rem}
+.count{background:var(--surface);border-radius:999px;padding:2px 10px;font-weight:700;font-size:.82rem;font-variant-numeric:tabular-nums}
+.col-body{padding:10px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-content:start;overflow-y:auto;flex:1}
+.empty-col{font-size:.85rem;color:var(--muted);text-align:center;padding:18px 8px;border:1px dashed var(--line);border-radius:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:8px;cursor:grab;box-shadow:0 1px 2px rgba(0,0,0,.05);border-left:5px solid var(--c)}
+.card:active{cursor:grabbing}
+.card.dragging{opacity:.4}
+.card-top{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.card b.name{font-size:.98rem}
+.badge{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:.76rem;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--c) 16%,var(--surface));white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c);flex:none}
+.meta{display:flex;flex-wrap:wrap;min-width:0;overflow-wrap:anywhere;gap:4px 12px;font-size:.8rem;color:var(--muted)}
+.card-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.card{min-width:0}.col{min-width:0}
+.card-actions a,.card-actions button{font-size:.78rem;font-weight:700;border-radius:8px;padding:5px 9px;border:1px solid var(--line);background:var(--bg);text-decoration:none}
+.card-actions a.wa{background:var(--wa);border-color:var(--wa);color:#fff}
+.card select{font-size:.8rem;border:1px solid var(--line);border-radius:8px;padding:4px 6px;background:var(--bg);margin-left:auto;max-width:100%;min-width:0}
+
+/* Lista */
+.table-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;margin-block:14px 40px}
+table{border-collapse:collapse;width:100%;min-width:900px}
+th,td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:.88rem;vertical-align:middle}
+th{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);background:var(--surface-2)}
+tr:last-child td{border-bottom:0}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--bg)}
+
+/* Gaveta */
+.shade{position:fixed;inset:0;background:rgba(5,18,21,.5);z-index:40}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--surface);z-index:41;overflow:auto;padding:22px max(20px,env(safe-area-inset-right,0px)) 30px 22px;display:grid;gap:16px;align-content:start;box-shadow:-20px 0 60px rgba(0,0,0,.2)}
+.drawer dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;margin:0;font-size:.9rem}
+.drawer dt{color:var(--muted)}
+.drawer dd{margin:0;font-weight:600;word-break:break-word}
+.drawer textarea{width:100%;min-height:120px;border:1.5px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);resize:vertical}
+.drawer select{border:1.5px solid var(--line);border-radius:10px;padding:9px;background:var(--bg);width:100%}
+.x{border:0;background:var(--surface-2);width:36px;height:36px;border-radius:50%;font-size:1.2rem;flex:none}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:600;z-index:60}
+</style>
+</head>
+<body>
+
+<section class="login" id="loginView">
+  <form id="loginForm">
+    <div style="display:flex;gap:10px;align-items:center"><span class="mark"></span><h1 style="font-size:1.3rem">CRM Barra Imóveis</h1></div>
+    <p class="small">Leads de todos os empreendimentos em um só lugar.</p>
+    <label for="pw" style="font-weight:700;font-size:.9rem">Senha</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <span class="err" id="loginErr" hidden></span>
+    <button class="btn btn-primary" type="submit">Entrar</button>
+  </form>
+</section>
+
+<div id="appView" hidden>
+  <header class="top">
+    <div class="pad top-in">
+      <div class="brand"><span class="mark"></span>CRM · Leads</div>
+      <div class="top-actions">
+        <button class="btn btn-ghost" type="button" id="reload">Atualizar</button>
+        <button class="btn btn-ghost" type="button" id="csv">Exportar CSV</button>
+        <button class="btn btn-ghost" type="button" id="logout">Sair</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="pad">
+    <div class="filters">
+      <input id="q" type="search" placeholder="Buscar nome, telefone ou e-mail">
+      <select id="fEmp" aria-label="Empreendimento"></select>
+      <select id="fPer" aria-label="Período">
+        <option value="">Todo o período</option>
+        <option value="1">Hoje</option>
+        <option value="7">Últimos 7 dias</option>
+        <option value="30">Últimos 30 dias</option>
+      </select>
+      <div class="seg" role="group" aria-label="Visualização">
+        <button type="button" data-view="board" aria-pressed="true">Funil</button>
+        <button type="button" data-view="list" aria-pressed="false">Lista</button>
+      </div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <p class="err" id="loadErr" hidden></p>
+    <div class="board-wrap" id="boardWrap"><div class="board" id="board"></div></div>
+    <div class="table-wrap" id="listWrap" hidden></div>
+  </main>
+</div>
+
+<div class="shade" id="shade" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Detalhes do lead"></aside>
+<div class="toast" id="toast" hidden></div>
+
+<script src="/data.js"></script>
+<script>
+(function () {
+  "use strict";
+  const ETAPAS = [
+    { id: "Novo", cor: "#E9A23B" }, { id: "Em atendimento", cor: "#3A86C8" }, { id: "Visita agendada", cor: "#8A5CC2" },
+    { id: "Proposta", cor: "#0E8F86" }, { id: "Vendido", cor: "#1E9E52" }, { id: "Perdido", cor: "#9AA5A7" }
+  ];
+  const EMPS = window.EMPREENDIMENTOS || [];
+  const $ = (s) => document.querySelector(s);
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const corEmp = (slug) => (EMPS.find((e) => e.slug === slug) || {}).cor || "#7A8B8E";
+  const st = { pw: "", leads: [], view: "board", emp: "", q: "", per: "" };
+  try { st.pw = sessionStorage.getItem("crm_pw") || ""; } catch (_) {}
+
+  async function call(path, opts = {}) {
+    const r = await fetch(path, { ...opts, headers: { "content-type": "application/json", "x-admin-password": st.pw, ...(opts.headers || {}) } });
+    if (r.status === 401) { logout(); throw new Error("Senha incorreta"); }
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.error || "Erro " + r.status);
+    return j;
+  }
+  function toast(msg) { const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2200); }
+
+  /* ----- login ----- */
+  $("#loginForm").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    st.pw = $("#pw").value;
+    $("#loginErr").hidden = true;
+    try {
+      const r = await fetch("/api/login", { method: "POST", headers: { "x-admin-password": st.pw } });
+      if (!r.ok) throw new Error(r.status === 401 ? "Senha incorreta." : "Servidor indisponível (" + r.status + ").");
+      try { sessionStorage.setItem("crm_pw", st.pw); } catch (_) {}
+      enter();
+    } catch (err) { $("#loginErr").textContent = err.message === "Failed to fetch" ? "Sem conexão com o servidor." : err.message; $("#loginErr").hidden = false; }
+  });
+  function logout() { st.pw = ""; try { sessionStorage.removeItem("crm_pw"); } catch (_) {} $("#appView").hidden = true; $("#loginView").hidden = false; }
+  $("#logout").onclick = logout;
+
+  function enter() { $("#loginView").hidden = true; $("#appView").hidden = false; fillEmpFilter(); load(); }
+
+  /* ----- dados ----- */
+  async function load() {
+    $("#loadErr").hidden = true;
+    try { const j = await call("/api/leads"); st.leads = j.leads || []; render(); }
+    catch (err) { $("#loadErr").textContent = "Não foi possível carregar os leads: " + err.message; $("#loadErr").hidden = false; }
+  }
+  $("#reload").onclick = () => load().then(() => toast("Leads atualizados"));
+  setInterval(() => { if (!$("#appView").hidden && document.visibilityState === "visible" && $("#drawer").hidden) load(); }, 60000);
+
+  async function setStatus(id, status) {
+    const l = st.leads.find((x) => x.id === id); if (!l || l.status === status) return;
+    const old = l.status; l.status = status; render();
+    try { await call("/api/leads/" + id, { method: "PATCH", body: JSON.stringify({ status }) }); toast("Movido para " + status); }
+    catch (err) { l.status = old; render(); toast("Não foi possível mover: " + err.message); }
+  }
+
+  /* ----- filtros ----- */
+  function fillEmpFilter() {
+    const slugs = new Set(EMPS.map((e) => e.slug));
+    $("#fEmp").innerHTML = `<option value="">Todos os empreendimentos</option>` +
+      EMPS.map((e) => `<option value="${e.slug}">${esc(e.nome + " " + e.assinatura)}</option>`).join("") +
+      `<option value="geral">Busca geral (sem empreendimento)</option>`;
+  }
+  $("#q").oninput = (e) => { st.q = e.target.value.toLowerCase(); render(); };
+  $("#fEmp").onchange = (e) => { st.emp = e.target.value; render(); };
+  $("#fPer").onchange = (e) => { st.per = e.target.value; render(); };
+  document.querySelectorAll("[data-view]").forEach((b) => b.onclick = () => {
+    st.view = b.dataset.view;
+    document.querySelectorAll("[data-view]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    render();
+  });
+
+  function filtered(ignoreEmp) {
+    const digits = st.q.replace(/\D/g, "");
+    const since = st.per ? (st.per === "1" ? new Date(new Date().toDateString()).getTime() : Date.now() - (+st.per) * 864e5) : 0;
+    return st.leads.filter((l) =>
+      (ignoreEmp || !st.emp || l.empreendimentoSlug === st.emp) &&
+      (!since || new Date(l.criadoEm).getTime() >= since) &&
+      (!st.q || (l.nome || "").toLowerCase().includes(st.q) || (l.email || "").toLowerCase().includes(st.q) || (digits && (l.telefone || "").replace(/\D/g, "").includes(digits))));
+  }
+
+  const ago = (iso) => {
+    const m = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
+    if (m < 1) return "agora"; if (m < 60) return m + " min"; const h = Math.round(m / 60); if (h < 24) return h + " h";
+    const d = Math.round(h / 24); return d === 1 ? "ontem" : d + " dias";
+  };
+  const waLink = (tel, nome, emp) => "https://wa.me/55" + String(tel).replace(/\D/g, "").replace(/^55(?=\d{10,11}$)/, "") + "?text=" + encodeURIComponent(`Olá ${nome.split(" ")[0]}, tudo bem? Aqui é da equipe do ${emp}. Recebi seu contato pelo site!`);
+
+  /* ----- render ----- */
+  function render() {
+    // KPIs
+    const base = filtered(true), counts = {};
+    base.forEach((l) => counts[l.empreendimentoSlug || "geral"] = (counts[l.empreendimentoSlug || "geral"] || 0) + 1);
+    const kpiList = EMPS.filter((e) => counts[e.slug]).concat(counts.geral ? [{ slug: "geral", nome: "Busca geral", assinatura: "", cor: "#7A8B8E" }] : []);
+    $("#kpis").innerHTML = `<button class="kpi" type="button" data-kpi="" aria-pressed="${!st.emp}"><b>${base.length}</b><span>Todos os leads</span></button>` +
+      kpiList.map((e) => `<button class="kpi" type="button" data-kpi="${e.slug}" aria-pressed="${st.emp === e.slug}" style="--c:${e.cor}"><b>${counts[e.slug]}</b><span>${esc((e.nome + " " + e.assinatura).trim())}</span></button>`).join("");
+    document.querySelectorAll("[data-kpi]").forEach((b) => b.onclick = () => { st.emp = st.emp === b.dataset.kpi ? "" : b.dataset.kpi; $("#fEmp").value = st.emp; render(); });
+
+    const rows = filtered(false);
+    $("#boardWrap").hidden = st.view !== "board"; $("#listWrap").hidden = st.view !== "list";
+    if (st.view === "board") renderBoard(rows); else renderList(rows);
+  }
+
+  function cardHTML(l) {
+    const c = corEmp(l.empreendimentoSlug);
+    return `<article class="card" draggable="true" data-id="${esc(l.id)}" style="--c:${c}">
+      <div class="card-top"><b class="name">${esc(l.nome)}</b><span class="small" title="${esc(new Date(l.criadoEm).toLocaleString("pt-BR"))}">${ago(l.criadoEm)}</span></div>
+      <span class="badge" style="--c:${c}">${esc(l.empreendimento || "Busca geral")}</span>
+      <div class="meta"><span>${esc(l.telefone)}</span>${l.tipologia ? `<span>${esc(l.tipologia)}</span>` : ""}<span>${esc(l.origem || "Site")}</span></div>
+      <div class="card-actions">
+        <a class="wa" href="${waLink(l.telefone, l.nome, l.empreendimento || "atendimento")}" target="_blank" rel="noopener">WhatsApp</a>
+        <button type="button" data-open="${esc(l.id)}">Detalhes</button>
+        <select data-move="${esc(l.id)}" aria-label="Mover ${esc(l.nome)} para">${ETAPAS.map((e) => `<option ${e.id === l.status ? "selected" : ""}>${e.id}</option>`).join("")}</select>
+      </div>
+    </article>`;
+  }
+
+  function renderBoard(rows) {
+    $("#board").innerHTML = ETAPAS.map((e) => {
+      const items = rows.filter((l) => (l.status || "Novo") === e.id);
+      return `<section class="col" data-col="${e.id}" style="--s:${e.cor}">
+        <div class="col-head"><h3>${e.id}</h3><span class="count">${items.length}</span></div>
+        <div class="col-body">${items.map(cardHTML).join("") || `<div class="empty-col">Arraste um lead para cá</div>`}</div>
+      </section>`;
+    }).join("");
+    bindCards($("#board"));
+    document.querySelectorAll(".card").forEach((c) => {
+      c.addEventListener("dragstart", (ev) => { ev.dataTransfer.setData("text/plain", c.dataset.id); c.classList.add("dragging"); });
+      c.addEventListener("dragend", () => c.classList.remove("dragging"));
+    });
+    document.querySelectorAll(".col").forEach((col) => {
+      col.addEventListener("dragover", (ev) => { ev.preventDefault(); col.classList.add("over"); });
+      col.addEventListener("dragleave", () => col.classList.remove("over"));
+      col.addEventListener("drop", (ev) => { ev.preventDefault(); col.classList.remove("over"); setStatus(ev.dataTransfer.getData("text/plain"), col.dataset.col); });
+    });
+  }
+
+  function renderList(rows) {
+    $("#listWrap").innerHTML = rows.length ? `<table>
+      <thead><tr><th>Data</th><th>Empreendimento</th><th>Nome</th><th>Telefone</th><th>E-mail</th><th>Interesse</th><th>Origem</th><th>Etapa</th></tr></thead>
+      <tbody>${rows.map((l) => `<tr data-open="${esc(l.id)}">
+        <td style="white-space:nowrap">${esc(new Date(l.criadoEm).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" }))}</td>
+        <td><span class="badge" style="--c:${corEmp(l.empreendimentoSlug)}">${esc(l.empreendimento || "Busca geral")}</span></td>
+        <td><b>${esc(l.nome)}</b></td><td style="white-space:nowrap">${esc(l.telefone)}</td><td>${esc(l.email)}</td>
+        <td>${esc(l.tipologia || "—")}</td><td>${esc(l.origem || "Site")}</td><td>${esc(l.status)}</td></tr>`).join("")}</tbody></table>`
+      : `<p class="small" style="padding:20px">Nenhum lead com esses filtros.</p>`;
+    bindCards($("#listWrap"));
+  }
+
+  function bindCards(root) {
+    root.querySelectorAll("[data-open]").forEach((b) => b.onclick = (ev) => { if (ev.target.closest("a,select")) return; openLead(b.dataset.open); });
+    root.querySelectorAll("[data-move]").forEach((s) => { s.onclick = (ev) => ev.stopPropagation(); s.onchange = () => setStatus(s.dataset.move, s.value); });
+  }
+
+  /* ----- gaveta de detalhes ----- */
+  function openLead(id) {
+    const l = st.leads.find((x) => x.id === id); if (!l) return;
+    const c = corEmp(l.empreendimentoSlug), u = l.utm || {};
+    $("#drawer").innerHTML = `
+      <div style="display:flex;justify-content:space-between;gap:12px;align-items:start">
+        <div style="display:grid;gap:6px"><span class="badge" style="--c:${c}">${esc(l.empreendimento || "Busca geral")}</span><h2>${esc(l.nome)}</h2></div>
+        <button class="x" type="button" id="dClose" aria-label="Fechar">×</button>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn btn-primary" style="background:var(--wa)" href="${waLink(l.telefone, l.nome, l.empreendimento || "atendimento")}" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+      <dl>
+        <dt>Telefone</dt><dd>${esc(l.telefone)}</dd>
+        <dt>E-mail</dt><dd>${esc(l.email || "—")}</dd>
+        <dt>Empreendimento</dt><dd>${esc(l.empreendimento || "Busca geral")}</dd>
+        <dt>Interesse</dt><dd>${esc(l.tipologia || "—")}</dd>
+        <dt>Busca feita</dt><dd>${esc(l.busca || "—")}</dd>
+        <dt>Origem</dt><dd>${esc(l.origem || "Site")}</dd>
+        ${u.utm_campaign ? `<dt>Campanha</dt><dd>${esc(u.utm_campaign)}</dd>` : ""}
+        ${u.utm_content ? `<dt>Anúncio</dt><dd>${esc(u.utm_content)}</dd>` : ""}
+        <dt>Entrou em</dt><dd>${esc(new Date(l.criadoEm).toLocaleString("pt-BR"))}</dd>
+        <dt>Aceite de contato</dt><dd>${l.aceiteContato ? "Sim" : "Não"}</dd>
+      </dl>
+      <label style="display:grid;gap:6px"><b>Etapa do funil</b>
+        <select id="dStatus">${ETAPAS.map((e) => `<option ${e.id === l.status ? "selected" : ""}>${e.id}</option>`).join("")}</select></label>
+      <label style="display:grid;gap:6px"><b>Anotações</b>
+        <textarea id="dNotas" placeholder="Ex.: prefere 3 quartos, visita marcada sábado às 10h">${esc(l.notas || "")}</textarea></label>
+      <div style="display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap">
+        <button class="btn btn-primary" type="button" id="dSave">Salvar</button>
+        <button class="btn btn-danger" type="button" id="dDel">Excluir lead</button>
+      </div>
+      <p class="small" id="dConfirm" hidden>Excluir não tem volta. <button class="btn btn-danger" type="button" id="dDelYes" style="padding:6px 12px">Confirmar exclusão</button></p>`;
+    $("#drawer").hidden = false; $("#shade").hidden = false;
+    $("#dClose").onclick = closeDrawer;
+    $("#dSave").onclick = async () => {
+      const status = $("#dStatus").value, notas = $("#dNotas").value;
+      try { await call("/api/leads/" + id, { method: "PATCH", body: JSON.stringify({ status, notas }) }); l.status = status; l.notas = notas; render(); closeDrawer(); toast("Lead salvo"); }
+      catch (err) { toast("Não foi possível salvar: " + err.message); }
+    };
+    $("#dDel").onclick = () => { $("#dConfirm").hidden = false; };
+    $("#dDelYes").onclick = async () => {
+      try { await call("/api/leads/" + id, { method: "DELETE" }); st.leads = st.leads.filter((x) => x.id !== id); render(); closeDrawer(); toast("Lead excluído"); }
+      catch (err) { toast("Não foi possível excluir: " + err.message); }
+    };
+  }
+  function closeDrawer() { $("#drawer").hidden = true; $("#shade").hidden = true; }
+  $("#shade").onclick = closeDrawer;
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
+
+  /* ----- CSV ----- */
+  $("#csv").onclick = () => {
+    const cols = [["criadoEm", "Data"], ["empreendimento", "Empreendimento"], ["nome", "Nome"], ["telefone", "Telefone"], ["email", "E-mail"], ["tipologia", "Interesse"], ["busca", "Busca"], ["origem", "Origem"], ["status", "Etapa"], ["notas", "Anotações"]];
+    const rows = filtered(false);
+    const csv = "﻿" + [cols.map((c) => c[1]).join(";")].concat(rows.map((l) => cols.map(([k]) => `"${String(l[k] ?? "").replace(/"/g, '""')}"`).join(";"))).join("\n");
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" }));
+    a.download = "leads-" + new Date().toISOString().slice(0, 10) + ".csv"; a.click();
+  };
+
+  if (st.pw) { fetch("/api/login", { method: "POST", headers: { "x-admin-password": st.pw } }).then((r) => r.ok ? enter() : logout()).catch(() => {}); }
+})();
+</script>
+</body>
+</html>
