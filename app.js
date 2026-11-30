@@ -91,7 +91,7 @@
 
   function renderHome(keepScroll) {
     document.title = "Imóveis na Barra";
-    const qtd = (n) => n ? n + (n > 1 ? " empreendimentos" : " empreendimento") : "em breve";
+    const qtd = (n) => n ? n + (n > 1 ? " opções" : " opção") : "em breve";
     const opts = state.aba === "tipologia"
       ? TIPOS.map((t) => {
           const us = EMPS.flatMap((e) => e.unidades.filter((u) => u.tipo === t.id));

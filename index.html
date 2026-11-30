@@ -380,6 +380,63 @@ footer a{color:var(--muted)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr);padding-block:32px 140px}.mosaic{height:clamp(300px,80vw,460px)}}
+
+/* ===== Ajustes responsivos ===== */
+@media (max-width:1000px){
+  .e-plans{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .e-wants{grid-template-columns:minmax(0,1fr)}
+  .e-want{grid-template-columns:minmax(0,1fr)}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+}
+@media (max-width:640px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat{border-left:0;padding:12px 0}
+  .stat:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .card-over{right:auto;max-width:58%}
+  .card-over h3{font-size:1.55rem}
+  .thumb{width:72px;border-width:2px}
+  .thumbs{right:10px;bottom:-20px}
+  .card-body{padding:26px 16px 16px}
+  .e-hero{min-height:auto}
+  .e-hero-in{padding-block:20px 28px;min-height:clamp(480px,88vh,700px)}
+  .e-hero h1{font-size:clamp(2.2rem,11vw,3rem)}
+  .e-claim{font-size:1.1rem}
+  .e-hero-cta{width:100%}
+  .e-hero-cta .btn{flex:1 1 auto}
+  .e-scarcity{font-size:.82rem;border-radius:14px}
+  .e-plans{grid-template-columns:minmax(0,1fr)}
+  .e-plan{padding:18px}
+  .e-section{padding-block:44px;gap:22px}
+  .e-head-row{align-items:start}
+  .c-nav{width:36px;height:36px;font-size:1.4rem}
+  .c-prev{left:8px}.c-next{right:8px}
+  .c-thumb{width:84px}
+  .e-near{padding:4px 16px}
+  .e-urgency{padding:16px}
+  .e-urgency .btn,.e-plan-foot .btn{width:100%}
+  .e-final-in .e-hero-cta{flex-direction:column}
+  .cta-band{grid-template-columns:minmax(0,1fr)}
+  .cta-band .btn{width:100%}
+  .hero-cta .btn{flex:1 1 auto}
+}
+@media (max-width:640px){
+  .e-plan-view{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .e-plan-view img{min-width:640px;max-height:none}
+  .e-zoom{position:sticky;left:calc(100% - 96px);bottom:10px;display:inline-block;margin:-44px 0 10px}
+}
+@media (max-width:420px){
+  .top-in,.top .wrap{gap:8px}
+  .brand{font-size:1rem;gap:8px}
+  .brand-mark{width:26px;height:26px}
+  .top nav a{padding:8px 8px;font-size:.85rem}
+  .top nav a[href="#inicio"]{display:none}
+  .chip{padding:12px}
+  .chip .big{font-size:1.02rem}
+  .hero h1{font-size:2.2rem}
+}
 </style>
 </head>
 <body>
