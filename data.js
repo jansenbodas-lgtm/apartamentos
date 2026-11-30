@@ -89,7 +89,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/in-the-park/capa.jpg",
     localFoto: "img/e/in-the-park/local.jpg",
-    plantas: ["img/e/in-the-park/planta-0.jpg", "img/e/in-the-park/planta-1.jpg"],
+    plantas: [{"src": "img/e/in-the-park/planta-0.jpg", "tipo": "Studio ou sala e quarto"}, {"src": "img/e/in-the-park/planta-1.jpg", "tipo": "Studio ou sala e quarto"}],
     galeria: [
       {"src": "img/e/in-the-park/00.jpg", "legenda": "Acesso", "cat": "fachada"},
       {"src": "img/e/in-the-park/01.jpg", "legenda": "Cidade Jardim ao entardecer", "cat": "vista"},
@@ -166,7 +166,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/we-barra-living/capa.jpg",
     localFoto: "img/e/we-barra-living/local.jpg",
-    plantas: ["img/e/we-barra-living/planta-0.jpg", "img/e/we-barra-living/planta-1.jpg", "img/e/we-barra-living/planta-2.jpg", "img/e/we-barra-living/planta-3.jpg", "img/e/we-barra-living/planta-4.jpg"],
+    plantas: [{"src": "img/e/we-barra-living/planta-0.jpg", "tipo": "4 quartos"}, {"src": "img/e/we-barra-living/planta-1.jpg", "tipo": "4 quartos e cobertura linear 3 suítes"}, {"src": "img/e/we-barra-living/planta-2.jpg", "tipo": "Cobertura duplex 3 quartos"}, {"src": "img/e/we-barra-living/planta-3.jpg", "tipo": "Cobertura duplex 4 quartos"}],
     galeria: [
       {"src": "img/e/we-barra-living/00.jpg", "legenda": "Fachada", "cat": "fachada"},
       {"src": "img/e/we-barra-living/01.jpg", "legenda": "Fachada ao anoitecer", "cat": "fachada"},
@@ -246,7 +246,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/ox-park/capa.jpg",
     localFoto: "img/e/ox-park/local.jpg",
-    plantas: ["img/e/ox-park/planta-0.jpg", "img/e/ox-park/planta-1.jpg", "img/e/ox-park/planta-2.jpg", "img/e/ox-park/planta-3.jpg"],
+    plantas: [{"src": "img/e/ox-park/planta-0.jpg", "tipo": "Garden 3 quartos"}, {"src": "img/e/ox-park/planta-1.jpg", "tipo": "Garden 3 quartos"}, {"src": "img/e/ox-park/planta-2.jpg", "tipo": "Apartamento 3 quartos"}, {"src": "img/e/ox-park/planta-3.jpg", "tipo": "Cobertura duplex 4 suítes"}],
     galeria: [
       {"src": "img/e/ox-park/00.jpg", "legenda": "Acesso", "cat": "fachada"},
       {"src": "img/e/ox-park/01.jpg", "legenda": "Fachadas e lazer", "cat": "fachada"},
@@ -325,7 +325,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/coupe-tower/capa.jpg",
     localFoto: "img/e/coupe-tower/local.jpg",
-    plantas: ["img/e/coupe-tower/planta-0.jpg", "img/e/coupe-tower/planta-1.jpg", "img/e/coupe-tower/planta-2.jpg", "img/e/coupe-tower/planta-3.jpg"],
+    plantas: [{"src": "img/e/coupe-tower/planta-0.jpg", "tipo": "2 e 3 quartos"}, {"src": "img/e/coupe-tower/planta-1.jpg", "tipo": "2 quartos"}, {"src": "img/e/coupe-tower/planta-2.jpg", "tipo": "Cobertura linear 3 suítes"}, {"src": "img/e/coupe-tower/planta-3.jpg", "tipo": "4 suítes"}],
     galeria: [
       {"src": "img/e/coupe-tower/00.jpg", "legenda": "Coupé Tower", "cat": "fachada"},
       {"src": "img/e/coupe-tower/01.jpg", "legenda": "Fachada", "cat": "fachada"},
@@ -402,7 +402,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/orygem/capa.jpg",
     localFoto: "img/e/orygem/local.jpg",
-    plantas: ["img/e/orygem/planta-0.jpg", "img/e/orygem/planta-1.jpg", "img/e/orygem/planta-2.jpg"],
+    plantas: [{"src": "img/e/orygem/planta-0.jpg", "tipo": "3 quartos"}, {"src": "img/e/orygem/planta-1.jpg", "tipo": "3 quartos"}, {"src": "img/e/orygem/planta-2.jpg", "tipo": "3 suítes"}],
     galeria: [
       {"src": "img/e/orygem/00.jpg", "legenda": "Acesso", "cat": "fachada"},
       {"src": "img/e/orygem/01.jpg", "legenda": "Lobby", "cat": "fachada"},
@@ -478,7 +478,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/majestic/capa.jpg",
     localFoto: "img/e/majestic/local.jpg",
-    plantas: ["img/e/majestic/planta-0.jpg", "img/e/majestic/planta-1.jpg"],
+    plantas: [{"src": "img/e/majestic/planta-0.jpg", "tipo": "4 suítes"}, {"src": "img/e/majestic/planta-1.jpg", "tipo": "4 suítes"}],
     galeria: [
       {"src": "img/e/majestic/00.jpg", "legenda": "Portaria", "cat": "fachada"},
       {"src": "img/e/majestic/01.jpg", "legenda": "Acesso", "cat": "fachada"},
@@ -553,7 +553,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/living-parque-jardim-lirio/capa.jpg",
     localFoto: "img/e/living-parque-jardim-lirio/local.jpg",
-    plantas: ["img/e/living-parque-jardim-lirio/planta-0.jpg", "img/e/living-parque-jardim-lirio/planta-1.jpg", "img/e/living-parque-jardim-lirio/planta-2.jpg", "img/e/living-parque-jardim-lirio/planta-3.jpg", "img/e/living-parque-jardim-lirio/planta-4.jpg"],
+    plantas: [{"src": "img/e/living-parque-jardim-lirio/planta-0.jpg", "tipo": "Garden 2 quartos com suíte"}, {"src": "img/e/living-parque-jardim-lirio/planta-1.jpg", "tipo": "Garden 2 quartos"}, {"src": "img/e/living-parque-jardim-lirio/planta-2.jpg", "tipo": "2 quartos com suíte"}, {"src": "img/e/living-parque-jardim-lirio/planta-3.jpg", "tipo": "2 quartos"}],
     galeria: [
       {"src": "img/e/living-parque-jardim-lirio/00.jpg", "legenda": "Acesso", "cat": "fachada"},
       {"src": "img/e/living-parque-jardim-lirio/01.jpg", "legenda": "Shopping Metropolitano", "cat": "vista"},
@@ -627,7 +627,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/living-vista-parque/capa.jpg",
     localFoto: "img/e/living-vista-parque/local.jpg",
-    plantas: ["img/e/living-vista-parque/planta-0.jpg", "img/e/living-vista-parque/planta-1.jpg"],
+    plantas: [{"src": "img/e/living-vista-parque/planta-0.jpg", "tipo": "2 quartos"}, {"src": "img/e/living-vista-parque/planta-1.jpg", "tipo": "2 quartos"}],
     galeria: [
       {"src": "img/e/living-vista-parque/00.jpg", "legenda": "Fachada", "cat": "fachada"},
       {"src": "img/e/living-vista-parque/01.jpg", "legenda": "Fachada e lazer", "cat": "fachada"},
@@ -699,7 +699,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/on-resort/capa.jpg",
     localFoto: "img/e/on-resort/local.jpg",
-    plantas: ["img/e/on-resort/planta-0.jpg", "img/e/on-resort/planta-1.jpg", "img/e/on-resort/planta-2.jpg", "img/e/on-resort/planta-3.jpg"],
+    plantas: [{"src": "img/e/on-resort/planta-0.jpg", "tipo": "Garden studio ou 1 quarto"}, {"src": "img/e/on-resort/planta-1.jpg", "tipo": "Garden studio ou 1 quarto"}, {"src": "img/e/on-resort/planta-2.jpg", "tipo": "Studio"}, {"src": "img/e/on-resort/planta-3.jpg", "tipo": "Studio ou 1 quarto"}],
     galeria: [
       {"src": "img/e/on-resort/00.jpg", "legenda": "Acesso", "cat": "fachada"},
       {"src": "img/e/on-resort/01.jpg", "legenda": "Lobby", "cat": "fachada"},
@@ -776,7 +776,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/latitud/capa.jpg",
     localFoto: "img/e/latitud/local.jpg",
-    plantas: ["img/e/latitud/planta-0.jpg", "img/e/latitud/planta-1.jpg", "img/e/latitud/planta-2.jpg", "img/e/latitud/planta-3.jpg"],
+    plantas: [{"src": "img/e/latitud/planta-0.jpg", "tipo": "3 quartos"}, {"src": "img/e/latitud/planta-1.jpg", "tipo": "3 quartos"}, {"src": "img/e/latitud/planta-2.jpg", "tipo": "4 quartos"}, {"src": "img/e/latitud/planta-3.jpg", "tipo": "4 quartos"}],
     galeria: [
       {"src": "img/e/latitud/00.jpg", "legenda": "Acesso", "cat": "fachada"},
       {"src": "img/e/latitud/01.jpg", "legenda": "Lobby", "cat": "fachada"},
@@ -853,7 +853,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/wave-by-yoo/capa.jpg",
     localFoto: "img/e/wave-by-yoo/local.jpg",
-    plantas: ["img/e/wave-by-yoo/planta-0.jpg", "img/e/wave-by-yoo/planta-1.jpg", "img/e/wave-by-yoo/planta-2.jpg", "img/e/wave-by-yoo/planta-3.jpg"],
+    plantas: [{"src": "img/e/wave-by-yoo/planta-0.jpg", "tipo": "Garden 3 suítes"}, {"src": "img/e/wave-by-yoo/planta-1.jpg", "tipo": "Garden 3 quartos"}, {"src": "img/e/wave-by-yoo/planta-2.jpg", "tipo": "3 quartos"}, {"src": "img/e/wave-by-yoo/planta-3.jpg", "tipo": "3 suítes"}],
     galeria: [
       {"src": "img/e/wave-by-yoo/00.jpg", "legenda": "Fachada", "cat": "fachada"},
       {"src": "img/e/wave-by-yoo/01.jpg", "legenda": "Edifício", "cat": "fachada"},
@@ -932,7 +932,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/concept/capa.jpg",
     localFoto: "img/e/concept/local.jpg",
-    plantas: ["img/e/concept/planta-0.jpg", "img/e/concept/planta-1.jpg", "img/e/concept/planta-2.jpg", "img/e/concept/planta-3.jpg"],
+    plantas: [{"src": "img/e/concept/planta-0.jpg", "tipo": "4 quartos"}, {"src": "img/e/concept/planta-1.jpg", "tipo": "3 suítes"}, {"src": "img/e/concept/planta-2.jpg", "tipo": "Cobertura linear 3 suítes"}, {"src": "img/e/concept/planta-3.jpg", "tipo": "4 suítes"}],
     galeria: [
       {"src": "img/e/concept/00.jpg", "legenda": "Fachada", "cat": "fachada"},
       {"src": "img/e/concept/01.jpg", "legenda": "Edifício", "cat": "fachada"},
@@ -1007,7 +1007,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/woods/capa.jpg",
     localFoto: "img/e/woods/local.jpg",
-    plantas: ["img/e/woods/planta-0.jpg", "img/e/woods/planta-1.jpg", "img/e/woods/planta-2.jpg", "img/e/woods/planta-3.jpg"],
+    plantas: [{"src": "img/e/woods/planta-0.jpg", "tipo": "Garden 4 quartos"}, {"src": "img/e/woods/planta-1.jpg", "tipo": "Garden 3 quartos"}, {"src": "img/e/woods/planta-2.jpg", "tipo": "Apartamento 3 e 4 quartos"}, {"src": "img/e/woods/planta-3.jpg", "tipo": "Cobertura duplex 4 suítes"}],
     galeria: [
       {"src": "img/e/woods/00.jpg", "legenda": "Acesso", "cat": "fachada"},
       {"src": "img/e/woods/01.jpg", "legenda": "Fachada", "cat": "fachada"},
@@ -1086,7 +1086,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/endless/capa.jpg",
     localFoto: "img/e/endless/local.jpg",
-    plantas: ["img/e/endless/planta-0.jpg", "img/e/endless/planta-1.jpg", "img/e/endless/planta-2.jpg", "img/e/endless/planta-3.jpg"],
+    plantas: [{"src": "img/e/endless/planta-0.jpg", "tipo": "Garden 2 e 3 quartos"}, {"src": "img/e/endless/planta-1.jpg", "tipo": "Garden 3 e 4 quartos"}, {"src": "img/e/endless/planta-2.jpg", "tipo": "Apartamento 4 quartos"}, {"src": "img/e/endless/planta-3.jpg", "tipo": "Cobertura duplex 4 suítes"}],
     galeria: [
       {"src": "img/e/endless/00.jpg", "legenda": "Acesso", "cat": "fachada"},
       {"src": "img/e/endless/01.jpg", "legenda": "Endless Mall", "cat": "fachada"},

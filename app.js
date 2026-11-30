@@ -239,6 +239,12 @@
     return "lazer";
   }
 
+  function plantasRot(pls) {
+    const n = {}, tot = {};
+    pls.forEach((p) => tot[p.tipo] = (tot[p.tipo] || 0) + 1);
+    return pls.map((p) => { n[p.tipo] = (n[p.tipo] || 0) + 1; return tot[p.tipo] > 1 ? p.tipo + " · opção " + "ABCD"[n[p.tipo] - 1] : p.tipo; });
+  }
+
   function renderEmp(e) {
     document.title = e.nome + " " + e.assinatura;
     const t = e.tema || { escuro: "#0D2A30", acento: "#E9A23B" };
@@ -321,10 +327,10 @@
         <div class="wrap e-section">
           <div class="e-head e-head-row">
             <div><span class="e-kicker">Plantas</span><h2>Escolha a planta ideal para você</h2></div>
-            <div class="e-chips e-chips-dark" id="plTabs">${e.plantas.map((_, k) => `<button type="button" class="e-chip" data-pl="${k}" aria-pressed="${k === 0}">Planta ${k + 1}</button>`).join("")}</div>
+            <div class="e-chips e-chips-dark" id="plTabs">${plantasRot(e.plantas).map((t, k) => `<button type="button" class="e-chip" data-pl="${k}" aria-pressed="${k === 0}">${esc(t)}</button>`).join("")}</div>
           </div>
-          <a class="e-plan-view" id="plView" href="${esc(e.plantas[0])}" target="_blank" rel="noopener" title="Abrir planta em tamanho real">
-            <img id="plImg" src="${esc(e.plantas[0])}" alt="Planta ilustrativa do ${esc(e.nome)}" loading="lazy">
+          <a class="e-plan-view" id="plView" href="${esc(e.plantas[0].src)}" target="_blank" rel="noopener" title="Abrir planta em tamanho real">
+            <img id="plImg" src="${esc(e.plantas[0].src)}" alt="Planta ilustrativa: ${esc(e.plantas[0].tipo)}" loading="lazy">
             <span class="e-zoom">Ampliar</span>
           </a>
           <div class="e-plan-foot">
@@ -375,8 +381,8 @@
     bindLeadButtons();
     setupCarousel(fotos);
     document.querySelectorAll("[data-pl]").forEach((b) => b.onclick = () => {
-      const src = e.plantas[+b.dataset.pl];
-      $("#plImg").src = src; $("#plView").href = src;
+      const pl = e.plantas[+b.dataset.pl];
+      $("#plImg").src = pl.src; $("#plImg").alt = "Planta ilustrativa: " + pl.tipo; $("#plView").href = pl.src;
       document.querySelectorAll("[data-pl]").forEach((x) => x.setAttribute("aria-pressed", x === b));
     });
   }
