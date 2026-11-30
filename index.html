@@ -137,7 +137,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .chip[aria-pressed="true"] small{color:var(--lagoon-ink);opacity:.85}
 
 /* Números */
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:22px;border-block:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:22px;border-block:1px solid var(--line)}
 .stat{padding:16px 18px;display:grid;gap:2px;border-left:1px solid var(--line)}
 .stat:first-child{border-left:0;padding-left:0}
 .stat b{font-family:var(--f-display);font-size:clamp(1.2rem,2.2vw,1.6rem);font-variant-numeric:tabular-nums}
@@ -470,10 +470,10 @@ footer .jbi{color:var(--muted)}
   .grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 }
 @media (max-width:640px){
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stat{border-left:0;padding:12px 0}
-  .stat:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
-  .stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .stats{grid-template-columns:minmax(0,1fr)}
+  .stat{border-left:0;padding:12px 0;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .stat span{text-align:right}
+  .stat + .stat{border-top:1px solid var(--line)}
   .card-over{right:auto;max-width:58%}
   .card-over h3{font-size:1.55rem}
   .thumb{width:72px;border-width:2px}

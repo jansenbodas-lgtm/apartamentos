@@ -110,7 +110,6 @@
       : "Opções " + (FAIXAS.find((f) => f.id === state.sel) || {}).label.replace(/^Até/, "até").replace(/^R\$/, "de R$").replace(/^Acima/, "acima");
     ultimaBusca = state.sel ? (state.aba === "tipologia" ? "Busca por tipologia: " + tipoLabel(state.sel) : "Busca por preço: " + (FAIXAS.find((f) => f.id === state.sel) || {}).label) : "";
 
-    const all = EMPS.flatMap((e) => precos(e.unidades));
     const bairros = [...new Set(EMPS.map((e) => e.bairro.split(" · ")[0]))];
     const mosaic = (window.HERO_MOSAICO || []).filter((m) => empBySlug(m.slug)).slice(0, 6);
 
@@ -148,7 +147,6 @@
         <a class="imo-banner" href="#imovometro"><span>Não sabe quanto pode investir? <b>Use o Imovômetro</b> e veja o que cabe no seu bolso.</span><span aria-hidden="true">→</span></a>
         <div class="stats">
           <div class="stat"><b>${EMPS.length}</b><span>lançamentos selecionados</span></div>
-          <div class="stat"><b>${brl(Math.min(...all))}</b><span>menor valor de entrada</span></div>
           <div class="stat"><b>${TIPOS.filter((t) => EMPS.some((e) => e.unidades.some((u) => u.tipo === t.id))).length} tipologias</b><span>de studio a cobertura</span></div>
           <div class="stat"><b>${bairros.length} ${bairros.length === 1 ? "região" : "regiões"}</b><span>${esc(bairros.join(", "))}</span></div>
         </div>
