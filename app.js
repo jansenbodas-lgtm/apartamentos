@@ -244,8 +244,8 @@
     const t = e.tema || { escuro: "#0D2A30", acento: "#E9A23B" };
     const p = e.pitch || {};
     const maps = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.endereco);
-    const fotos = [{ src: e.capa, legenda: e.nome + " " + e.assinatura }].concat(e.galeria.filter((g) => g.src !== e.capa))
-      .map((g) => ({ ...g, cat: catDe(g.legenda) }));
+    const fotos = [{ src: e.capa, legenda: e.nome + " " + e.assinatura, cat: "lazer" }].concat(e.galeria.filter((g) => g.src !== e.capa))
+      .map((g) => ({ ...g, cat: g.cat || catDe(g.legenda) }));
     const catsUsadas = CATS.filter((c) => fotos.some((f) => f.cat === c.id));
     const tipos = [...new Set(e.unidades.map((u) => tipoLabel(u.tipo)))].join(", ");
 
@@ -315,6 +315,24 @@
         <p class="note">Valores de referência, sujeitos a disponibilidade e alteração sem aviso.</p>
       </section>
 
+
+      ${(e.plantas || []).length ? `
+      <section class="e-plans-band">
+        <div class="wrap e-section">
+          <div class="e-head e-head-row">
+            <div><span class="e-kicker">Plantas</span><h2>Escolha a planta ideal para você</h2></div>
+            <div class="e-chips e-chips-dark" id="plTabs">${e.plantas.map((_, k) => `<button type="button" class="e-chip" data-pl="${k}" aria-pressed="${k === 0}">Planta ${k + 1}</button>`).join("")}</div>
+          </div>
+          <a class="e-plan-view" id="plView" href="${esc(e.plantas[0])}" target="_blank" rel="noopener" title="Abrir planta em tamanho real">
+            <img id="plImg" src="${esc(e.plantas[0])}" alt="Planta ilustrativa do ${esc(e.nome)}" loading="lazy">
+            <span class="e-zoom">Ampliar</span>
+          </a>
+          <div class="e-plan-foot">
+            <p class="note">Plantas ilustrativas do book oficial, com sugestão de decoração. Medidas e opções podem variar por unidade.</p>
+            <button class="btn e-btn-dark" type="button" data-lead="${e.slug}" data-tipo="Plantas completas">Receber todas as plantas</button>
+          </div>
+        </div>
+      </section>` : ""}
       <section class="wrap e-section">
         <div class="e-head">
           <span class="e-kicker">Lazer</span>
@@ -324,6 +342,7 @@
       </section>
 
       <section class="wrap e-section">
+        ${e.localFoto ? `<figure class="e-loc-photo"><img src="${esc(e.localFoto)}" alt="Região do ${esc(e.nome)}" loading="lazy"><figcaption>${esc(e.bairro)}</figcaption></figure>` : ""}
         <div class="e-loc">
           <div class="e-loc-txt">
             <span class="e-kicker">Localização</span>
@@ -355,6 +374,11 @@
     document.body.classList.add("has-mobile-cta");
     bindLeadButtons();
     setupCarousel(fotos);
+    document.querySelectorAll("[data-pl]").forEach((b) => b.onclick = () => {
+      const src = e.plantas[+b.dataset.pl];
+      $("#plImg").src = src; $("#plView").href = src;
+      document.querySelectorAll("[data-pl]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    });
   }
 
   function setupCarousel(all) {
