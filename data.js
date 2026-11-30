@@ -5,7 +5,7 @@
    O CRM com todos os leads fica em /admin.
    ========================================================================= */
 window.CONFIG = {
-  marca: "Barra Imóveis",
+  marca: "JBI Imóveis",
   whatsapp: "5521996903909",   // número que recebe as conversas do botão de WhatsApp (Rafael)
   consultores: [
     { nome: "Carla Jansen", telefone: "5521983799691" },
@@ -117,9 +117,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["6 mil m² de lazer", "Bairro planejado", "Airbnb-friendly", "Transporte para metrô e praia"],
     unidades: [
-      { tipo: "studio", nome: "Studio",     area: "32 a 36 m²",  preco: 420000 },
-      { tipo: "2q",     nome: "2 quartos",  area: "54 a 55 m²",  preco: 590000 },
-      { tipo: "3q",     nome: "3 quartos",  area: "64 a 65 m²",  preco: 690000 }
+      { tipo: "studio", nome: "Studio",     area: "32 a 36 m²",  preco: 396612 },
+      { tipo: "2q",     nome: "2 quartos",  area: "54 a 55 m²",  preco: 634938 },
+      { tipo: "3q",     nome: "3 quartos",  area: "64 a 65 m²",  preco: 706071 }
     ],
     lazer: [
       "Pool houses no Parque Linear", "Piscinas com deck molhado", "Spa descoberto",
@@ -193,10 +193,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["5.254 m² de lazer", "Rooftop sky lounge", "Gardens e coberturas", "BRT a 1 min"],
     unidades: [
-      { tipo: "3q",        nome: "3 quartos",                 area: "83 a 101 m²",  preco: 1150000 },
-      { tipo: "4q",        nome: "4 quartos",                 area: "118 a 126 m²", preco: 1600000 },
-      { tipo: "garden",    nome: "Garden 3 e 4 quartos",     area: "100 a 200 m²", preco: 1350000 },
-      { tipo: "cobertura", nome: "Cobertura duplex e linear", area: "140 a 232 m²", preco: 2400000 }
+      { tipo: "3q",        nome: "3 quartos",                 area: "83 a 101 m²",  preco: 936453 },
+      { tipo: "4q",        nome: "4 quartos",                 area: "118 a 126 m²", preco: 1091242 },
+      { tipo: "garden",    nome: "Garden 3 e 4 quartos",     area: "100 a 200 m²", preco: 980143 },
+      { tipo: "cobertura", nome: "Cobertura duplex e linear", area: "140 a 232 m²", preco: 1473833 }
     ],
     lazer: [
       "Piscina adulto raia 25 m", "Piscina com deck molhado", "Piscina infantil", "Pool house",
@@ -275,10 +275,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Apenas 152 unidades", "Parque privativo de 7.700 m²", "Piscina de 50 m", "19 mil m² preservados"],
     unidades: [
-      { tipo: "3q",        nome: "3 quartos",           area: "132 a 133 m²", preco: 2300000 },
-      { tipo: "4q",        nome: "4 quartos",           area: "171 a 172 m²", preco: 2900000 },
-      { tipo: "garden",    nome: "Garden 4 quartos",    area: "218 a 289 m²", preco: 3800000 },
-      { tipo: "cobertura", nome: "Cobertura",           area: "197 a 345 m²", preco: 4500000 }
+      { tipo: "3q",        nome: "3 quartos",           area: "132 a 133 m²", preco: null },
+      { tipo: "4q",        nome: "4 quartos",           area: "171 a 172 m²", preco: 2856964 },
+      { tipo: "garden",    nome: "Garden 4 quartos",    area: "218 a 289 m²", preco: 2552126 },
+      { tipo: "cobertura", nome: "Cobertura",           area: "197 a 345 m²", preco: 4798018 }
     ],
     lazer: [
       "Parque privativo by EDSA", "Área preservada in natura", "Piscina de raia 50 m",
@@ -354,10 +354,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Vista para o mar", "170 unidades", "Engenharia com Porsche Consulting", "Recarga para carro elétrico"],
     unidades: [
-      { tipo: "2q",        nome: "2 quartos / 2 suítes",   area: "83 a 88 m²",   preco: 1500000 },
-      { tipo: "3q",        nome: "3 suítes",               area: "128 a 146 m²", preco: 2400000 },
-      { tipo: "4q",        nome: "4 quartos / 4 suítes",   area: "224 a 260 m²", preco: 4300000 },
-      { tipo: "cobertura", nome: "Cobertura linear",       area: "185 a 275 m²", preco: 5000000 }
+      { tipo: "2q",        nome: "2 quartos / 2 suítes",   area: "83 a 88 m²",   preco: 2822966 },
+      { tipo: "3q",        nome: "3 suítes",               area: "128 a 146 m²", preco: 3206891 },
+      { tipo: "4q",        nome: "4 quartos / 4 suítes",   area: "224 a 260 m²", preco: 7883991 },
+      { tipo: "cobertura", nome: "Cobertura linear",       area: "185 a 275 m²", preco: 5309104 }
     ],
     lazer: [
       "Piscina adulto", "Piscina infantil", "Spa", "Massagem", "Fitness", "Coupé Bar",
@@ -430,9 +430,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Piscina de 50 m", "Pool houses com piscina", "Paisagismo Benedito Abbud", "Quadra de tênis"],
     unidades: [
-      { tipo: "3q",        nome: "3 quartos",  area: "123 a 128 m²", preco: 1900000 },
-      { tipo: "4q",        nome: "4 quartos",  area: "156 a 191 m²", preco: 2600000 },
-      { tipo: "cobertura", nome: "Cobertura",  area: "184 a 378 m²", preco: 4800000 }
+      { tipo: "3q",        nome: "3 quartos",  area: "123 a 128 m²", preco: 1600283 },
+      { tipo: "4q",        nome: "4 quartos",  area: "156 a 191 m²", preco: 2460397 },
+      { tipo: "cobertura", nome: "Cobertura",  area: "184 a 378 m²", preco: null }
     ],
     lazer: [
       "Piscina de 50 m", "Prainha", "Deck molhado", "Solarium", "Piscina infantil", "Acqua play",
@@ -506,8 +506,8 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["4 suítes", "Coberturas com piscina", "Piscina de 50 m", "Ao lado do Shopping Metropolitano"],
     unidades: [
-      { tipo: "4q",        nome: "4 suítes",              area: "143 a 170 m²", preco: 1700000 },
-      { tipo: "cobertura", nome: "Cobertura com piscina", area: "294 a 343 m²", preco: 3200000 }
+      { tipo: "4q",        nome: "4 suítes",              area: "143 a 170 m²", preco: 1467378 },
+      { tipo: "cobertura", nome: "Cobertura com piscina", area: "294 a 343 m²", preco: null }
     ],
     lazer: [
       "Piscina estrelada de 50 m", "Piscina recreativa", "Piscina mamãe e bebê",
@@ -727,10 +727,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Mais de 5 mil m² de lazer", "Ideal para investir", "Locação por temporada", "Bairro planejado"],
     unidades: [
-      { tipo: "studio", nome: "Studio",                 area: "32 a 33 m²", preco: 380000 },
-      { tipo: "1q",     nome: "Studio ou 1 quarto",     area: "39 a 40 m²", preco: 440000 },
-      { tipo: "2q",     nome: "2 quartos",              area: "59 a 60 m²", preco: 620000 },
-      { tipo: "garden", nome: "Garden studio a 2 quartos", area: "52 a 92 m²", preco: 560000 }
+      { tipo: "studio", nome: "Studio",                 area: "32 a 33 m²", preco: 399510 },
+      { tipo: "1q",     nome: "Studio ou 1 quarto",     area: "39 a 40 m²", preco: null },
+      { tipo: "2q",     nome: "2 quartos",              area: "59 a 60 m²", preco: 729206 },
+      { tipo: "garden", nome: "Garden studio a 2 quartos", area: "52 a 92 m²", preco: null }
     ],
     lazer: [
       "Piscina de raia de 25 m", "Piscinas com deck", "Pool bar", "Spa", "Fitness", "Coworking",
@@ -805,9 +805,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Ao lado do campo de golfe", "Balsa até a praia", "Shuttle para o metrô", "204 unidades"],
     unidades: [
-      { tipo: "3q",        nome: "3 quartos",         area: "120 a 125 m²", preco: 1600000 },
-      { tipo: "4q",        nome: "4 quartos",         area: "153 a 187 m²", preco: 2100000 },
-      { tipo: "cobertura", nome: "Cobertura linear",  area: "180 a 372 m²", preco: 3000000 }
+      { tipo: "3q",        nome: "3 quartos",         area: "120 a 125 m²", preco: 1614022 },
+      { tipo: "4q",        nome: "4 quartos",         area: "153 a 187 m²", preco: 2389244 },
+      { tipo: "cobertura", nome: "Cobertura linear",  area: "180 a 372 m²", preco: null }
     ],
     lazer: [
       "Boulevard Latitud", "Jardim com espelho d'água", "Piscina recreativa de 25 m", "Pool house",
@@ -883,11 +883,11 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Design Yoo Studio", "Vista para a praia", "Pranchário", "166 unidades"],
     unidades: [
-      { tipo: "2q",        nome: "2 quartos",            area: "76 a 98 m²",   preco: 1400000 },
-      { tipo: "3q",        nome: "3 quartos / 3 suítes", area: "98 a 151 m²",  preco: 1900000 },
-      { tipo: "4q",        nome: "4 suítes",             area: "165 a 200 m²", preco: 3200000 },
-      { tipo: "garden",    nome: "Garden 3 e 4 suítes",  area: "169 a 275 m²", preco: 3000000 },
-      { tipo: "cobertura", nome: "Cobertura linear",     area: "157 a 244 m²", preco: 3500000 }
+      { tipo: "2q",        nome: "2 quartos",            area: "76 a 98 m²",   preco: null },
+      { tipo: "3q",        nome: "3 quartos / 3 suítes", area: "98 a 151 m²",  preco: null },
+      { tipo: "4q",        nome: "4 suítes",             area: "165 a 200 m²", preco: 4309484 },
+      { tipo: "garden",    nome: "Garden 3 e 4 suítes",  area: "169 a 275 m²", preco: 3868221 },
+      { tipo: "cobertura", nome: "Cobertura linear",     area: "157 a 244 m²", preco: 5072818 }
     ],
     lazer: [
       "Piscina de 25 m", "Deck molhado", "Solarium", "Pool lounge", "Spa", "Sauna",
@@ -960,9 +960,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Apenas 77 unidades", "Pool houses", "Transporte para a praia", "Paisagismo Benedito Abbud"],
     unidades: [
-      { tipo: "3q",        nome: "3 suítes",          area: "151 a 155 m²", preco: 2200000 },
-      { tipo: "4q",        nome: "4 quartos / 4 suítes", area: "185 a 206 m²", preco: 2800000 },
-      { tipo: "cobertura", nome: "Cobertura linear",  area: "259 a 414 m²", preco: 4500000 }
+      { tipo: "3q",        nome: "3 suítes",          area: "151 a 155 m²", preco: 2103309 },
+      { tipo: "4q",        nome: "4 quartos / 4 suítes", area: "185 a 206 m²", preco: 2517833 },
+      { tipo: "cobertura", nome: "Cobertura linear",  area: "259 a 414 m²", preco: null }
     ],
     lazer: [
       "Alameda Concept", "Piscina", "Piscina infantil", "Piscina spa", "Pool houses", "Pool bar",
@@ -1036,10 +1036,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Parque privativo de 8.700 m²", "Piscina de 50 m", "18 mil m² preservados", "Cabanas com piscina"],
     unidades: [
-      { tipo: "3q",        nome: "3 quartos",                area: "101 a 118 m²", preco: 1700000 },
-      { tipo: "4q",        nome: "4 quartos",                area: "115 a 116 m²", preco: 2000000 },
-      { tipo: "garden",    nome: "Garden 3 e 4 quartos",     area: "167 a 244 m²", preco: 2600000 },
-      { tipo: "cobertura", nome: "Cobertura duplex e linear", area: "202 a 234 m²", preco: 3000000 }
+      { tipo: "3q",        nome: "3 quartos",                area: "101 a 118 m²", preco: 1664957 },
+      { tipo: "4q",        nome: "4 quartos",                area: "115 a 116 m²", preco: 1937362 },
+      { tipo: "garden",    nome: "Garden 3 e 4 quartos",     area: "167 a 244 m²", preco: 2135921 },
+      { tipo: "cobertura", nome: "Cobertura duplex e linear", area: "202 a 234 m²", preco: null }
     ],
     lazer: [
       "Parque privativo by EDSA", "Área preservada in natura", "Piscina de raia de 50 m",
@@ -1114,10 +1114,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["8 mil m² de lazer", "Piscina indoor climatizada", "Bairro Península", "Endless Mall no térreo"],
     unidades: [
-      { tipo: "2q",        nome: "2 quartos",             area: "69 a 73 m²",   preco: 950000 },
-      { tipo: "4q",        nome: "4 quartos",             area: "118 a 131 m²", preco: 1600000 },
-      { tipo: "garden",    nome: "Garden 2 a 4 quartos",  area: "111 a 265 m²", preco: 1400000 },
-      { tipo: "cobertura", nome: "Cobertura 3 e 4 suítes", area: "149 a 264 m²", preco: 2700000 }
+      { tipo: "2q",        nome: "2 quartos",             area: "69 a 73 m²",   preco: 1161532 },
+      { tipo: "4q",        nome: "4 quartos",             area: "118 a 131 m²", preco: 1704189 },
+      { tipo: "garden",    nome: "Garden 2 a 4 quartos",  area: "111 a 265 m²", preco: 2268665 },
+      { tipo: "cobertura", nome: "Cobertura 3 e 4 suítes", area: "149 a 264 m²", preco: 3406465 }
     ],
     lazer: [
       "Piscina de água salgada", "Piscina recreativa com raia de 25 m", "Piscina indoor climatizada de 25 m",

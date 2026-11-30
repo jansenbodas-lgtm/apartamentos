@@ -7,13 +7,15 @@
 
   /* ---------- utilidades ---------- */
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const brl = (n) => n >= 1000000
+  const brl = (n) => (n == null || !isFinite(n)) ? "Sob consulta" : n >= 1000000
     ? "R$ " + (n / 1000000).toLocaleString("pt-BR", { maximumFractionDigits: 2 }) + " mi"
     : "R$ " + Math.round(n / 1000).toLocaleString("pt-BR") + " mil";
   const tipoLabel = (id) => (TIPOS.find((t) => t.id === id) || {}).label || id;
   const faixaDe = (preco) => FAIXAS.find((f) => preco >= f.min && preco < f.max);
-  const minPreco = (e) => Math.min(...e.unidades.map((u) => u.preco));
-  const maxPreco = (e) => Math.max(...e.unidades.map((u) => u.preco));
+  const precos = (us) => us.map((u) => u.preco).filter((x) => x != null);
+  const minOf = (us) => { const p = precos(us); return p.length ? Math.min(...p) : null; };
+  const minPreco = (e) => minOf(e.unidades);
+  const maxPreco = (e) => { const p = precos(e.unidades); return p.length ? Math.max(...p) : null; };
   const empBySlug = (s) => EMPS.find((e) => e.slug === s);
   const ls = {
     get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (_) { return d; } },
@@ -66,8 +68,7 @@
 
   /* ---------- navegação ---------- */
   function navLinks() {
-    $("#brandName").textContent = C.marca;
-    $("#topNav").innerHTML = `<a href="#inicio">Lançamentos</a><button class="btn btn-wa nav-wa" type="button" id="navWa">${ICON.wa}<span class="hide-sm">Falar com consultor</span></button>`;
+    $("#topNav").innerHTML = `<a href="#inicio">Lançamentos</a><a class="hide-sm" href="#imovometro">Imovômetro</a><button class="btn btn-wa nav-wa" type="button" id="navWa">${ICON.wa}<span class="hide-sm">Falar com consultor</span></button>`;
     $("#navWa").onclick = () => openLead("geral", "");
   }
 
@@ -83,10 +84,10 @@
     return EMPS.map((e) => {
       const match = (u) => !state.sel ? true
         : state.aba === "tipologia" ? u.tipo === state.sel
-        : (() => { const f = FAIXAS.find((x) => x.id === state.sel); return f && u.preco >= f.min && u.preco < f.max; })();
+        : (() => { const f = FAIXAS.find((x) => x.id === state.sel); return f && u.preco != null && u.preco >= f.min && u.preco < f.max; })();
       return { e, hits: e.unidades.filter(match) };
     }).filter((r) => r.hits.length)
-      .sort((a, b) => Math.min(...a.hits.map((u) => u.preco)) - Math.min(...b.hits.map((u) => u.preco)));
+      .sort((a, b) => (minOf(a.hits) ?? 9e12) - (minOf(b.hits) ?? 9e12));
   }
 
   function renderHome(keepScroll) {
@@ -96,10 +97,10 @@
       ? TIPOS.map((t) => {
           const us = EMPS.flatMap((e) => e.unidades.filter((u) => u.tipo === t.id));
           const n = EMPS.filter((e) => e.unidades.some((u) => u.tipo === t.id)).length;
-          return `<button class="chip" type="button" data-sel="${t.id}" aria-pressed="${state.sel === t.id}" ${n ? "" : "disabled"}><span class="big">${esc(t.label)}</span><small>${qtd(n)}${us.length ? " · desde " + brl(Math.min(...us.map((u) => u.preco))) : ""}</small></button>`;
+          return `<button class="chip" type="button" data-sel="${t.id}" aria-pressed="${state.sel === t.id}" ${n ? "" : "disabled"}><span class="big">${esc(t.label)}</span><small>${qtd(n)}${minOf(us) != null ? " · desde " + brl(minOf(us)) : ""}</small></button>`;
         }).join("")
       : FAIXAS.map((f) => {
-          const n = EMPS.filter((e) => e.unidades.some((u) => u.preco >= f.min && u.preco < f.max)).length;
+          const n = EMPS.filter((e) => e.unidades.some((u) => u.preco != null && u.preco >= f.min && u.preco < f.max)).length;
           return `<button class="chip" type="button" data-sel="${f.id}" aria-pressed="${state.sel === f.id}" ${n ? "" : "disabled"}><span class="big">${esc(f.label)}</span><small>${qtd(n)}</small></button>`;
         }).join("");
 
@@ -109,7 +110,7 @@
       : "Opções " + (FAIXAS.find((f) => f.id === state.sel) || {}).label.replace(/^Até/, "até").replace(/^R\$/, "de R$").replace(/^Acima/, "acima");
     ultimaBusca = state.sel ? (state.aba === "tipologia" ? "Busca por tipologia: " + tipoLabel(state.sel) : "Busca por preço: " + (FAIXAS.find((f) => f.id === state.sel) || {}).label) : "";
 
-    const all = EMPS.flatMap((e) => e.unidades.map((u) => u.preco));
+    const all = EMPS.flatMap((e) => precos(e.unidades));
     const bairros = [...new Set(EMPS.map((e) => e.bairro.split(" · ")[0]))];
     const mosaic = (window.HERO_MOSAICO || []).filter((m) => empBySlug(m.slug)).slice(0, 6);
 
@@ -144,6 +145,7 @@
           </div>
           <div class="chips" role="group" aria-label="${state.aba === "tipologia" ? "Tipologias" : "Faixas de preço"}">${opts}</div>
         </div>
+        <a class="imo-banner" href="#imovometro"><span>Não sabe quanto pode investir? <b>Use o Imovômetro</b> e veja o que cabe no seu bolso.</span><span aria-hidden="true">→</span></a>
         <div class="stats">
           <div class="stat"><b>${EMPS.length}</b><span>lançamentos selecionados</span></div>
           <div class="stat"><b>${brl(Math.min(...all))}</b><span>menor valor de entrada</span></div>
@@ -202,12 +204,12 @@
 
   function cardHTML({ e, hits }) {
     const hitSet = new Set(hits);
-    const de = Math.min(...hits.map((u) => u.preco));
+    const de = minOf(hits);
     return `
       <article class="card">
         <a class="card-media" href="#${e.slug}" tabindex="-1" aria-hidden="true">
           <span class="media-clip"><img class="card-img" src="${esc(e.capa)}" alt="" loading="lazy"></span>
-          <span class="price-pill">${state.sel ? "Na sua busca, desde" : "A partir de"} <b>${brl(de)}</b></span>
+          <span class="price-pill">${de != null ? `${state.sel ? "Na sua busca, desde" : "A partir de"} <b>${brl(de)}</b>` : "Valores sob consulta"}</span>
           <div class="card-over"><h3>${esc(e.nome)}</h3><span>${esc(e.assinatura)}</span></div>
           <div class="thumbs">${thumbsDe(e).map((g) => `<div class="thumb"><img src="${esc(g.src)}" alt="" loading="lazy"></div>`).join("")}</div>
         </a>
@@ -313,7 +315,7 @@
             <span class="e-plan-type">${esc(tipoLabel(u.tipo))}</span>
             <h3>${esc(u.nome)}</h3>
             <p class="muted">${esc(u.area)}</p>
-            <p class="e-plan-price"><small>a partir de</small> ${brl(u.preco)}</p>
+            <p class="e-plan-price">${u.preco != null ? `<small>a partir de</small> ${brl(u.preco)}` : "Sob consulta"}</p>
             <button class="btn e-btn-dark btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)}">Quero esta planta</button>
           </article>`).join("")}
         </div>
@@ -425,13 +427,14 @@
     app.querySelectorAll("[data-lead]").forEach((b) => b.onclick = () => openLead(b.dataset.lead, b.dataset.tipo || ""));
   }
 
-  function openLead(slug, tipo) {
+  function openLead(slug, tipo, extra) {
     const e = empBySlug(slug);
-    leadCtx = { e, tipo };
-    $("#leadEyebrow").textContent = e ? e.nome + " " + e.assinatura : "Atendimento";
+    leadCtx = { e, tipo, extra: extra || null };
+    $("#leadEyebrow").textContent = e ? e.nome + " " + e.assinatura : (extra && extra.nome) || "Atendimento";
     $("#leadTitle").textContent = tipo === "Tabela de preços" ? "Receber tabela de preços" : "Falar no WhatsApp";
     $("#leadIntro").textContent = e ? "Deixe seus dados e um consultor do " + e.nome + " responde no WhatsApp em instantes." : "Deixe seus dados e um consultor responde no WhatsApp.";
     const opts = e ? e.unidades.map((u) => u.nome) : TIPOS.map((t) => t.label);
+    if (tipo && !opts.includes(tipo) && tipo !== "Tabela de preços" && tipo !== "Plantas completas") opts.unshift(tipo);
     $("#f-tipo").innerHTML = `<option value="">Ainda não sei</option>` + opts.map((o) => `<option ${o === tipo ? "selected" : ""}>${esc(o)}</option>`).join("");
     $("#leadSubmit").innerHTML = ICON.wa + " Continuar para o WhatsApp";
     $("#leadSubmit").disabled = false;
@@ -459,15 +462,15 @@
     ["nome", "telefone", "email"].forEach((k) => form[k].closest(".field").querySelector(".err").hidden = !bad[k]);
     if (bad.nome || bad.telefone || bad.email) return;
 
-    const e = leadCtx.e;
+    const e = leadCtx.e, ex = leadCtx.extra;
     const lead = {
       id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7),
       criadoEm: new Date().toISOString(),
       nome, telefone: form.telefone.value.trim(), email,
-      empreendimento: e ? e.nome + " " + e.assinatura : "Busca geral",
-      empreendimentoSlug: e ? e.slug : "geral",
+      empreendimento: e ? e.nome + " " + e.assinatura : (ex && ex.nome) || "Busca geral",
+      empreendimentoSlug: e ? e.slug : (ex && ex.slug) || "geral",
       tipologia: form.tipologia.value || "",
-      busca: ultimaBusca,
+      busca: (ex && ex.busca) || ultimaBusca,
       origem: utm.utm_source ? [utm.utm_source, utm.utm_medium, utm.utm_campaign].filter(Boolean).join(" / ") : "Site",
       utm,
       aceiteContato: $("#f-ok").checked,
@@ -477,10 +480,17 @@
     const btn = $("#leadSubmit"); btn.disabled = true; btn.textContent = "Enviando…";
     try { await Store.add(lead); } catch (err) { console.warn(err); }
 
-    const msg = `Olá! Sou ${nome} e tenho interesse no ${lead.empreendimento}${lead.tipologia ? " (" + lead.tipologia + ")" : ""}. Pode me enviar mais informações?`;
+    const linhas = [
+      `*Lead do site · ${lead.empreendimentoSlug === "geral" ? "Atendimento geral" : lead.empreendimento}*`,
+      lead.empreendimentoSlug === "geral" ? `Olá! Sou ${nome} e quero ajuda para encontrar um imóvel na Barra.` : `Olá! Sou ${nome} e tenho interesse no *${lead.empreendimento}*.`,
+      lead.tipologia ? `Interesse: ${lead.tipologia}` : "",
+      lead.busca ? `Busca no site: ${lead.busca}` : "",
+      "Pode me enviar mais informações?"
+    ].filter(Boolean);
+    const msg = linhas.join("\n");
     const wa = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(msg)}`;
     form.hidden = true; $("#leadOk").hidden = false;
-    $("#okText").textContent = "Um consultor do " + lead.empreendimento + " já foi avisado. Toque abaixo para iniciar a conversa.";
+    $("#okText").textContent = (lead.empreendimentoSlug === "geral" ? "Um consultor" : "Um consultor do " + lead.empreendimento) + " já foi avisado. Toque abaixo para iniciar a conversa.";
     const a = $("#okWa"); a.href = wa; a.innerHTML = ICON.wa + " Abrir conversa no WhatsApp";
     const fmt = (num) => { const n = String(num).replace(/\D/g, "").replace(/^55/, ""); return `(${n.slice(0, 2)}) ${n.slice(2, n.length - 4)}-${n.slice(-4)}`; };
     $("#okConsult").innerHTML = (C.consultores || []).map((c) => `<li><b>${esc(c.nome)}</b><span>${fmt(c.telefone)}</span></li>`).join("");
@@ -500,11 +510,15 @@
     const e = empBySlug(h);
     if (e) renderEmp(e);
     else if (h === "crm") { location.href = "/admin"; return; }
-    else { parseHomeHash(h); renderHome(); }
+    else {
+      parseHomeHash(h); renderHome();
+      if (h === "imovometro") { setTimeout(() => { const s = document.getElementById("imovometro"); if (s) s.scrollIntoView(); }, 30); return; }
+    }
     window.scrollTo(0, 0);
   }
 
   navLinks();
+  window.openLead = openLead;
   window.addEventListener("hashchange", route);
   route();
 })();

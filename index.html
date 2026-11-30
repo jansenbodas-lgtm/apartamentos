@@ -390,6 +390,70 @@ footer a{color:var(--muted)}
 .card-foot .btn-primary:hover{background:#F0751F;filter:none}
 .card-foot .btn-primary:focus-visible{outline-color:#0D2A30}
 
+
+/* ===== Logo JBI ===== */
+.jbi{display:inline-flex;align-items:baseline;gap:5px;font-family:var(--f-body);font-weight:800;letter-spacing:.16em;font-size:13px;color:var(--lagoon);border:1.5px solid currentColor;padding:5px 9px 4px;border-radius:3px;white-space:nowrap;line-height:1}
+.jbi span{font-weight:500}
+footer .jbi{color:var(--muted)}
+
+/* ===== Imovômetro ===== */
+.imo{scroll-margin-top:72px;background:#0E2A30;color:#EAF1F0;padding-block:clamp(48px,7vw,84px)}
+.imo-in{display:grid;gap:24px}
+.imo-head{display:grid;gap:10px;max-width:760px}
+.imo .eyebrow{color:#E9C27F}
+.imo h2{font-size:clamp(1.8rem,3.6vw,2.6rem);color:#FBF7F0;letter-spacing:-.02em}
+.lede-dark{color:rgba(234,241,240,.8);max-width:62ch}
+.imo-form{background:var(--surface);color:var(--ink);border-radius:20px;padding:clamp(16px,2.6vw,26px);display:grid;gap:16px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.imo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.imo .field{display:grid;gap:6px;align-content:start}
+.imo .field label{font-size:.88rem;font-weight:700}
+.imo .field small{font-size:.76rem;color:var(--muted)}
+.money{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden}
+.money span{padding-left:12px;color:var(--muted);font-weight:600}
+.money input{border:0;outline:0;padding:12px 12px 12px 6px;width:100%;font:inherit;font-size:1.02rem;font-variant-numeric:tabular-nums;background:transparent;color:var(--ink)}
+.money:focus-within{border-color:var(--lagoon)}
+.imo .num{border:1.5px solid var(--line);border-radius:10px;padding:12px;width:100%;background:var(--bg);color:var(--ink);font:inherit;font-variant-numeric:tabular-nums}
+.toggle{display:flex;gap:6px}
+.toggle button{flex:1;border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:11px 8px;font-weight:700}
+.toggle button[aria-pressed="true"]{background:var(--lagoon);color:var(--lagoon-ink);border-color:var(--lagoon)}
+.adj{font-size:.88rem;color:var(--muted)}
+.adj summary{cursor:pointer;font-weight:700;margin-bottom:10px}
+.imo-btn{background:#E8650F;color:#fff;font-size:1rem;padding:15px 22px;justify-self:start}
+.power{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.12);border-radius:16px;overflow:hidden}
+.power div{background:#13363D;padding:16px;display:grid;gap:4px}
+.power span{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(234,241,240,.65);font-weight:700}
+.power b{font-family:var(--f-display);font-size:1.35rem;font-variant-numeric:tabular-nums;color:#FBF7F0}
+.imo-note{font-size:.8rem;color:var(--muted);margin:0}
+#powerNote{color:rgba(234,241,240,.65);margin-top:10px}
+.imo-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 14px}
+.imo-tabs button{border:1px solid rgba(255,255,255,.3);background:transparent;color:#EAF1F0;border-radius:999px;padding:8px 14px;font-weight:700;font-size:.88rem}
+.imo-tabs button[aria-pressed="true"]{background:#E9C27F;color:#0E2A30;border-color:#E9C27F}
+.imo-res{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.imo-card{background:var(--surface);color:var(--ink);border-radius:18px;padding:18px;display:grid;gap:10px;align-content:start}
+.imo-card-h{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.imo-card-h b{font-family:var(--f-display);font-size:1.35rem;display:block;line-height:1.1}
+.imo-card-h small{font-size:.8rem;color:var(--muted)}
+.st{flex:none;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px;color:#fff;white-space:nowrap}
+.st.pronto{background:#1F7A55}.st.obras{background:#B8700E}.st.lancamento{background:#B23A5B}
+.fit{font-size:.78rem;font-weight:800;padding:4px 10px;border-radius:999px;width:max-content}
+.fit.ok{background:#DDF1E6;color:#16603F}.fit.near{background:#FBEBD2;color:#8A5208}.fit.est{background:#E8ECEF;color:#4A5A60}
+.kv{display:grid;margin:0;border-top:1px solid var(--line)}
+.kv div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.kv dd s{color:var(--muted);font-weight:400;margin-right:6px}
+.kv dd.flow{font-weight:400;font-size:.8rem;max-width:62%}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:.76rem;border:1px solid var(--line);border-radius:999px;padding:3px 9px;background:var(--bg)}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.acts .btn{padding:11px 10px;font-size:.88rem}
+.imo-empty{grid-column:1/-1;background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.3);border-radius:16px;padding:22px;text-align:center}
+.imo-more{grid-column:1/-1;justify-self:center;background:transparent;color:#EAF1F0;border:1.5px solid rgba(255,255,255,.4)}
+.imo-legal{font-size:.74rem;color:rgba(234,241,240,.5);max-width:90ch}
+.imo-banner{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:#0E2A30;color:#EAF1F0;border-radius:16px;padding:14px 18px;margin-top:14px;text-decoration:none}
+.imo-banner b{color:#E9C27F}
+@media (max-width:640px){.power{grid-template-columns:minmax(0,1fr)}.imo-btn{width:100%}.imo-res{grid-template-columns:minmax(0,1fr)}}
+
 /* ===== Ajustes responsivos ===== */
 @media (max-width:1000px){
   .e-plans{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -451,7 +515,7 @@ footer a{color:var(--muted)}
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true"></span><span id="brandName">Barra Imóveis</span></a>
+    <a class="brand" href="#inicio" aria-label="JBI Imóveis, início"><span class="jbi">JBI <span>IMÓVEIS</span></span></a>
     <nav aria-label="Empreendimentos" id="topNav"></nav>
   </div>
 </header>
@@ -460,7 +524,7 @@ footer a{color:var(--muted)}
 
 <footer>
   <div class="wrap">
-    <span>Imagens ilustrativas dos books oficiais. Valores de referência sujeitos a alteração.</span>
+    <span class="jbi">JBI <span>IMÓVEIS</span></span><span>Imagens ilustrativas dos books oficiais. Valores sujeitos a alteração e disponibilidade.</span>
     <a href="/admin">Área do corretor</a>
   </div>
 </footer>
@@ -513,6 +577,8 @@ footer a{color:var(--muted)}
 </div>
 
 <script src="data.js"></script>
+<script src="imovometro-data.js"></script>
 <script src="app.js"></script>
+<script src="imovometro.js"></script>
 </body>
 </html>
