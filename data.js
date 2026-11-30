@@ -498,5 +498,131 @@ window.EMPREENDIMENTOS = [
       "BarraShopping",
       "Av. Lúcio Costa"
     ]
+  },
+  {
+    slug: "concept",
+    nome: "Concept",
+    assinatura: "by RJZ Cyrela",
+    incorporadora: "RJZ Cyrela",
+    bairro: "Barra da Tijuca · Av. Rosauro Estellita",
+    endereco: "Av. Rosauro Estellita, 35 – Barra da Tijuca, Rio de Janeiro",
+    chamada: "3 e 4 suítes e coberturas lineares de até 414 m², com pool houses e balsa até a praia.",
+    descricao: "Dois edifícios (Form e Design) com 77 unidades num terreno de 8.573 m², paisagismo de Benedito Abbud e decoração de Carol Miluzzi. Pool houses sobre espelho d'água, spa com sauna e repouso, coworking, central de facilidades e transporte dos moradores à praia e ao metrô.",
+    cor: "#3B3F9E",
+    capa: "img/con-capa.jpg",
+    galeria: [
+      { src: "img/con-piscinas.jpg",  legenda: "Piscinas e spa" },
+      { src: "img/con-poolhouse.jpg", legenda: "Pool house sobre espelho d'água" },
+      { src: "img/con-gourmet.jpg",   legenda: "Lounge gourmet" },
+      { src: "img/con-quadra.jpg",    legenda: "Quadra recreativa" },
+      { src: "img/con-fitness.jpg",   legenda: "Fitness" },
+      { src: "img/con-spa.jpg",       legenda: "Spa com repouso" },
+      { src: "img/con-fachada.jpg",   legenda: "Fachada" },
+      { src: "img/con-apto.jpg",      legenda: "Sala com vista" }
+    ],
+    destaques: ["Apenas 77 unidades", "Pool houses", "Transporte para a praia", "Paisagismo Benedito Abbud"],
+    unidades: [
+      { tipo: "3q",        nome: "3 suítes",          area: "151 a 155 m²", preco: 2200000 },
+      { tipo: "4q",        nome: "4 quartos / 4 suítes", area: "185 a 206 m²", preco: 2800000 },
+      { tipo: "cobertura", nome: "Cobertura linear",  area: "259 a 414 m²", preco: 4500000 }
+    ],
+    lazer: [
+      "Alameda Concept", "Piscina", "Piscina infantil", "Piscina spa", "Pool houses", "Pool bar",
+      "Churrasqueira gourmet", "Espaço gourmet", "Lounge gourmet", "Fitness", "Sauna úmida",
+      "Repouso com spa", "Coworking", "Jogos juvenil", "Brinquedoteca", "Playground",
+      "Quadra recreativa", "Espaço pet", "Laundry", "Ferramentas compartilhadas", "Central de facilidades"
+    ],
+    proximidades: [
+      "BarraShopping e Village Mall",
+      "Praia da Barra e Praia da Reserva",
+      "Transporte dos moradores à praia",
+      "Transporte até a estação de metrô"
+    ]
+  },
+  {
+    slug: "woods",
+    nome: "Woods",
+    assinatura: "Park Design by EDSA",
+    incorporadora: "RJZ Cyrela e J. Safra Properties",
+    bairro: "Barra da Tijuca · Park Design by EDSA",
+    endereco: "Barra da Tijuca, no complexo Park Design by EDSA (vizinho ao OX) – Rio de Janeiro",
+    chamada: "3 e 4 quartos, gardens e coberturas no parque privativo assinado pela EDSA, com piscina de 50 m.",
+    descricao: "Quatro edifícios (Bush, Park, Garden e Green) num terreno de 54 mil m², dentro do conceito de 110 mil m² de lazer a céu aberto criado pela EDSA. Parque privativo de 8.700 m², área preservada in natura com mais de 18 mil m² e 8.600 m² de lazer com piscina de raia de 50 m, cabanas Woods, spa e quadras.",
+    cor: "#4E6B3A",
+    capa: "img/woo-capa.jpg",
+    galeria: [
+      { src: "img/woo-parque.jpg",  legenda: "Parque Woods e área preservada" },
+      { src: "img/woo-piscina.jpg", legenda: "Piscina de raia de 50 m" },
+      { src: "img/woo-cabana.jpg",  legenda: "Cabana Woods com piscina" },
+      { src: "img/woo-tenis.jpg",   legenda: "Quadra de tênis e quadra recreativa" },
+      { src: "img/woo-beach.jpg",   legenda: "Quadra de areia" },
+      { src: "img/woo-spa.jpg",     legenda: "Espaço multiuso" },
+      { src: "img/woo-fachada.jpg", legenda: "Acesso" },
+      { src: "img/woo-apto.jpg",    legenda: "Apartamento com vista" }
+    ],
+    destaques: ["Parque privativo de 8.700 m²", "Piscina de 50 m", "18 mil m² preservados", "Cabanas com piscina"],
+    unidades: [
+      { tipo: "3q",        nome: "3 quartos",                area: "101 a 118 m²", preco: 1700000 },
+      { tipo: "4q",        nome: "4 quartos",                area: "115 a 116 m²", preco: 2000000 },
+      { tipo: "garden",    nome: "Garden 3 e 4 quartos",     area: "167 a 244 m²", preco: 2600000 },
+      { tipo: "cobertura", nome: "Cobertura duplex e linear", area: "202 a 234 m²", preco: 3000000 }
+    ],
+    lazer: [
+      "Parque privativo by EDSA", "Área preservada in natura", "Piscina de raia de 50 m",
+      "Piscina recreativa", "Piscina infantil", "Solário e deck molhado", "Cabanas Woods com piscina",
+      "Woods bar", "Churrasqueira gourmet", "Spa com repouso e sauna úmida", "Sala de massagem",
+      "Quadra de tênis", "Quadra recreativa", "Quadra de areia (beach tennis e futevôlei)",
+      "Park track", "Academia", "Espaço multiuso", "Espaço gourmet", "Espaço games",
+      "Coworking", "Brinquedoteca", "Personal concierge"
+    ],
+    proximidades: [
+      "Vizinho ao OX, no mesmo complexo",
+      "Transporte para o metrô Jardim Oceânico",
+      "Praias da Barra e da Reserva",
+      "Av. das Américas"
+    ]
+  },
+  {
+    slug: "endless",
+    nome: "Endless",
+    assinatura: "Península",
+    incorporadora: "RJZ Cyrela",
+    bairro: "Barra da Tijuca · Península",
+    endereco: "Rua Tamarindos da Península, 55 – Barra da Tijuca, Rio de Janeiro",
+    chamada: "2 a 4 quartos, gardens e coberturas na Península, com 8 mil m² de lazer e piscina indoor climatizada.",
+    descricao: "Quatro edifícios (Lagoa, Pedra da Gávea, Reserva e Parque) num terreno de 16.906 m² dentro da Península, o bairro planejado de 780 mil m² à beira da lagoa. Lazer com piscina de água salgada, piscina recreativa com raia de 25 m, piscina indoor climatizada de 25 m, Endless Bar e beach tennis, além do Endless Mall com lojas no térreo.",
+    cor: "#8A6A3E",
+    capa: "img/end-capa.jpg",
+    hero: "img/hero-end.jpg",
+    galeria: [
+      { src: "img/end-piscina.jpg",   legenda: "Vista aérea das piscinas" },
+      { src: "img/end-piscinas.jpg",  legenda: "Piscina de água salgada" },
+      { src: "img/end-indoor.jpg",    legenda: "Piscina indoor climatizada de 25 m" },
+      { src: "img/end-gourmet.jpg",   legenda: "Churrasqueira gourmet" },
+      { src: "img/end-quadra.jpg",    legenda: "Quadra recreativa" },
+      { src: "img/end-fitness.jpg",   legenda: "Fitness" },
+      { src: "img/end-kids.jpg",      legenda: "Brinquedoteca" },
+      { src: "img/end-fachada.jpg",   legenda: "Fachada do Ed. Pedra da Gávea" },
+      { src: "img/end-apto.jpg",      legenda: "Varanda do apartamento" }
+    ],
+    destaques: ["8 mil m² de lazer", "Piscina indoor climatizada", "Bairro Península", "Endless Mall no térreo"],
+    unidades: [
+      { tipo: "2q",        nome: "2 quartos",             area: "69 a 73 m²",   preco: 950000 },
+      { tipo: "4q",        nome: "4 quartos",             area: "118 a 131 m²", preco: 1600000 },
+      { tipo: "garden",    nome: "Garden 2 a 4 quartos",  area: "111 a 265 m²", preco: 1400000 },
+      { tipo: "cobertura", nome: "Cobertura 3 e 4 suítes", area: "149 a 264 m²", preco: 2700000 }
+    ],
+    lazer: [
+      "Piscina de água salgada", "Piscina recreativa com raia de 25 m", "Piscina indoor climatizada de 25 m",
+      "Piscina infantil", "Sauna úmida", "Repouso", "Endless Bar", "Endless Lounge", "Lounge bar",
+      "Churrasqueira gourmet", "Espaço gourmet", "Salão de festas", "Beach tennis", "Quadra recreativa",
+      "Playground", "Brinquedoteca", "Espaço game", "Fitness", "Espaço multiuso", "Coworking"
+    ],
+    proximidades: [
+      "Bairro planejado Península, com lagoa e manguezais preservados",
+      "Endless Mall no próprio empreendimento",
+      "Av. das Américas",
+      "BarraShopping e Metrô Jardim Oceânico"
+    ]
   }
 ];
