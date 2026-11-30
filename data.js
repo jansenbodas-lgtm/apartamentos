@@ -29,6 +29,7 @@ window.FAIXAS = [
    ========================================================================= */
 window.TIPOLOGIAS = [
   { id: "studio",    label: "Studio" },
+  { id: "1q",        label: "1 quarto" },
   { id: "2q",        label: "2 quartos" },
   { id: "3q",        label: "3 quartos" },
   { id: "4q",        label: "4 quartos" },
@@ -56,6 +57,7 @@ window.EMPREENDIMENTOS = [
     descricao: "Dois edifícios (Boulevard e Park) num terreno de 14.664 m², com 6 mil m² de lazer e acesso a toda a estrutura do Cidade Jardim: parques, ciclovias, 5 quadras de tênis, campos society e a Jardineira que leva os moradores à praia todos os dias. Unidades compactas e eficientes, pensadas também para quem investe.",
     cor: "#2F6B4F",
     capa: "img/itp-hero.jpg",
+    hero: "img/hero-itp.jpg",
     galeria: [
       { src: "img/itp-piscina.jpg",   legenda: "Vista aérea das piscinas" },
       { src: "img/itp-poolhouse.jpg", legenda: "Pool house" },
@@ -96,6 +98,7 @@ window.EMPREENDIMENTOS = [
     descricao: "Cinco edifícios (Miami, Roma, Maldivas, Dubai e Ibiza) com mais de 5 mil m² de lazer, rooftop com sky lounge e sky gourmet, wellness spa e piscina de raia de 25 m. Plantas de 63 m² a 232 m², com opções de garden com piscina e coberturas duplex e lineares.",
     cor: "#9A6A3A",
     capa: "img/we-hero.jpg",
+    hero: "img/hero-we.jpg",
     galeria: [
       { src: "img/we-piscina.jpg",  legenda: "Piscina com deck molhado" },
       { src: "img/we-lounge.jpg",   legenda: "Lounge WE" },
@@ -142,6 +145,7 @@ window.EMPREENDIMENTOS = [
     descricao: "Parque privativo de 7.700 m² assinado pela EDSA (Atlantis, Madinat Jumeirah), área preservada in natura com mais de 19 mil m² e 11 mil m² de lazer com piscina de raia de 50 m, aqua park e cabanas privativas. Quatro edifícios (Breeze, Sky, Air e Wind) com plantas de 132 m² a 345 m².",
     cor: "#3E5A4A",
     capa: "img/ox-hero.jpg",
+    hero: "img/hero-ox.jpg",
     galeria: [
       { src: "img/ox-parque.jpg",  legenda: "Parque design by EDSA" },
       { src: "img/ox-piscina.jpg", legenda: "Piscina de raia de 50 m" },
@@ -171,6 +175,207 @@ window.EMPREENDIMENTOS = [
       "Acesso pela Via 4, a poucos minutos da Av. das Américas",
       "Praias da Barra e da Reserva",
       "Shoppings e colégios da Barra da Tijuca"
+    ]
+  },
+  {
+    slug: "coupe-tower",
+    nome: "Coupé Tower",
+    assinatura: "Barra da Tijuca",
+    incorporadora: "RJZ Cyrela",
+    bairro: "Barra da Tijuca · Praia da Barra",
+    endereco: "Av. Antônio Evaristo de Moraes – Barra da Tijuca, Rio de Janeiro",
+    chamada: "Torre de 30 andares com vista para o mar: de 2 suítes a coberturas lineares de até 275 m².",
+    descricao: "Dois edifícios (Coupé, com 30 pavimentos, e Cabriolet) somando 170 unidades, com consultoria de engenharia da Porsche Consulting e paisagismo de Benedito Abbud. Lazer com spa, Coupé Bar, Coupé Lounge no 18º andar, beach set, recarga para carros elétricos e bikes elétricas compartilhadas.",
+    cor: "#8C6A4F",
+    capa: "img/cou-capa.jpg",
+    hero: "img/hero-cou.jpg",
+    galeria: [
+      { src: "img/cou-torre.jpg",     legenda: "Fachada do Coupé Tower" },
+      { src: "img/cou-lounge.jpg",    legenda: "Coupé Lounge" },
+      { src: "img/cou-jardim.jpg",    legenda: "Jardim e espelhos d'água" },
+      { src: "img/cou-quadra.jpg",    legenda: "Quadra" },
+      { src: "img/cou-apto.jpg",      legenda: "Varanda do apartamento" },
+      { src: "img/cou-piscina.jpg",   legenda: "Piscina da cobertura" },
+      { src: "img/cou-cobertura.jpg", legenda: "Coberturas lineares" }
+    ],
+    destaques: ["Vista para o mar", "170 unidades", "Engenharia com Porsche Consulting", "Recarga para carro elétrico"],
+    unidades: [
+      { tipo: "2q",        nome: "2 quartos / 2 suítes",   area: "83 a 88 m²",   preco: 1500000 },
+      { tipo: "3q",        nome: "3 suítes",               area: "128 a 146 m²", preco: 2400000 },
+      { tipo: "4q",        nome: "4 quartos / 4 suítes",   area: "224 a 260 m²", preco: 4300000 },
+      { tipo: "cobertura", nome: "Cobertura linear",       area: "185 a 275 m²", preco: 5000000 }
+    ],
+    lazer: [
+      "Piscina adulto", "Piscina infantil", "Spa", "Massagem", "Fitness", "Coupé Bar",
+      "Coupé Lounge (18º andar)", "Party space", "Game space", "Games outdoor", "Beach set",
+      "Quadra", "Playground", "Jardins e espelhos d'água", "Lobby com pé-direito duplo",
+      "Recarga para carros elétricos", "Bikes elétricas compartilhadas", "Wi-fi nas áreas comuns"
+    ],
+    proximidades: [
+      "Praia da Barra da Tijuca",
+      "Av. Lúcio Costa e orla",
+      "Shoppings e serviços da Barra",
+      "Acesso rápido à Av. das Américas"
+    ]
+  },
+  {
+    slug: "orygem",
+    nome: "Orygem",
+    assinatura: "Acqua Home",
+    incorporadora: "RJZ Cyrela",
+    bairro: "Barra da Tijuca · Av. Cândido Portinari",
+    endereco: "Av. Cândido Portinari, 170 – Barra da Tijuca, Rio de Janeiro",
+    chamada: "3 e 4 quartos e coberturas em um lazer de água inspirado nos beach clubs internacionais.",
+    descricao: "Quatro edifícios (Navagio, Tulum, Sancho e Venice) com arquitetura de Carlos Rossi e paisagismo de Benedito Abbud. O coração do projeto são as piscinas que se espalham entre ilhas de vegetação: piscina de 50 m, prainha, acqua play e pool houses com piscina própria.",
+    cor: "#2E7C8C",
+    capa: "img/ory-capa.jpg",
+    hero: "img/hero-ory.jpg",
+    galeria: [
+      { src: "img/ory-piscinas.jpg",  legenda: "Piscinas entre ilhas vegetadas" },
+      { src: "img/ory-poolhouse.jpg", legenda: "Pool house" },
+      { src: "img/ory-gourmet.jpg",   legenda: "Espaço gourmet" },
+      { src: "img/ory-tenis.jpg",     legenda: "Quadra de tênis" },
+      { src: "img/ory-lounge.jpg",    legenda: "Lounge" },
+      { src: "img/ory-fitness.jpg",   legenda: "Fitness" },
+      { src: "img/ory-apto.jpg",      legenda: "Apartamento decorado" }
+    ],
+    destaques: ["Piscina de 50 m", "Pool houses com piscina", "Paisagismo Benedito Abbud", "Quadra de tênis"],
+    unidades: [
+      { tipo: "3q",        nome: "3 quartos",  area: "123 a 128 m²", preco: 1900000 },
+      { tipo: "4q",        nome: "4 quartos",  area: "156 a 191 m²", preco: 2600000 },
+      { tipo: "cobertura", nome: "Cobertura",  area: "184 a 378 m²", preco: 4800000 }
+    ],
+    lazer: [
+      "Piscina de 50 m", "Prainha", "Deck molhado", "Solarium", "Piscina infantil", "Acqua play",
+      "Pool houses com piscina", "Bar da piscina", "Gazebos", "Repouso", "Sauna úmida",
+      "Sala de massagem", "Fitness", "Espaço crossfit", "Quadra de tênis", "Quadra poliesportiva",
+      "Salões de festas", "Terraço festas", "Espaço gourmet", "Jogos", "Sala multiuso",
+      "Playgrounds", "Pet place"
+    ],
+    proximidades: [
+      "Av. das Américas",
+      "Shoppings e colégios da Barra da Tijuca",
+      "Praia da Barra",
+      "Parque Olímpico"
+    ]
+  },
+  {
+    slug: "majestic",
+    nome: "Majestic",
+    assinatura: "Cidade Jardim",
+    incorporadora: "Carvalho Hosken e RJZ Cyrela",
+    bairro: "Barra Olímpica · Cidade Jardim",
+    endereco: "Cidade Jardim, Av. Embaixador Abelardo Bueno – Barra Olímpica, Rio de Janeiro",
+    chamada: "Apartamentos de 4 suítes e coberturas com piscina de até 343 m² no bairro planejado Cidade Jardim.",
+    descricao: "Condomínio de alto padrão dentro do Cidade Jardim, ao lado do Shopping Metropolitano. Lobbies monumentais, piscina estrelada de 50 m com iluminação noturna, spa com hidromassagem e saunas, salões por faixa etária e concierge. Todas as coberturas têm piscina.",
+    cor: "#B08D3E",
+    capa: "img/maj-capa.jpg",
+    galeria: [
+      { src: "img/maj-aerea.jpg",     legenda: "Vista aérea do lazer" },
+      { src: "img/maj-noite.jpg",     legenda: "Piscina estrelada de 50 m" },
+      { src: "img/maj-salao.jpg",     legenda: "Salão de festas" },
+      { src: "img/maj-fitness.jpg",   legenda: "Espaços fitness" },
+      { src: "img/maj-sala.jpg",      legenda: "Sala do apartamento" },
+      { src: "img/maj-cobertura.jpg", legenda: "Cobertura com piscina" }
+    ],
+    destaques: ["4 suítes", "Coberturas com piscina", "Piscina de 50 m", "Ao lado do Shopping Metropolitano"],
+    unidades: [
+      { tipo: "4q",        nome: "4 suítes",              area: "143 a 170 m²", preco: 1700000 },
+      { tipo: "cobertura", nome: "Cobertura com piscina", area: "294 a 343 m²", preco: 3200000 }
+    ],
+    lazer: [
+      "Piscina estrelada de 50 m", "Piscina recreativa", "Piscina mamãe e bebê",
+      "Sauna úmida integrada à piscina", "Spa com hidromassagem e saunas", "Bar da piscina",
+      "Lounge da piscina", "Salão de festas adulto", "Salão de festas infantil", "Salão de festas juvenil",
+      "Salão de jogos juvenil", "Brinquedoteca", "Brinquedoteca baby", "Playground",
+      "Espaços fitness", "Concierge"
+    ],
+    proximidades: [
+      "Shopping Metropolitano Barra",
+      "Parques, ciclovias e quadras do Cidade Jardim",
+      "Parque Olímpico",
+      "Av. Embaixador Abelardo Bueno"
+    ]
+  },
+  {
+    slug: "living-parque-jardim-lirio",
+    nome: "Living Parque Jardim",
+    assinatura: "Lírio",
+    incorporadora: "Living (Grupo Cyrela)",
+    bairro: "Barra Olímpica · ao lado do Cidade Jardim",
+    endereco: "Barra Olímpica, ao lado do Cidade Jardim – Rio de Janeiro",
+    chamada: "1 e 2 quartos e gardens, a 3 minutos do Shopping Metropolitano. O terceiro e último condomínio do Living Parque Jardim.",
+    descricao: "400 unidades em blocos de 5 pavimentos num terreno de 19.437 m², com piscina de 25 m, quadra de areia, minimarket e brinquedoteca. Opções garden com quintal privativo e plantas de 41 m² a 86 m², pensadas para morar ou investir.",
+    cor: "#1F5B4E",
+    capa: "img/lir-capa.jpg",
+    galeria: [
+      { src: "img/lir-piscina.jpg", legenda: "Piscina adulto 25 m" },
+      { src: "img/lir-pool.jpg",    legenda: "Pool lounge" },
+      { src: "img/lir-quadra.jpg",  legenda: "Quadra recreativa de areia" },
+      { src: "img/lir-fitness.jpg", legenda: "Fitness" },
+      { src: "img/lir-kids.jpg",    legenda: "Playground e brinquedoteca" },
+      { src: "img/lir-garden.jpg",  legenda: "Apartamento garden" },
+      { src: "img/lir-apto.jpg",    legenda: "Quarto decorado" }
+    ],
+    destaques: ["Shopping Metropolitano a 3 min", "Piscina de 25 m", "Opções garden", "Minimarket"],
+    unidades: [
+      { tipo: "1q",     nome: "1 quarto",          area: "41 a 46 m²", preco: 330000 },
+      { tipo: "2q",     nome: "2 quartos",         area: "64 a 86 m²", preco: 450000 },
+      { tipo: "garden", nome: "Garden 1 e 2 quartos", area: "64 a 86 m²", preco: 520000 }
+    ],
+    lazer: [
+      "Alameda de acesso", "Piscina adulto 25 m", "Deck molhado", "Solarium",
+      "Piscina infantil com aquaspray", "Pool lounge", "Churrasqueira", "Salão de festas",
+      "Lounge do salão de festas", "Minimarket", "Quadra recreativa de areia", "Praça Lírio",
+      "Fitness", "Brinquedoteca", "Playground"
+    ],
+    proximidades: [
+      "Colégio Marista São José – 2 min",
+      "Shopping Metropolitano – 3 min",
+      "Parque Olímpico e Rio 2 Mall – 5 min",
+      "Hospital Barra D'Or – 6 min",
+      "BarraShopping – 9 min",
+      "Praia da Barra – 12 min"
+    ]
+  },
+  {
+    slug: "living-vista-parque",
+    nome: "Living Vista Parque",
+    assinatura: "Barra Olímpica",
+    incorporadora: "Living (Grupo Cyrela)",
+    bairro: "Barra Olímpica · Parque Olímpico",
+    endereco: "Barra Olímpica, próximo ao Parque Olímpico – Rio de Janeiro",
+    chamada: "2 e 3 quartos com suíte e gardens, com vista para o maciço da Pedra Branca.",
+    descricao: "498 unidades em 6 blocos de 6 pavimentos, num terreno de 19.576 m² com mais de 1.300 m² de lazer. Piscina com raia de 25 m, pool lounge & barbecue, brinquedoteca e minimarket. Plantas com personalização Flex Home.",
+    cor: "#3D7A5E",
+    capa: "img/lvp-capa.jpg",
+    hero: "img/hero-lvp.jpg",
+    galeria: [
+      { src: "img/lvp-fachada.jpg", legenda: "Fachada" },
+      { src: "img/lvp-piscina.jpg", legenda: "Piscina adulto raia 25 m" },
+      { src: "img/lvp-gourmet.jpg", legenda: "Barbecue space" },
+      { src: "img/lvp-lounge.jpg",  legenda: "Salão de festas" },
+      { src: "img/lvp-fitness.jpg", legenda: "Fitness" },
+      { src: "img/lvp-kids.jpg",    legenda: "Brinquedoteca" },
+      { src: "img/lvp-apto.jpg",    legenda: "Sala decorada" }
+    ],
+    destaques: ["Mais de 1.300 m² de lazer", "Vista para a Pedra Branca", "Opções garden", "Parque Olímpico a 7 min"],
+    unidades: [
+      { tipo: "2q",     nome: "2 quartos (com ou sem suíte)", area: "37 a 44 m²", preco: 330000 },
+      { tipo: "3q",     nome: "3 quartos com suíte",          area: "56 m²",      preco: 430000 },
+      { tipo: "garden", nome: "Garden 2 e 3 quartos",         area: "59 a 85 m²", preco: 460000 }
+    ],
+    lazer: [
+      "Pórtico de acesso", "Piscina adulto raia 25 m", "Piscina infantil", "Pool lounge & barbecue",
+      "Barbecue space", "Salão de festas com lounge", "Fitness", "Brinquedoteca", "Playground",
+      "Quadra recreativa de areia", "Minimarket", "Bicicletário"
+    ],
+    proximidades: [
+      "Parque Olímpico – 7 min",
+      "Shopping Metropolitano – 8 min",
+      "Bosque da Barra – 10 min",
+      "Praia da Barra – 12 min",
+      "Parque Estadual da Pedra Branca – 12 min"
     ]
   }
 ];

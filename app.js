@@ -20,6 +20,8 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} }
   };
   const ICON = {
+    bed: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></svg>',
+    tag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg>',
     pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
     wa: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>'
   };
@@ -111,7 +113,8 @@
   /* ---------- navegação ---------- */
   function navLinks() {
     $("#brandName").textContent = C.marca;
-    $("#topNav").innerHTML = EMPS.map((e) => `<a class="hide-sm" href="#${e.slug}">${esc(e.nome)}</a>`).join("") + `<a href="#inicio">Buscar</a>`;
+    $("#topNav").innerHTML = `<a href="#inicio">Lançamentos</a><button class="btn btn-wa nav-wa" type="button" id="navWa">${ICON.wa}<span class="hide-sm">Falar com consultor</span></button>`;
+    $("#navWa").onclick = () => openLead("geral", "");
   }
 
   /* ---------- HOME ---------- */
@@ -128,19 +131,22 @@
         : state.aba === "tipologia" ? u.tipo === state.sel
         : (() => { const f = FAIXAS.find((x) => x.id === state.sel); return f && u.preco >= f.min && u.preco < f.max; })();
       return { e, hits: e.unidades.filter(match) };
-    }).filter((r) => r.hits.length);
+    }).filter((r) => r.hits.length)
+      .sort((a, b) => Math.min(...a.hits.map((u) => u.preco)) - Math.min(...b.hits.map((u) => u.preco)));
   }
 
-  function renderHome() {
+  function renderHome(keepScroll) {
     document.title = "Imóveis na Barra";
+    const qtd = (n) => n ? n + (n > 1 ? " empreendimentos" : " empreendimento") : "em breve";
     const opts = state.aba === "tipologia"
       ? TIPOS.map((t) => {
+          const us = EMPS.flatMap((e) => e.unidades.filter((u) => u.tipo === t.id));
           const n = EMPS.filter((e) => e.unidades.some((u) => u.tipo === t.id)).length;
-          return `<button class="chip" type="button" data-sel="${t.id}" aria-pressed="${state.sel === t.id}">${esc(t.label)}<small>${n ? n + (n > 1 ? " empreendimentos" : " empreendimento") : "sem opções no momento"}</small></button>`;
+          return `<button class="chip" type="button" data-sel="${t.id}" aria-pressed="${state.sel === t.id}" ${n ? "" : "disabled"}><span class="big">${esc(t.label)}</span><small>${qtd(n)}${us.length ? " · desde " + brl(Math.min(...us.map((u) => u.preco))) : ""}</small></button>`;
         }).join("")
       : FAIXAS.map((f) => {
           const n = EMPS.filter((e) => e.unidades.some((u) => u.preco >= f.min && u.preco < f.max)).length;
-          return `<button class="chip" type="button" data-sel="${f.id}" aria-pressed="${state.sel === f.id}">${esc(f.label)}<small>${n ? n + (n > 1 ? " empreendimentos" : " empreendimento") : "sem opções no momento"}</small></button>`;
+          return `<button class="chip" type="button" data-sel="${f.id}" aria-pressed="${state.sel === f.id}" ${n ? "" : "disabled"}><span class="big">${esc(f.label)}</span><small>${qtd(n)}</small></button>`;
         }).join("");
 
     const res = filtrar();
@@ -149,27 +155,48 @@
       : "Opções " + (FAIXAS.find((f) => f.id === state.sel) || {}).label.replace(/^Até/, "até").replace(/^R\$/, "de R$").replace(/^Acima/, "acima");
     ultimaBusca = state.sel ? (state.aba === "tipologia" ? "Busca por tipologia: " + tipoLabel(state.sel) : "Busca por preço: " + (FAIXAS.find((f) => f.id === state.sel) || {}).label) : "";
 
+    const all = EMPS.flatMap((e) => e.unidades.map((u) => u.preco));
+    const bairros = [...new Set(EMPS.map((e) => e.bairro.split(" · ")[0]))];
+    const slides = EMPS.filter((e) => e.hero).map((e) => ({ src: e.hero, cap: e.nome + " " + e.assinatura }));
+
     app.innerHTML = `
-      <section class="search-band">
+      <section class="hero">
+        <div class="hero-slides" id="slides">${slides.map((s, i) => `<img src="${esc(s.src)}" alt="" class="${i === 0 ? "on" : ""}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>`).join("")}</div>
         <div class="wrap">
-          <div style="display:grid;gap:10px">
-            <span class="eyebrow">Barra da Tijuca · Lançamentos</span>
-            <h1>Encontre seu apartamento <span>na Barra</span></h1>
-            <p class="lede">Escolha como prefere buscar. Mostramos na hora os empreendimentos que combinam com você.</p>
-          </div>
-          <div class="search-panel">
+          <span class="eyebrow">Barra da Tijuca · Lançamentos</span>
+          <h1>Seu próximo endereço na <em>Barra</em> começa aqui.</h1>
+          <p class="lede">Compare os lançamentos por tipologia ou faixa de preço e fale direto com um consultor de cada empreendimento.</p>
+        </div>
+        ${slides.length ? `<div class="hero-cap"><span id="slideCap">${esc(slides[0].cap)} · ilustração artística</span>
+          <div class="dots">${slides.map((s, i) => `<button type="button" data-slide="${i}" class="${i === 0 ? "on" : ""}" aria-label="Foto ${i + 1}: ${esc(s.cap)}"></button>`).join("")}</div></div>` : ""}
+      </section>
+
+      <section class="wrap finder">
+        <div class="search-panel">
+          <div class="panel-head">
+            <h2>Como você quer buscar?</h2>
             <div class="tabs" role="tablist" aria-label="Tipo de busca">
-              <button class="tab" role="tab" type="button" data-aba="tipologia" aria-selected="${state.aba === "tipologia"}">Por tipologia</button>
-              <button class="tab" role="tab" type="button" data-aba="preco" aria-selected="${state.aba === "preco"}">Por preço</button>
+              <button class="tab" role="tab" type="button" data-aba="tipologia" aria-selected="${state.aba === "tipologia"}">${ICON.bed} Tipologia</button>
+              <button class="tab" role="tab" type="button" data-aba="preco" aria-selected="${state.aba === "preco"}">${ICON.tag} Preço</button>
             </div>
-            <div class="chips" role="group" aria-label="${state.aba === "tipologia" ? "Tipologias" : "Faixas de preço"}">${opts}</div>
           </div>
+          <div class="chips" role="group" aria-label="${state.aba === "tipologia" ? "Tipologias" : "Faixas de preço"}">${opts}</div>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>${EMPS.length}</b><span>lançamentos selecionados</span></div>
+          <div class="stat"><b>${brl(Math.min(...all))}</b><span>menor valor de entrada</span></div>
+          <div class="stat"><b>${TIPOS.filter((t) => EMPS.some((e) => e.unidades.some((u) => u.tipo === t.id))).length} tipologias</b><span>de studio a cobertura</span></div>
+          <div class="stat"><b>${bairros.length} ${bairros.length === 1 ? "região" : "regiões"}</b><span>${esc(bairros.join(", "))}</span></div>
         </div>
       </section>
+
       <section class="wrap results" aria-live="polite">
         <div class="results-head">
-          <h2>${esc(titulo)} <span class="muted" style="font-weight:500;font-size:1rem">· ${res.length} ${res.length === 1 ? "empreendimento" : "empreendimentos"}</span></h2>
-          ${state.sel ? `<button class="linkish" type="button" id="limpar">Limpar filtro</button>` : ""}
+          <div style="display:grid;gap:6px">
+            <span class="eyebrow">${res.length} ${res.length === 1 ? "empreendimento" : "empreendimentos"}</span>
+            <h2>${esc(titulo)}</h2>
+          </div>
+          ${state.sel ? `<button class="linkish" type="button" id="limpar">Ver todos</button>` : ""}
         </div>
         ${res.length ? `<div class="grid">${res.map(cardHTML).join("")}</div>` : `
           <div class="empty">
@@ -178,16 +205,45 @@
             <button class="btn btn-wa" type="button" data-lead="geral">${ICON.wa} Falar no WhatsApp</button>
           </div>`}
         <p class="note">Valores "a partir de" são referência e podem mudar sem aviso. Imagens ilustrativas.</p>
+      </section>
+
+      <section class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2>Não achou o que procura?</h2>
+            <p>Conte o que você precisa e um consultor monta uma seleção de imóveis na Barra para você.</p>
+          </div>
+          <button class="btn btn-wa" type="button" data-lead="geral">${ICON.wa} Falar com um consultor</button>
+        </div>
       </section>`;
 
-    app.querySelectorAll("[data-aba]").forEach((b) => b.onclick = () => { state.aba = b.dataset.aba; state.sel = null; setHash("inicio"); renderHome(); });
+    app.querySelectorAll("[data-aba]").forEach((b) => b.onclick = () => { state.aba = b.dataset.aba; state.sel = null; setHash("inicio"); renderHome(true); });
     app.querySelectorAll("[data-sel]").forEach((b) => b.onclick = () => {
       state.sel = state.sel === b.dataset.sel ? null : b.dataset.sel;
       setHash(state.sel ? (state.aba === "tipologia" ? "tipo-" : "preco-") + state.sel : "inicio");
-      renderHome();
+      renderHome(true);
     });
-    const l = $("#limpar"); if (l) l.onclick = () => { state.sel = null; setHash("inicio"); renderHome(); };
+    const l = $("#limpar"); if (l) l.onclick = () => { state.sel = null; setHash("inicio"); renderHome(true); };
     bindLeadButtons();
+    startSlides(slides.length);
+    if (keepScroll) { const r = $(".results"); if (r && window.scrollY < r.offsetTop - 200) r.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
+  }
+
+  let slideTimer = null;
+  function startSlides(n) {
+    clearInterval(slideTimer);
+    if (n < 2) return;
+    let i = 0;
+    const go = (k) => {
+      const imgs = document.querySelectorAll("#slides img"), dots = document.querySelectorAll("[data-slide]");
+      if (!imgs.length) { clearInterval(slideTimer); return; }
+      i = k % n;
+      imgs.forEach((im, j) => im.classList.toggle("on", j === i));
+      dots.forEach((d, j) => d.classList.toggle("on", j === i));
+      const e = EMPS.filter((x) => x.hero)[i]; $("#slideCap").textContent = e.nome + " " + e.assinatura + " · ilustração artística";
+    };
+    document.querySelectorAll("[data-slide]").forEach((d) => d.onclick = () => { go(+d.dataset.slide); clearInterval(slideTimer); });
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) slideTimer = setInterval(() => go(i + 1), 6500);
   }
 
   function cardHTML({ e, hits }) {
@@ -195,17 +251,19 @@
     const de = Math.min(...hits.map((u) => u.preco));
     return `
       <article class="card">
-        <img class="card-img" src="${esc(e.capa)}" alt="${esc(e.nome + " " + e.assinatura)}" loading="lazy">
+        <a class="card-media" href="#${e.slug}" tabindex="-1" aria-hidden="true">
+          <img class="card-img" src="${esc(e.capa)}" alt="" loading="lazy">
+          <span class="price-pill">${state.sel ? "Na sua busca, desde" : "A partir de"} <b>${brl(de)}</b></span>
+          <div class="card-over"><h3>${esc(e.nome)}</h3><span>${esc(e.assinatura)}</span></div>
+        </a>
         <div class="card-body">
-          <div class="card-title"><h3>${esc(e.nome)}</h3><span>${esc(e.assinatura)}</span></div>
           <div class="loc">${ICON.pin}<span>${esc(e.bairro)}</span></div>
           <p class="muted" style="font-size:.93rem">${esc(e.chamada)}</p>
           <ul class="units">
-            ${e.unidades.map((u) => `<li class="${state.sel && !hitSet.has(u) ? "off" : ""}"><span>${esc(u.nome)} · ${esc(u.area)}</span><b>${brl(u.preco)}</b></li>`).join("")}
+            ${e.unidades.map((u) => `<li class="${state.sel ? (hitSet.has(u) ? "hit" : "off") : ""}"><span>${esc(u.nome)} · ${esc(u.area)}</span><b>${brl(u.preco)}</b></li>`).join("")}
           </ul>
           <div class="card-foot">
-            <div class="small">${state.sel ? "Na sua busca" : "Unidades"} a partir de <b style="color:var(--ink)">${brl(de)}</b></div>
-            <a class="btn btn-primary btn-block" href="#${e.slug}">Ver ${esc(e.nome)} ${esc(e.assinatura)}</a>
+            <a class="btn btn-primary btn-block" href="#${e.slug}">Conhecer o ${esc(e.nome)} →</a>
           </div>
         </div>
       </article>`;
