@@ -57,7 +57,6 @@ window.EMPREENDIMENTOS = [
     descricao: "Dois edifícios (Boulevard e Park) num terreno de 14.664 m², com 6 mil m² de lazer e acesso a toda a estrutura do Cidade Jardim: parques, ciclovias, 5 quadras de tênis, campos society e a Jardineira que leva os moradores à praia todos os dias. Unidades compactas e eficientes, pensadas também para quem investe.",
     cor: "#2F6B4F",
     capa: "img/itp-hero.jpg",
-    hero: "img/hero-itp.jpg",
     galeria: [
       { src: "img/itp-piscina.jpg",   legenda: "Vista aérea das piscinas" },
       { src: "img/itp-poolhouse.jpg", legenda: "Pool house" },
@@ -349,7 +348,6 @@ window.EMPREENDIMENTOS = [
     descricao: "498 unidades em 6 blocos de 6 pavimentos, num terreno de 19.576 m² com mais de 1.300 m² de lazer. Piscina com raia de 25 m, pool lounge & barbecue, brinquedoteca e minimarket. Plantas com personalização Flex Home.",
     cor: "#3D7A5E",
     capa: "img/lvp-capa.jpg",
-    hero: "img/hero-lvp.jpg",
     galeria: [
       { src: "img/lvp-fachada.jpg", legenda: "Fachada" },
       { src: "img/lvp-piscina.jpg", legenda: "Piscina adulto raia 25 m" },
@@ -376,6 +374,134 @@ window.EMPREENDIMENTOS = [
       "Bosque da Barra – 10 min",
       "Praia da Barra – 12 min",
       "Parque Estadual da Pedra Branca – 12 min"
+    ]
+  },
+  {
+    slug: "on-resort",
+    nome: "ON Resort",
+    assinatura: "Cidade Jardim",
+    incorporadora: "RJZ Cyrela e Leblon Realty",
+    bairro: "Barra Olímpica · Cidade Jardim",
+    endereco: "Av. Vice-Presidente José Alencar, 1.305 – Barra Olímpica, Rio de Janeiro",
+    chamada: "Studios, 1 e 2 quartos e gardens com lazer de resort no Cidade Jardim, prontos para morar ou alugar por temporada.",
+    descricao: "Três edifícios (Caribe, Fiji e Polinésia) num terreno de 14.576 m², com mais de 5 mil m² de lazer: piscina de raia de 25 m, pool bar, spa, coworking e laundry. Projeto pensado para investidor, com unidades que podem ser administradas para locação de curta temporada, e acesso a toda a estrutura do bairro planejado Cidade Jardim.",
+    cor: "#A0673C",
+    capa: "img/on-capa.jpg",
+    hero: "img/hero-on.jpg",
+    galeria: [
+      { src: "img/on-piscina.jpg", legenda: "Piscina de raia de 25 m" },
+      { src: "img/on-poolbar.jpg", legenda: "Pool bar" },
+      { src: "img/on-spa.jpg",     legenda: "Spa" },
+      { src: "img/on-lounge.jpg",  legenda: "Copa e lounge" },
+      { src: "img/on-jogos.jpg",   legenda: "Espaço jogos" },
+      { src: "img/on-kids.jpg",    legenda: "Brinquedoteca" },
+      { src: "img/on-fitness.jpg", legenda: "Fitness" },
+      { src: "img/on-fachada.jpg", legenda: "Acesso" },
+      { src: "img/on-apto.jpg",    legenda: "Studio decorado" }
+    ],
+    destaques: ["Mais de 5 mil m² de lazer", "Ideal para investir", "Locação por temporada", "Bairro planejado"],
+    unidades: [
+      { tipo: "studio", nome: "Studio",                 area: "32 a 33 m²", preco: 380000 },
+      { tipo: "1q",     nome: "Studio ou 1 quarto",     area: "39 a 40 m²", preco: 440000 },
+      { tipo: "2q",     nome: "2 quartos",              area: "59 a 60 m²", preco: 620000 },
+      { tipo: "garden", nome: "Garden studio a 2 quartos", area: "52 a 92 m²", preco: 560000 }
+    ],
+    lazer: [
+      "Piscina de raia de 25 m", "Piscinas com deck", "Pool bar", "Spa", "Fitness", "Coworking",
+      "Copa", "Espaço jogos", "Brinquedoteca", "Playground", "Quadra de areia", "Espaço beleza",
+      "Laundry", "Espaço ferramentas", "Central de encomendas", "Bicicletário",
+      "Recarga para carro e bike elétricos"
+    ],
+    proximidades: [
+      "Parques, ciclovias e quadras do Cidade Jardim",
+      "Transporte exclusivo para o metrô",
+      "Shopping Metropolitano Barra",
+      "BarraShopping",
+      "Colégios e farmácias no bairro"
+    ]
+  },
+  {
+    slug: "latitud",
+    nome: "Latitud",
+    assinatura: "Riserva Golf",
+    incorporadora: "RJZ Cyrela",
+    bairro: "Barra da Tijuca · Riserva Golf",
+    endereco: "Riserva Golf – Barra da Tijuca, Rio de Janeiro",
+    chamada: "3 e 4 quartos e coberturas lineares ao lado do campo de golfe, com balsa até a Praia da Barra.",
+    descricao: "Quatro edifícios (North, South, East e West) com 204 unidades num terreno de 17.080 m². Os moradores atravessam a Lagoa de Marapendi de balsa até a praia e têm shuttle exclusivo até o metrô Jardim Oceânico. Lazer com piscina recreativa de 25 m, aqua play, pool house com sauna e quadras.",
+    cor: "#7A5A66",
+    capa: "img/lat-capa.jpg",
+    hero: "img/hero-lat.jpg",
+    galeria: [
+      { src: "img/lat-aerea.jpg",    legenda: "Riserva Golf e Lagoa de Marapendi" },
+      { src: "img/lat-noite.jpg",    legenda: "Vista noturna das piscinas" },
+      { src: "img/lat-aquaplay.jpg", legenda: "Piscina infantil com aqua play" },
+      { src: "img/lat-quadras.jpg",  legenda: "Quadras" },
+      { src: "img/lat-fitness.jpg",  legenda: "Fitness" },
+      { src: "img/lat-gourmet.jpg",  legenda: "Espaço gourmet" },
+      { src: "img/lat-fachada.jpg",  legenda: "Acesso" },
+      { src: "img/lat-apto.jpg",     legenda: "Varanda do apartamento" }
+    ],
+    destaques: ["Ao lado do campo de golfe", "Balsa até a praia", "Shuttle para o metrô", "204 unidades"],
+    unidades: [
+      { tipo: "3q",        nome: "3 quartos",         area: "120 a 125 m²", preco: 1600000 },
+      { tipo: "4q",        nome: "4 quartos",         area: "153 a 187 m²", preco: 2100000 },
+      { tipo: "cobertura", nome: "Cobertura linear",  area: "180 a 372 m²", preco: 3000000 }
+    ],
+    lazer: [
+      "Boulevard Latitud", "Jardim com espelho d'água", "Piscina recreativa de 25 m", "Pool house",
+      "Deck molhado", "Hidromassagem", "Solarium sob palmeiras", "Piscina infantil com aqua play",
+      "Bar da piscina", "Sauna e repouso", "Pergolado gourmet com churrasqueira", "Quadra recreativa de areia",
+      "Quadra recreativa", "Playgrounds", "Salões de festas", "Brinquedoteca", "Jogos juvenis",
+      "Coworking", "Fitness", "Spinning", "Pilates", "Sala de dança e luta", "Espaço pet"
+    ],
+    proximidades: [
+      "Campo de golfe Riserva Golf",
+      "Balsa pela Lagoa de Marapendi até a Praia da Barra",
+      "Shuttle até o metrô Jardim Oceânico",
+      "Av. das Américas"
+    ]
+  },
+  {
+    slug: "wave-by-yoo",
+    nome: "Wave",
+    assinatura: "by Yoo",
+    incorporadora: "RJZ Cyrela",
+    bairro: "Barra da Tijuca · Praia da Barra",
+    endereco: "Barra da Tijuca, com vista para a Praia da Barra – Rio de Janeiro",
+    chamada: "2 a 4 suítes, gardens e coberturas com design Yoo Studio e vista para a Praia da Barra.",
+    descricao: "Quatro edifícios baixos (Sunrise, Sunshine, Sunset e Moonlight) com 166 unidades num terreno de 12.502 m², com design de interiores do Yoo Studio. Piscina de 25 m, Lounge Yoo, Lounge Wave, spa e bicicletário com pranchário para quem vai à praia.",
+    cor: "#1F3A5C",
+    capa: "img/wave-capa.jpg",
+    hero: "img/hero-wave.jpg",
+    galeria: [
+      { src: "img/wave-fachada.jpg",   legenda: "Fachada" },
+      { src: "img/wave-lounge.jpg",    legenda: "Alameda Wave" },
+      { src: "img/wave-salao.jpg",     legenda: "Salão de festas" },
+      { src: "img/wave-fitness.jpg",   legenda: "Fitness" },
+      { src: "img/wave-kids.jpg",      legenda: "Brinquedoteca" },
+      { src: "img/wave-apto.jpg",      legenda: "Varanda com vista para o mar" },
+      { src: "img/wave-cobertura.jpg", legenda: "Terraço da cobertura" }
+    ],
+    destaques: ["Design Yoo Studio", "Vista para a praia", "Pranchário", "166 unidades"],
+    unidades: [
+      { tipo: "2q",        nome: "2 quartos",            area: "76 a 98 m²",   preco: 1400000 },
+      { tipo: "3q",        nome: "3 quartos / 3 suítes", area: "98 a 151 m²",  preco: 1900000 },
+      { tipo: "4q",        nome: "4 suítes",             area: "165 a 200 m²", preco: 3200000 },
+      { tipo: "garden",    nome: "Garden 3 e 4 suítes",  area: "169 a 275 m²", preco: 3000000 },
+      { tipo: "cobertura", nome: "Cobertura linear",     area: "157 a 244 m²", preco: 3500000 }
+    ],
+    lazer: [
+      "Piscina de 25 m", "Deck molhado", "Solarium", "Pool lounge", "Spa", "Sauna",
+      "Lounge Yoo", "Lounge Wave", "Alameda Wave", "Salão de festas com lounge",
+      "Churrasqueira gourmet", "Fitness", "Brinquedoteca", "Playground",
+      "Bicicletário e pranchário", "Tomadas para bikes elétricas"
+    ],
+    proximidades: [
+      "Praia da Barra da Tijuca",
+      "Metrô Jardim Oceânico",
+      "BarraShopping",
+      "Av. Lúcio Costa"
     ]
   }
 ];
