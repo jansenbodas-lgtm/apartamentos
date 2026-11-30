@@ -13,6 +13,8 @@ Site na Cloudflare (Workers + D1) com três etapas e um CRM único:
 - Cada lead mostra o **empreendimento de onde veio** (etiqueta colorida), a busca que fez, a origem (UTM do anúncio), anotações e botão de WhatsApp.
 - Filtros por empreendimento, período e busca; visão em lista; exportação CSV.
 
+**Endereço:** https://apartamentos.lancamentobarra.com.br/admin
+
 **Senha:** padrão `admin`. Para trocar sem mexer no código: Cloudflare → Workers → `apartamentos` → Settings → Variables and Secrets → adicionar **Secret** `ADMIN_PASSWORD`.
 
 ## Arquivos

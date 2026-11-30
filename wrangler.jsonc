@@ -3,6 +3,11 @@
   "name": "apartamentos",
   "main": "worker.js",
   "compatibility_date": "2025-06-01",
+  // Endereço oficial: https://apartamentos.lancamentobarra.com.br (CRM em /admin)
+  "routes": [
+    { "pattern": "apartamentos.lancamentobarra.com.br", "custom_domain": true }
+  ],
+  "workers_dev": true,
   "assets": {
     "directory": "./",
     "binding": "ASSETS",
