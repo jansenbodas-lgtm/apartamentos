@@ -111,18 +111,26 @@
 
     const all = EMPS.flatMap((e) => e.unidades.map((u) => u.preco));
     const bairros = [...new Set(EMPS.map((e) => e.bairro.split(" · ")[0]))];
-    const slides = EMPS.filter((e) => e.hero).map((e) => ({ src: e.hero, cap: e.nome + " " + e.assinatura }));
+    const mosaic = (window.HERO_MOSAICO || []).filter((m) => empBySlug(m.slug)).slice(0, 6);
 
     app.innerHTML = `
       <section class="hero">
-        <div class="hero-slides" id="slides">${slides.map((s, i) => `<img src="${esc(s.src)}" alt="" class="${i === 0 ? "on" : ""}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>`).join("")}</div>
-        <div class="wrap">
-          <span class="eyebrow">Barra da Tijuca · Lançamentos</span>
-          <h1>Seu próximo endereço na <em>Barra</em> começa aqui.</h1>
-          <p class="lede">Compare os lançamentos por tipologia ou faixa de preço e fale direto com um consultor de cada empreendimento.</p>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Barra da Tijuca · Lançamentos</span>
+            <h1>Seu próximo endereço na <em>Barra</em> começa aqui.</h1>
+            <p class="lede">Uma seleção de ${EMPS.length} lançamentos, do studio para investir à cobertura de frente para o verde. Compare por tipologia ou faixa de preço e fale direto com um consultor.</p>
+            <div class="hero-cta">
+              <a class="btn btn-light" href="#lista" id="heroVer">Ver empreendimentos</a>
+              <button class="btn btn-outline-light" type="button" data-lead="geral">${ICON.wa} Falar com consultor</button>
+            </div>
+            <div class="hero-list">${EMPS.slice(0, 6).map((e) => `<b>${esc(e.nome)}</b>`).join("<span>·</span>")}<span>e mais ${Math.max(EMPS.length - 6, 0)}</span></div>
+          </div>
+          <div class="mosaic" aria-label="Destaques">${mosaic.map((m, i) => {
+            const e = empBySlug(m.slug) || {};
+            return `<a class="frame f${i + 1}" href="#${esc(m.slug)}" style="--r:${m.r || 0}deg;--d:${7 + (i % 3) * 1.5}s;--delay:${-i * 1.3}s"><img src="${esc(m.src)}" alt="${esc((e.nome || "") + " " + (e.assinatura || ""))}" ${i > 2 ? 'loading="lazy"' : ""}><span>${esc(e.nome || "")}</span></a>`;
+          }).join("")}</div>
         </div>
-        ${slides.length ? `<div class="hero-cap"><span id="slideCap">${esc(slides[0].cap)} · ilustração artística</span>
-          <div class="dots">${slides.map((s, i) => `<button type="button" data-slide="${i}" class="${i === 0 ? "on" : ""}" aria-label="Foto ${i + 1}: ${esc(s.cap)}"></button>`).join("")}</div></div>` : ""}
       </section>
 
       <section class="wrap finder">
@@ -144,7 +152,7 @@
         </div>
       </section>
 
-      <section class="wrap results" aria-live="polite">
+      <section class="wrap results" id="lista" aria-live="polite">
         <div class="results-head">
           <div style="display:grid;gap:6px">
             <span class="eyebrow">${res.length} ${res.length === 1 ? "empreendimento" : "empreendimentos"}</span>
@@ -179,25 +187,17 @@
     });
     const l = $("#limpar"); if (l) l.onclick = () => { state.sel = null; setHash("inicio"); renderHome(true); };
     bindLeadButtons();
-    startSlides(slides.length);
+    const hv = $("#heroVer"); if (hv) hv.onclick = (ev) => { ev.preventDefault(); $("#lista").scrollIntoView({ behavior: "smooth" }); };
     if (keepScroll) { const r = $(".results"); if (r && window.scrollY < r.offsetTop - 200) r.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
   }
 
-  let slideTimer = null;
-  function startSlides(n) {
-    clearInterval(slideTimer);
-    if (n < 2) return;
-    let i = 0;
-    const go = (k) => {
-      const imgs = document.querySelectorAll("#slides img"), dots = document.querySelectorAll("[data-slide]");
-      if (!imgs.length) { clearInterval(slideTimer); return; }
-      i = k % n;
-      imgs.forEach((im, j) => im.classList.toggle("on", j === i));
-      dots.forEach((d, j) => d.classList.toggle("on", j === i));
-      const e = EMPS.filter((x) => x.hero)[i]; $("#slideCap").textContent = e.nome + " " + e.assinatura + " · ilustração artística";
-    };
-    document.querySelectorAll("[data-slide]").forEach((d) => d.onclick = () => { go(+d.dataset.slide); clearInterval(slideTimer); });
-    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) slideTimer = setInterval(() => go(i + 1), 6500);
+
+
+  function thumbsDe(e) {
+    const g = e.galeria || [];
+    const apto = g.find((x) => /apart|sala|quarto|varanda|suíte|decorad|studio/i.test(x.legenda));
+    const amb = g.find((x) => x !== apto && x.src !== e.capa && /fachada|acesso|torre|lounge|gourmet|fitness|spa|salão|festas|bar|cabana|pool house|jardim|parque|quadra/i.test(x.legenda));
+    return [amb || g[1], apto || g[g.length - 1]].filter(Boolean);
   }
 
   function cardHTML({ e, hits }) {
@@ -206,9 +206,10 @@
     return `
       <article class="card">
         <a class="card-media" href="#${e.slug}" tabindex="-1" aria-hidden="true">
-          <img class="card-img" src="${esc(e.capa)}" alt="" loading="lazy">
+          <span class="media-clip"><img class="card-img" src="${esc(e.capa)}" alt="" loading="lazy"></span>
           <span class="price-pill">${state.sel ? "Na sua busca, desde" : "A partir de"} <b>${brl(de)}</b></span>
           <div class="card-over"><h3>${esc(e.nome)}</h3><span>${esc(e.assinatura)}</span></div>
+          <div class="thumbs">${thumbsDe(e).map((g) => `<div class="thumb"><img src="${esc(g.src)}" alt="" loading="lazy"></div>`).join("")}</div>
         </a>
         <div class="card-body">
           <div class="loc">${ICON.pin}<span>${esc(e.bairro)}</span></div>
