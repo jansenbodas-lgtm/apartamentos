@@ -244,6 +244,10 @@ td.num{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
 .ok{display:grid;gap:14px;text-align:center;justify-items:center}
 .ok-icon{width:56px;height:56px;border-radius:50%;background:var(--wa);color:var(--wa-ink);display:grid;place-items:center}
 .ok-icon svg{width:28px;height:28px}
+.consult{list-style:none;margin:0;padding:0;display:grid;gap:8px;width:100%}
+.consult li{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--surface-2);border-radius:12px;padding:10px 14px;text-align:left}
+.consult b{font-weight:700}
+.consult span{font-variant-numeric:tabular-nums;user-select:all;white-space:nowrap}
 .copyline{display:flex;gap:8px;align-items:center;background:var(--surface-2);border-radius:10px;padding:8px 8px 8px 12px;font-variant-numeric:tabular-nums;user-select:all}
 
 /* CRM */
@@ -502,8 +506,8 @@ footer a{color:var(--muted)}
       <h3>Recebemos seus dados</h3>
       <p class="muted" id="okText"></p>
       <a class="btn btn-wa btn-block" id="okWa" target="_blank" rel="noopener"></a>
-      <div class="small">Se o WhatsApp não abrir, chame este número:</div>
-      <div class="copyline"><span id="okNumber"></span></div>
+      <div class="small">Se o WhatsApp não abrir, fale com nossos consultores:</div>
+      <ul class="consult" id="okConsult"></ul>
     </div>
   </div>
 </div>

@@ -6,7 +6,11 @@
    ========================================================================= */
 window.CONFIG = {
   marca: "Barra Imóveis",
-  whatsapp: "5521996903909"
+  whatsapp: "5521996903909",   // número que recebe as conversas do botão de WhatsApp (Rafael)
+  consultores: [
+    { nome: "Carla Jansen", telefone: "5521983799691" },
+    { nome: "Rafael Bodas", telefone: "5521996903909" }
+  ]
 };
 
 /* =========================================================================

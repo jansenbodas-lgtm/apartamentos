@@ -482,7 +482,8 @@
     form.hidden = true; $("#leadOk").hidden = false;
     $("#okText").textContent = "Um consultor do " + lead.empreendimento + " já foi avisado. Toque abaixo para iniciar a conversa.";
     const a = $("#okWa"); a.href = wa; a.innerHTML = ICON.wa + " Abrir conversa no WhatsApp";
-    const n = C.whatsapp.replace(/^55/, ""); $("#okNumber").textContent = `+55 (${n.slice(0, 2)}) ${n.slice(2, n.length - 4)}-${n.slice(-4)}`;
+    const fmt = (num) => { const n = String(num).replace(/\D/g, "").replace(/^55/, ""); return `(${n.slice(0, 2)}) ${n.slice(2, n.length - 4)}-${n.slice(-4)}`; };
+    $("#okConsult").innerHTML = (C.consultores || []).map((c) => `<li><b>${esc(c.nome)}</b><span>${fmt(c.telefone)}</span></li>`).join("");
     a.focus();
   });
 
