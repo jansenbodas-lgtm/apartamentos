@@ -1,0 +1,9 @@
+{
+  // Site estático servido pela Cloudflare (Workers Static Assets)
+  "name": "apartamentos",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "single-page-application"
+  }
+}
