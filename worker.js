@@ -58,7 +58,7 @@ async function enviarAoCrm(l, request, env) {
     nome: txt(l.nome, 120), telefone: txt(l.telefone, 40), email: txt(l.email, 160),
     interesse: txt(l.tipologia, 80),
     origem: "Portal apartamentos · " + (txt(l.origem, 120) || "Site"),
-    cta: busca ? "Busca: " + busca : "Pop-up WhatsApp",
+    cta: busca || "Pop-up WhatsApp",
     utm_source: u.utm_source, utm_medium: u.utm_medium, utm_campaign: u.utm_campaign,
     utm_term: u.utm_term, utm_content: u.utm_content, gclid: u.gclid, fbclid: u.fbclid,
     pagina: txt(l.pagina, 400), referrer: txt(l.referrer, 300),
