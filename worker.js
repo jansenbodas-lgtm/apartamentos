@@ -7,6 +7,10 @@
  *  PATCH  /api/leads/:id    protegido: muda etapa do funil / anotações
  *  DELETE /api/leads/:id    protegido: apaga um lead
  *
+ * Os leads novos vão para o CRM unificado (crm.lancamentobarra.com.br), cada um
+ * no empreendimento de onde veio. Se ele estiver fora do ar, ficam aqui (reserva).
+ * /admin abre o CRM unificado; o CRM antigo segue em /admin?local=1.
+ *
  * Senha: variável ADMIN_PASSWORD (defina como "Secret" no painel da
  * Cloudflare: Worker > Settings > Variables and Secrets). Sem ela, a
  * senha padrão é "admin".
@@ -39,6 +43,51 @@ const linha = (r) => ({
 });
 function safeJSON(s) { try { return JSON.parse(s || "{}"); } catch (_) { return {}; } }
 
+/* ---------- CRM unificado ---------- */
+// código do empreendimento no portal -> código no CRM unificado (os demais usam o mesmo código)
+const SLUG_CRM = { "coupe-tower": "coupe", endless: "peninsula", geral: "apartamentos" };
+async function enviarAoCrm(l, request, env) {
+  if (!env.CRM_URL) return false;
+  const u = l.utm && typeof l.utm === "object" ? l.utm : {};
+  const slugPortal = txt(l.empreendimentoSlug, 80) || "geral";
+  const cf = request.cf || {};
+  const busca = txt(l.busca, 160);
+  const payload = {
+    empreendimento: SLUG_CRM[slugPortal] || slugPortal,
+    empreendimento_nome: slugPortal === "geral" ? "Portal Imóveis na Barra" : txt(l.empreendimento, 80),
+    nome: txt(l.nome, 120), telefone: txt(l.telefone, 40), email: txt(l.email, 160),
+    interesse: txt(l.tipologia, 80),
+    origem: "Portal apartamentos · " + (txt(l.origem, 120) || "Site"),
+    cta: busca || "Pop-up WhatsApp",
+    utm_source: u.utm_source, utm_medium: u.utm_medium, utm_campaign: u.utm_campaign,
+    utm_term: u.utm_term, utm_content: u.utm_content, gclid: u.gclid, fbclid: u.fbclid,
+    pagina: txt(l.pagina, 400), referrer: txt(l.referrer, 300),
+    // Meta: mesmo event_id do Pixel (o CRM envia o Lead pelo servidor e a Meta conta uma vez)
+    event_id: txt(l.event_id, 80), fbp: txt(l.fbp, 200), fbc: txt(l.fbc, 300),
+    // pixel usado quando o empreendimento ainda não existe no CRM (criado neste lead)
+    empreendimento_pixel: env.META_PIXEL_ID || "",
+    client_ip: request.headers.get("cf-connecting-ip") || undefined,
+    client_user_agent: request.headers.get("user-agent") || undefined,
+    cidade: [cf.city, cf.region].filter(Boolean).join(" / ") || undefined
+  };
+  try {
+    const r = await fetch(env.CRM_URL.replace(/\/$/, "") + "/api/leads", {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify(payload), signal: AbortSignal.timeout(8000)
+    });
+    return r.ok;
+  } catch (e) {
+    console.error("CRM unificado indisponível, gravando localmente:", e.message);
+    return false;
+  }
+}
+async function crmOnline(env) {
+  try {
+    const r = await fetch(env.CRM_URL.replace(/\/$/, "") + "/api/health", { signal: AbortSignal.timeout(2500) });
+    return r.ok;
+  } catch (_) { return false; }
+}
+
 async function api(request, env, url) {
   if (!env.DB) return json({ error: "Banco de dados não configurado (binding DB)." }, 500);
   const path = url.pathname.replace(/\/+$/, "");
@@ -52,8 +101,10 @@ async function api(request, env, url) {
     if (txt(l.site_url)) return json({ ok: true }); // honeypot anti-robô
     const nome = txt(l.nome, 120), telefone = txt(l.telefone, 40);
     if (nome.length < 2 || telefone.replace(/\D/g, "").length < 10) return json({ error: "Nome e telefone são obrigatórios." }, 400);
-    const agora = new Date().toISOString();
     const id = txt(l.id, 40) || crypto.randomUUID();
+    // vai para o CRM unificado; se ele não responder, fica gravado aqui como reserva
+    if (await enviarAoCrm(l, request, env)) return json({ ok: true, id, crm: "unificado" }, 201);
+    const agora = new Date().toISOString();
     await env.DB.prepare(
       `INSERT OR IGNORE INTO leads (id, criado_em, atualizado_em, nome, telefone, email, empreendimento, empreendimento_slug,
         tipologia, busca, origem, utm, aceite, status, notas) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,'Novo','')`
@@ -99,6 +150,10 @@ async function api(request, env, url) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // /admin abre o CRM unificado (filtrado no portal); o antigo segue em /admin?local=1
+    if ((url.pathname === "/admin" || url.pathname === "/admin.html") && url.searchParams.get("local") !== "1" && env.CRM_URL && await crmOnline(env)) {
+      return Response.redirect(env.CRM_URL.replace(/\/$/, "") + "/", 302);
+    }
     if (url.pathname.startsWith("/api/")) {
       try { return await api(request, env, url); }
       catch (e) { return json({ error: "Erro no servidor", detalhe: String(e && e.message || e) }, 500); }
