@@ -44,14 +44,14 @@
       </div>
       <form class="imo-form" id="fImo" novalidate>
         <div class="imo-grid">
-          <div class="field"><label for="iEnt">Quanto você tem para dar de entrada</label><div class="money"><span>R$</span><input id="iEnt" inputmode="numeric" placeholder="Insira o quanto quer investir" autocomplete="off"></div></div>
-          <div class="field"><label for="iMen">Quanto pode pagar por mês até as chaves</label><div class="money"><span>R$</span><input id="iMen" inputmode="numeric" placeholder="Insira o quanto quer investir" autocomplete="off"></div><small>Vale para imóveis na planta.</small></div>
-          <div class="field"><label for="iSem">Reforço semestral (opcional)</label><div class="money"><span>R$</span><input id="iSem" inputmode="numeric" placeholder="Insira o quanto quer investir" autocomplete="off"></div><small>Vale para imóveis na planta.</small></div>
+          <div class="field"><label for="iEnt">Quanto você tem para dar de entrada</label><div class="money"><span>R$</span><input id="iEnt" inputmode="numeric" placeholder="Digite o valor" autocomplete="off"></div></div>
+          <div class="field"><label for="iMen">Quanto pode pagar por mês até as chaves</label><div class="money"><span>R$</span><input id="iMen" inputmode="numeric" placeholder="Digite o valor" autocomplete="off"></div><small>Vale para imóveis na planta.</small></div>
+          <div class="field"><label for="iSem">Reforço semestral (opcional)</label><div class="money"><span>R$</span><input id="iSem" inputmode="numeric" placeholder="Digite o valor" autocomplete="off"></div><small>Vale para imóveis na planta.</small></div>
           <div class="field"><label>Tem FGTS para usar?</label><div class="toggle" id="tFg"><button type="button" aria-pressed="false" data-v="1">Sim</button><button type="button" aria-pressed="true" data-v="0">Não</button></div></div>
-          <div class="field" id="fgBox" hidden><label for="iFg">Saldo de FGTS</label><div class="money"><span>R$</span><input id="iFg" inputmode="numeric" placeholder="Insira o quanto quer investir" autocomplete="off"></div><small>Imóvel pronto: abate a entrada, mantendo ao menos 7% de recursos próprios. Imóvel na planta: abate o saldo do financiamento.</small></div>
-          <div class="field"><label for="iRen">Renda bruta mensal</label><div class="money"><span>R$</span><input id="iRen" inputmode="numeric" placeholder="Insira o quanto quer investir" autocomplete="off"></div></div>
-          <div class="field"><label for="iRen2">Renda do cônjuge (opcional)</label><div class="money"><span>R$</span><input id="iRen2" inputmode="numeric" placeholder="Insira o quanto quer investir" autocomplete="off"></div></div>
-          <div class="field"><label for="iIda">Idade do comprador mais velho</label><input class="num" id="iIda" inputmode="numeric" placeholder="Insira sua idade" maxlength="2" autocomplete="off"><small>O banco limita a soma da idade com o prazo.</small></div>
+          <div class="field" id="fgBox" hidden><label for="iFg">Saldo de FGTS</label><div class="money"><span>R$</span><input id="iFg" inputmode="numeric" placeholder="Digite o valor" autocomplete="off"></div><small>Imóvel pronto: abate a entrada, mantendo ao menos 7% de recursos próprios. Imóvel na planta: abate o saldo do financiamento.</small></div>
+          <div class="field"><label for="iRen">Renda bruta mensal</label><div class="money"><span>R$</span><input id="iRen" inputmode="numeric" placeholder="Digite a renda" autocomplete="off"></div></div>
+          <div class="field"><label for="iRen2">Renda do cônjuge (opcional)</label><div class="money"><span>R$</span><input id="iRen2" inputmode="numeric" placeholder="Digite a renda" autocomplete="off"></div></div>
+          <div class="field"><label for="iIda">Idade do comprador mais velho</label><input class="num" id="iIda" inputmode="numeric" placeholder="Digite a idade" maxlength="2" autocomplete="off"><small>O banco limita a soma da idade com o prazo.</small></div>
         </div>
         <details class="adj"><summary>Ajustes da simulação</summary>
           <div class="imo-grid">
