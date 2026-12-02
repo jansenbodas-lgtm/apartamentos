@@ -126,7 +126,8 @@ window.EMPREENDIMENTOS = [
     unidades: [
       { tipo: "studio", nome: "Studio", area: "33 m²", preco: 455389 },
       { tipo: "1q", nome: "Sala e quarto", area: "36 m²", preco: 477068 },
-      { tipo: "3q", nome: "3 quartos", area: "64 a 65 m²", preco: 770727 }
+      { tipo: "3q", nome: "3 quartos", area: "64 a 65 m²", preco: 770727 },
+      { tipo: "2q", nome: "2 quartos", area: "54 a 55 m²", preco: null, vendido: true }
     ],
     lazer: [
       "Pool houses no Parque Linear", "Piscinas com deck molhado", "Spa descoberto",
@@ -228,7 +229,7 @@ window.EMPREENDIMENTOS = [
   {
     slug: "ox-park",
     status: "obras",
-    entrega: "Dezembro de 2027",
+    entrega: "Fevereiro de 2028",
     nome: "OX",
     assinatura: "Park Design by EDSA",
     incorporadora: "RJZ Cyrela e J. Safra Properties",
@@ -286,10 +287,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Apenas 152 unidades", "Parque privativo de 7.700 m²", "Piscina de 50 m", "19 mil m² preservados"],
     unidades: [
-      { tipo: "3q",        nome: "3 quartos",           area: "132 a 133 m²", preco: null },
-      { tipo: "4q",        nome: "4 quartos",           area: "171 a 172 m²", preco: 2856964 },
-      { tipo: "garden",    nome: "Garden 4 quartos",    area: "218 a 289 m²", preco: 2552126 },
-      { tipo: "cobertura", nome: "Cobertura",           area: "197 a 345 m²", preco: 4798018 }
+      { tipo: "3q", nome: "3 quartos", area: "132 a 133 m²", preco: null, vendido: true },
+      { tipo: "4q", nome: "4 quartos", area: "172 m²", preco: 3186151 },
+      { tipo: "garden", nome: "Garden 3 e 4 quartos", area: "228 a 288 m²", preco: 2943430 },
+      { tipo: "cobertura", nome: "Cobertura duplex 4 suítes", area: "311 m²", preco: 5350857 }
     ],
     lazer: [
       "Parque privativo by EDSA", "Área preservada in natura", "Piscina de raia 50 m",
@@ -445,9 +446,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Piscina de 50 m", "Pool houses com piscina", "Paisagismo Benedito Abbud", "Quadra de tênis"],
     unidades: [
-      { tipo: "3q",        nome: "3 quartos",  area: "123 a 128 m²", preco: 1600283 },
-      { tipo: "4q",        nome: "4 quartos",  area: "156 a 191 m²", preco: 2460397 },
-      { tipo: "cobertura", nome: "Cobertura",  area: "184 a 378 m²", preco: null }
+      { tipo: "3q", nome: "3 quartos", area: "124 a 126 m²", preco: 1889652 },
+      { tipo: "4q", nome: "4 quartos", area: "188 a 191 m²", preco: 2905295 },
+      { tipo: "cobertura", nome: "Cobertura", area: "184 a 378 m²", preco: null, vendido: true }
     ],
     lazer: [
       "Piscina de 50 m", "Prainha", "Deck molhado", "Solarium", "Piscina infantil", "Acqua play",
@@ -524,7 +525,7 @@ window.EMPREENDIMENTOS = [
     destaques: ["4 suítes", "Coberturas com piscina", "Piscina de 50 m", "Ao lado do Shopping Metropolitano"],
     unidades: [
       { tipo: "4q", nome: "4 suítes", area: "143 a 146 m²", preco: 1541218 },
-      { tipo: "cobertura", nome: "Cobertura com piscina", area: "294 a 343 m²", preco: null }
+      { tipo: "cobertura", nome: "Cobertura com piscina", area: "294 a 343 m²", preco: null, vendido: true }
     ],
     lazer: [
       "Piscina estrelada de 50 m", "Piscina recreativa", "Piscina mamãe e bebê",
@@ -830,9 +831,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Ao lado do campo de golfe", "Balsa até a praia", "Shuttle para o metrô", "204 unidades"],
     unidades: [
-      { tipo: "3q",        nome: "3 quartos",         area: "120 a 125 m²", preco: 1614022 },
-      { tipo: "4q",        nome: "4 quartos",         area: "153 a 187 m²", preco: 2389244 },
-      { tipo: "cobertura", nome: "Cobertura linear",  area: "180 a 372 m²", preco: null }
+      { tipo: "3q", nome: "3 quartos", area: "121 a 124 m²", preco: 1905876 },
+      { tipo: "4q", nome: "4 quartos", area: "185 a 188 m²", preco: 2821275 },
+      { tipo: "cobertura", nome: "Cobertura linear", area: "180 a 372 m²", preco: null, vendido: true }
     ],
     lazer: [
       "Boulevard Latitud", "Jardim com espelho d'água", "Piscina recreativa de 25 m", "Pool house",
@@ -910,8 +911,8 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Design Yoo Studio", "Vista para a praia", "Pranchário", "166 unidades"],
     unidades: [
-      { tipo: "2q",        nome: "2 quartos",            area: "76 a 98 m²",   preco: null },
-      { tipo: "3q",        nome: "3 quartos / 3 suítes", area: "98 a 151 m²",  preco: null },
+      { tipo: "2q",        nome: "2 quartos",            area: "76 a 98 m²",   preco: null, vendido: true },
+      { tipo: "3q",        nome: "3 quartos / 3 suítes", area: "98 a 151 m²",  preco: null, vendido: true },
       { tipo: "4q",        nome: "4 suítes",             area: "165 a 200 m²", preco: 4309484 },
       { tipo: "garden",    nome: "Garden 3 e 4 suítes",  area: "169 a 275 m²", preco: 3868221 },
       { tipo: "cobertura", nome: "Cobertura linear",     area: "157 a 244 m²", preco: 5072818 }
@@ -989,9 +990,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Apenas 77 unidades", "Pool houses", "Transporte para a praia", "Paisagismo Benedito Abbud"],
     unidades: [
-      { tipo: "3q",        nome: "3 suítes",          area: "151 a 155 m²", preco: 2103309 },
-      { tipo: "4q",        nome: "4 quartos / 4 suítes", area: "185 a 206 m²", preco: 2517833 },
-      { tipo: "cobertura", nome: "Cobertura linear",  area: "259 a 414 m²", preco: null }
+      { tipo: "3q", nome: "3 suítes", area: "152 a 156 m²", preco: 2483637 },
+      { tipo: "4q", nome: "4 quartos / 4 suítes", area: "185 a 206 m²", preco: 2973116 },
+      { tipo: "cobertura", nome: "Cobertura linear", area: "259 a 414 m²", preco: null, vendido: true }
     ],
     lazer: [
       "Alameda Concept", "Piscina", "Piscina infantil", "Piscina spa", "Pool houses", "Pool bar",
@@ -1009,7 +1010,7 @@ window.EMPREENDIMENTOS = [
   {
     slug: "woods",
     status: "obras",
-    entrega: "Fevereiro de 2028",
+    entrega: "Abril de 2028",
     nome: "Woods",
     assinatura: "Park Design by EDSA",
     incorporadora: "RJZ Cyrela e J. Safra Properties",
@@ -1067,10 +1068,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Parque privativo de 8.700 m²", "Piscina de 50 m", "18 mil m² preservados", "Cabanas com piscina"],
     unidades: [
-      { tipo: "3q",        nome: "3 quartos",                area: "101 a 118 m²", preco: 1664957 },
-      { tipo: "4q",        nome: "4 quartos",                area: "115 a 116 m²", preco: 1937362 },
-      { tipo: "garden",    nome: "Garden 3 e 4 quartos",     area: "167 a 244 m²", preco: 2135921 },
-      { tipo: "cobertura", nome: "Cobertura duplex e linear", area: "202 a 234 m²", preco: null }
+      { tipo: "3q", nome: "3 quartos", area: "101 a 118 m²", preco: 1856797 },
+      { tipo: "4q", nome: "4 quartos", area: "116 m²", preco: 2160589 },
+      { tipo: "garden", nome: "Garden 3 e 4 quartos", area: "208 a 244 m²", preco: 2382027 },
+      { tipo: "cobertura", nome: "Cobertura duplex e linear", area: "202 a 234 m²", preco: null, vendido: true }
     ],
     lazer: [
       "Parque privativo by EDSA", "Área preservada in natura", "Piscina de raia de 50 m",

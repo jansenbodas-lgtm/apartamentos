@@ -98,7 +98,7 @@
     return EMPS.map((e) => {
       const match = (u) => !state.sel ? true
         : state.aba === "momento" ? momentoOk(e, state.sel)
-        : state.aba === "tipologia" ? u.tipo === state.sel
+        : state.aba === "tipologia" ? u.tipo === state.sel && !u.vendido
         : (() => { const f = FAIXAS.find((x) => x.id === state.sel); return f && u.preco != null && u.preco >= f.min && u.preco < f.max; })();
       return { e, hits: e.unidades.filter(match) };
     }).filter((r) => r.hits.length)
@@ -116,8 +116,8 @@
         }).join("")
       : state.aba === "tipologia"
       ? TIPOS.map((t) => {
-          const us = EMPS.flatMap((e) => e.unidades.filter((u) => u.tipo === t.id));
-          const n = EMPS.filter((e) => e.unidades.some((u) => u.tipo === t.id)).length;
+          const us = EMPS.flatMap((e) => e.unidades.filter((u) => u.tipo === t.id && !u.vendido));
+          const n = EMPS.filter((e) => e.unidades.some((u) => u.tipo === t.id && !u.vendido)).length;
           return `<button class="chip" type="button" data-sel="${t.id}" aria-pressed="${state.sel === t.id}" ${n ? "" : "disabled"}><span class="big">${esc(t.label)}</span><small>${qtd(n)}${minOf(us) != null ? " · desde " + brl(minOf(us)) : ""}</small></button>`;
         }).join("")
       : FAIXAS.map((f) => {
@@ -239,7 +239,7 @@
           <span class="entrega st-${esc(e.status || "nd")}">${ICON.key}${esc(statusTxt(e))}</span>
           <p class="muted" style="font-size:.93rem">${esc(e.chamada)}</p>
           <ul class="units">
-            ${e.unidades.map((u) => `<li class="${state.sel ? (hitSet.has(u) ? "hit" : "off") : ""}"><span>${esc(u.nome)} · ${esc(u.area)}</span><b>${brl(u.preco)}</b></li>`).join("")}
+            ${e.unidades.map((u) => `<li class="${u.vendido ? "sold" : state.sel ? (hitSet.has(u) ? "hit" : "off") : ""}"><span>${esc(u.nome)} · ${esc(u.area)}</span><b>${u.vendido ? "100% vendido" : brl(u.preco)}</b></li>`).join("")}
           </ul>
           <div class="card-foot">
             <a class="btn btn-primary btn-block" href="#${e.slug}">Conhecer o ${esc(e.nome)} →</a>
@@ -334,12 +334,12 @@
           <h2>De ${brl(minPreco(e))} a ${brl(maxPreco(e))}</h2>
         </div>
         <div class="e-plans">${e.unidades.map((u) => `
-          <article class="e-plan">
-            <span class="e-plan-type">${esc(tipoLabel(u.tipo))}</span>
+          <article class="e-plan${u.vendido ? " is-sold" : ""}">
+            <span class="e-plan-type">${esc(tipoLabel(u.tipo))}${u.vendido ? ` <em class="sold-tag">100% vendido</em>` : ""}</span>
             <h3>${esc(u.nome)}</h3>
             <p class="muted">${esc(u.area)}</p>
-            <p class="e-plan-price">${u.preco != null ? `<small>a partir de</small> ${brl(u.preco)}` : "Sob consulta"}</p>
-            <button class="btn e-btn-dark btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)}">Quero esta planta</button>
+            <p class="e-plan-price">${u.vendido ? "100% vendido" : u.preco != null ? `<small>a partir de</small> ${brl(u.preco)}` : "Sob consulta"}</p>
+            ${u.vendido ? `<button class="btn btn-ghost btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)} (lista de espera)">Avisar se surgir unidade</button>` : `<button class="btn e-btn-dark btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)}">Quero esta planta</button>`}
           </article>`).join("")}
         </div>
         ${p.urgencia ? `<div class="e-urgency"><div><b>Atenção</b><p>${esc(p.urgencia)}</p></div><button class="btn e-btn-dark" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Garantir condição atual</button></div>` : ""}
