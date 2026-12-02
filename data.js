@@ -180,7 +180,7 @@ window.EMPREENDIMENTOS = [
     },
     capa: "img/e/we-barra-living/capa.jpg",
     localFoto: "img/e/we-barra-living/local.jpg",
-    plantas: [{"src": "img/e/we-barra-living/planta-0.jpg", "tipo": "4 quartos"}, {"src": "img/e/we-barra-living/planta-1.jpg", "tipo": "4 quartos e cobertura linear 3 suítes"}, {"src": "img/e/we-barra-living/planta-2.jpg", "tipo": "Cobertura duplex 3 quartos"}, {"src": "img/e/we-barra-living/planta-3.jpg", "tipo": "Cobertura duplex 4 quartos"}],
+    plantas: [{"src": "img/e/we-barra-living/planta-0.jpg", "tipo": "4 quartos"}, {"src": "img/e/we-barra-living/planta-1.jpg", "tipo": "4 quartos e cobertura linear 3 suítes"}, {"src": "img/e/we-barra-living/planta-2.jpg", "tipo": "Cobertura duplex 3 quartos"}, {"src": "img/e/we-barra-living/planta-3.jpg", "tipo": "Cobertura duplex 4 quartos"}, {"src": "img/e/we-barra-living/planta-4.jpg", "tipo": "2 quartos · 100% vendido"}],
     galeria: [
       {"src": "img/e/we-barra-living/00.jpg", "legenda": "Fachada", "cat": "fachada"},
       {"src": "img/e/we-barra-living/01.jpg", "legenda": "Fachada ao anoitecer", "cat": "fachada"},
@@ -203,6 +203,7 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["5.254 m² de lazer", "Rooftop sky lounge", "Gardens e coberturas", "BRT a 1 min"],
     unidades: [
+      { tipo: "2q", nome: "2 quartos", area: "63 a 70 m²", preco: null, vendido: true },
       { tipo: "3q", nome: "3 quartos", area: "83 a 84 m²", preco: 939904 },
       { tipo: "4q", nome: "4 quartos", area: "100 a 118 m²", preco: 1095263 },
       { tipo: "garden", nome: "Garden 2 suítes e 4 quartos", area: "106 a 184 m²", preco: 983755 },
