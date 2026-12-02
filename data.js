@@ -311,7 +311,7 @@ window.EMPREENDIMENTOS = [
   {
     slug: "coupe-tower",
     status: "obras",
-    entrega: "Novembro de 2028",
+    entrega: "Janeiro de 2029",
     nome: "Coupé Tower",
     assinatura: "Barra da Tijuca",
     incorporadora: "RJZ Cyrela",
@@ -369,10 +369,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Vista para o mar", "170 unidades", "Engenharia com Porsche Consulting", "Recarga para carro elétrico"],
     unidades: [
-      { tipo: "2q",        nome: "2 quartos / 2 suítes",   area: "83 a 88 m²",   preco: 2822966 },
-      { tipo: "3q",        nome: "3 suítes",               area: "128 a 146 m²", preco: 3206891 },
-      { tipo: "4q",        nome: "4 quartos / 4 suítes",   area: "224 a 260 m²", preco: 7883991 },
-      { tipo: "cobertura", nome: "Cobertura linear",       area: "185 a 275 m²", preco: 5309104 }
+      { tipo: "2q", nome: "2 quartos / 2 suítes", area: "84 a 88 m²", preco: 2314381 },
+      { tipo: "3q", nome: "3 quartos e 3 suítes", area: "128 a 146 m²", preco: 3321273 },
+      { tipo: "4q", nome: "4 quartos / 4 suítes", area: "225 a 246 m²", preco: 8165194 },
+      { tipo: "cobertura", nome: "Cobertura linear", area: "186 m²", preco: 5498824 }
     ],
     lazer: [
       "Piscina adulto", "Piscina infantil", "Spa", "Massagem", "Fitness", "Coupé Bar",
@@ -620,8 +620,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "living-vista-parque",
-    status: null,
-    entrega: "Consulte a entrega",
+    status: "obras",
+    entrega: "Janeiro de 2027",
     nome: "Living Vista Parque",
     assinatura: "Barra Olímpica",
     incorporadora: "Living (Grupo Cyrela)",
@@ -675,9 +675,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Mais de 1.300 m² de lazer", "Vista para a Pedra Branca", "Opções garden", "Parque Olímpico a 7 min"],
     unidades: [
-      { tipo: "2q",     nome: "2 quartos (com ou sem suíte)", area: "37 a 44 m²", preco: 330000 },
-      { tipo: "3q",     nome: "3 quartos com suíte",          area: "56 m²",      preco: 430000 },
-      { tipo: "garden", nome: "Garden 2 e 3 quartos",         area: "59 a 85 m²", preco: 460000 }
+      { tipo: "2q", nome: "2 quartos (com ou sem suíte)", area: "37 a 44 m²", preco: 332737 },
+      { tipo: "3q", nome: "3 quartos com suíte", area: "56 m²", preco: 489630 },
+      { tipo: "garden", nome: "Garden 2 e 3 quartos", area: "59 a 85 m²", preco: 505102 }
     ],
     lazer: [
       "Pórtico de acesso", "Piscina adulto raia 25 m", "Piscina infantil", "Pool lounge & barbecue",
@@ -912,11 +912,11 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Design Yoo Studio", "Vista para a praia", "Pranchário", "166 unidades"],
     unidades: [
-      { tipo: "2q",        nome: "2 quartos",            area: "76 a 98 m²",   preco: null, vendido: true },
-      { tipo: "3q",        nome: "3 quartos / 3 suítes", area: "98 a 151 m²",  preco: null, vendido: true },
-      { tipo: "4q",        nome: "4 suítes",             area: "165 a 200 m²", preco: 4309484 },
-      { tipo: "garden",    nome: "Garden 3 e 4 suítes",  area: "169 a 275 m²", preco: 3868221 },
-      { tipo: "cobertura", nome: "Cobertura linear",     area: "157 a 244 m²", preco: 5072818 }
+      { tipo: "2q", nome: "2 quartos", area: "76 a 98 m²", preco: null, vendido: true },
+      { tipo: "3q", nome: "3 quartos / 3 suítes", area: "98 a 151 m²", preco: null, vendido: true },
+      { tipo: "4q", nome: "4 suítes", area: "165 a 200 m²", preco: 4959281 },
+      { tipo: "garden", nome: "Garden 3 e 4 suítes", area: "228 a 243 m²", preco: 4451482 },
+      { tipo: "cobertura", nome: "Cobertura linear", area: "157 a 244 m²", preco: null, vendido: true }
     ],
     lazer: [
       "Piscina de 25 m", "Deck molhado", "Solarium", "Pool lounge", "Spa", "Sauna",
