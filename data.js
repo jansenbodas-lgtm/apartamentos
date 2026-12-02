@@ -2876,7 +2876,7 @@ window.EMPREENDIMENTOS = [
         }
       ],
       "escassez": "Apenas 45 unidades em todo o condomínio, todas de frente para o mar.",
-      "urgencia": "Pronto para morar: as poucas unidades disponíveis podem ser visitadas e ocupadas imediatamente.",
+      "urgencia": "Restam apenas 10 unidades disponíveis, prontas para visitar e morar, incluindo opções decorada e mobiliada.",
       "fomo": "Imóveis novos de frente para o mar na Lúcio Costa praticamente não existem mais. Quando estas unidades forem vendidas, não haverá outras iguais.",
       "local": "Na Av. Lúcio Costa, 4.260, de frente para a Praia da Barra da Tijuca, em um trecho nobre da orla, com comércio, restaurantes e serviços da Barra por perto."
     },
@@ -3054,21 +3054,21 @@ window.EMPREENDIMENTOS = [
     "unidades": [
       {
         "tipo": "4q",
-        "nome": "4 suítes",
-        "area": "286 a 381 m²",
-        "preco": null
+        "nome": "4 suítes (Ed. Sabbia e Cielo)",
+        "area": "290 a 381 m²",
+        "preco": 10500000
       },
       {
         "tipo": "4q",
         "nome": "6 suítes (Ed. Mare)",
         "area": "871 m²",
-        "preco": null
+        "preco": 42000000
       },
       {
         "tipo": "cobertura",
         "nome": "Cobertura linear",
-        "area": "560 a 889 m²",
-        "preco": null
+        "area": "601 a 889 m²",
+        "preco": 26500000
       }
     ],
     "lazer": [
