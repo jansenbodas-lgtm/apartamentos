@@ -47,12 +47,12 @@ window.TIPOLOGIAS = [
    "r" é a leve inclinação em graus.
    ========================================================================= */
 window.HERO_MOSAICO = [
-  { slug: "coupe-tower", src: "img/e/coupe-tower/00.jpg", r: -2 },
-  { slug: "woods", src: "img/e/woods/02.jpg", r: 1.5 },
-  { slug: "wave-by-yoo", src: "img/e/wave-by-yoo/15.jpg", r: -1 },
-  { slug: "endless", src: "img/e/endless/10.jpg", r: 2.5 },
-  { slug: "latitud", src: "img/e/latitud/09.jpg", r: -2.5 },
-  { slug: "orygem", src: "img/e/orygem/13.jpg", r: 3 }
+  { slug: "coupe-tower", src: "img/e/coupe-tower/00.webp", r: -2 },
+  { slug: "woods", src: "img/e/woods/02.webp", r: 1.5 },
+  { slug: "wave-by-yoo", src: "img/e/wave-by-yoo/15.webp", r: -1 },
+  { slug: "endless", src: "img/e/endless/10.webp", r: 2.5 },
+  { slug: "latitud", src: "img/e/latitud/09.webp", r: -2.5 },
+  { slug: "orygem", src: "img/e/orygem/13.webp", r: 3 }
 ];
 
 /* =========================================================================
@@ -98,29 +98,29 @@ window.EMPREENDIMENTOS = [
           "fomo": "Quem comprou no início do Cidade Jardim viu o bairro se valorizar a cada novo empreendimento. A próxima etapa começa agora.",
           "local": "No coração do Cidade Jardim, na Barra Olímpica: um bairro planejado com segurança, áreas verdes e transporte próprio para a praia, a poucos minutos do Shopping Metropolitano e do BarraShopping."
     },
-    capa: "img/e/in-the-park/capa.jpg",
-    localFoto: "img/e/in-the-park/local.jpg",
-    plantas: [{"src": "img/e/in-the-park/planta-0.jpg", "tipo": "Studio ou sala e quarto"}, {"src": "img/e/in-the-park/planta-1.jpg", "tipo": "Studio ou sala e quarto"}],
+    capa: "img/e/in-the-park/capa.webp",
+    localFoto: "img/e/in-the-park/local.webp",
+    plantas: [{"src": "img/e/in-the-park/planta-0.webp", "tipo": "Studio ou sala e quarto"}, {"src": "img/e/in-the-park/planta-1.webp", "tipo": "Studio ou sala e quarto"}],
     galeria: [
-      {"src": "img/e/in-the-park/00.jpg", "legenda": "Acesso", "cat": "fachada"},
-      {"src": "img/e/in-the-park/01.jpg", "legenda": "Cidade Jardim ao entardecer", "cat": "vista"},
-      {"src": "img/e/in-the-park/02.jpg", "legenda": "Vista aérea do bairro", "cat": "vista"},
-      {"src": "img/e/in-the-park/03.jpg", "legenda": "Piscinas vistas de cima", "cat": "lazer"},
-      {"src": "img/e/in-the-park/04.jpg", "legenda": "Piscina", "cat": "lazer"},
-      {"src": "img/e/in-the-park/05.jpg", "legenda": "Pool house", "cat": "lazer"},
-      {"src": "img/e/in-the-park/06.jpg", "legenda": "Lounge", "cat": "lazer"},
-      {"src": "img/e/in-the-park/07.jpg", "legenda": "Salão de festas", "cat": "lazer"},
-      {"src": "img/e/in-the-park/08.jpg", "legenda": "Espaço gourmet", "cat": "lazer"},
-      {"src": "img/e/in-the-park/09.jpg", "legenda": "Espaço jogos", "cat": "lazer"},
-      {"src": "img/e/in-the-park/10.jpg", "legenda": "Spa", "cat": "lazer"},
-      {"src": "img/e/in-the-park/11.jpg", "legenda": "Quadra de areia", "cat": "lazer"},
-      {"src": "img/e/in-the-park/12.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/in-the-park/13.jpg", "legenda": "Playground", "cat": "lazer"},
-      {"src": "img/e/in-the-park/14.jpg", "legenda": "Brinquedoteca", "cat": "lazer"},
-      {"src": "img/e/in-the-park/15.jpg", "legenda": "Sala", "cat": "apto"},
-      {"src": "img/e/in-the-park/16.jpg", "legenda": "Sala e cozinha", "cat": "apto"},
-      {"src": "img/e/in-the-park/17.jpg", "legenda": "Living", "cat": "apto"},
-      {"src": "img/e/in-the-park/18.jpg", "legenda": "Quarto", "cat": "apto"}
+      {"src": "img/e/in-the-park/00.webp", "legenda": "Acesso", "cat": "fachada"},
+      {"src": "img/e/in-the-park/01.webp", "legenda": "Cidade Jardim ao entardecer", "cat": "vista"},
+      {"src": "img/e/in-the-park/02.webp", "legenda": "Vista aérea do bairro", "cat": "vista"},
+      {"src": "img/e/in-the-park/03.webp", "legenda": "Piscinas vistas de cima", "cat": "lazer"},
+      {"src": "img/e/in-the-park/04.webp", "legenda": "Piscina", "cat": "lazer"},
+      {"src": "img/e/in-the-park/05.webp", "legenda": "Pool house", "cat": "lazer"},
+      {"src": "img/e/in-the-park/06.webp", "legenda": "Lounge", "cat": "lazer"},
+      {"src": "img/e/in-the-park/07.webp", "legenda": "Salão de festas", "cat": "lazer"},
+      {"src": "img/e/in-the-park/08.webp", "legenda": "Espaço gourmet", "cat": "lazer"},
+      {"src": "img/e/in-the-park/09.webp", "legenda": "Espaço jogos", "cat": "lazer"},
+      {"src": "img/e/in-the-park/10.webp", "legenda": "Spa", "cat": "lazer"},
+      {"src": "img/e/in-the-park/11.webp", "legenda": "Quadra de areia", "cat": "lazer"},
+      {"src": "img/e/in-the-park/12.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/in-the-park/13.webp", "legenda": "Playground", "cat": "lazer"},
+      {"src": "img/e/in-the-park/14.webp", "legenda": "Brinquedoteca", "cat": "lazer"},
+      {"src": "img/e/in-the-park/15.webp", "legenda": "Sala", "cat": "apto"},
+      {"src": "img/e/in-the-park/16.webp", "legenda": "Sala e cozinha", "cat": "apto"},
+      {"src": "img/e/in-the-park/17.webp", "legenda": "Living", "cat": "apto"},
+      {"src": "img/e/in-the-park/18.webp", "legenda": "Quarto", "cat": "apto"}
     ],
     destaques: ["6 mil m² de lazer", "Bairro planejado", "Airbnb-friendly", "Transporte para metrô e praia"],
     unidades: [
@@ -178,28 +178,28 @@ window.EMPREENDIMENTOS = [
           "fomo": "Quem deixou para depois perdeu os 2 quartos. Não deixe a planta que você quer ir pelo mesmo caminho.",
           "local": "Na Av. das Américas, 12.800, com estação do BRT a 1 minuto, supermercados a 2 minutos, escolas como Escola Parque e Pensi a 5 minutos e as praias da Reserva e da Barra a 10 minutos."
     },
-    capa: "img/e/we-barra-living/capa.jpg",
-    localFoto: "img/e/we-barra-living/local.jpg",
-    plantas: [{"src": "img/e/we-barra-living/planta-0.jpg", "tipo": "4 quartos"}, {"src": "img/e/we-barra-living/planta-1.jpg", "tipo": "4 quartos e cobertura linear 3 suítes"}, {"src": "img/e/we-barra-living/planta-2.jpg", "tipo": "Cobertura duplex 3 quartos"}, {"src": "img/e/we-barra-living/planta-3.jpg", "tipo": "Cobertura duplex 4 quartos"}, {"src": "img/e/we-barra-living/planta-4.jpg", "tipo": "2 quartos · 100% vendido"}],
+    capa: "img/e/we-barra-living/capa.webp",
+    localFoto: "img/e/we-barra-living/local.webp",
+    plantas: [{"src": "img/e/we-barra-living/planta-0.webp", "tipo": "4 quartos"}, {"src": "img/e/we-barra-living/planta-1.webp", "tipo": "4 quartos e cobertura linear 3 suítes"}, {"src": "img/e/we-barra-living/planta-2.webp", "tipo": "Cobertura duplex 3 quartos"}, {"src": "img/e/we-barra-living/planta-3.webp", "tipo": "Cobertura duplex 4 quartos"}, {"src": "img/e/we-barra-living/planta-4.webp", "tipo": "2 quartos · 100% vendido"}],
     galeria: [
-      {"src": "img/e/we-barra-living/00.jpg", "legenda": "Fachada", "cat": "fachada"},
-      {"src": "img/e/we-barra-living/01.jpg", "legenda": "Fachada ao anoitecer", "cat": "fachada"},
-      {"src": "img/e/we-barra-living/02.jpg", "legenda": "Piscina com deck molhado", "cat": "lazer"},
-      {"src": "img/e/we-barra-living/03.jpg", "legenda": "Pool bar", "cat": "lazer"},
-      {"src": "img/e/we-barra-living/04.jpg", "legenda": "Pool house", "cat": "lazer"},
-      {"src": "img/e/we-barra-living/05.jpg", "legenda": "Lounge WE", "cat": "lazer"},
-      {"src": "img/e/we-barra-living/06.jpg", "legenda": "Salão de festas", "cat": "lazer"},
-      {"src": "img/e/we-barra-living/07.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/we-barra-living/08.jpg", "legenda": "Playground", "cat": "lazer"},
-      {"src": "img/e/we-barra-living/09.jpg", "legenda": "Alameda", "cat": "lazer"},
-      {"src": "img/e/we-barra-living/10.jpg", "legenda": "Sky lounge no rooftop", "cat": "vista"},
-      {"src": "img/e/we-barra-living/11.jpg", "legenda": "Sky gourmet", "cat": "vista"},
-      {"src": "img/e/we-barra-living/12.jpg", "legenda": "Vista aérea do lazer", "cat": "vista"},
-      {"src": "img/e/we-barra-living/13.jpg", "legenda": "Varanda com vista", "cat": "apto"},
-      {"src": "img/e/we-barra-living/14.jpg", "legenda": "Varanda à noite", "cat": "apto"},
-      {"src": "img/e/we-barra-living/15.jpg", "legenda": "Sala ampliada", "cat": "apto"},
-      {"src": "img/e/we-barra-living/16.jpg", "legenda": "Suíte", "cat": "apto"},
-      {"src": "img/e/we-barra-living/17.jpg", "legenda": "Garden com piscina", "cat": "apto"}
+      {"src": "img/e/we-barra-living/00.webp", "legenda": "Fachada", "cat": "fachada"},
+      {"src": "img/e/we-barra-living/01.webp", "legenda": "Fachada ao anoitecer", "cat": "fachada"},
+      {"src": "img/e/we-barra-living/02.webp", "legenda": "Piscina com deck molhado", "cat": "lazer"},
+      {"src": "img/e/we-barra-living/03.webp", "legenda": "Pool bar", "cat": "lazer"},
+      {"src": "img/e/we-barra-living/04.webp", "legenda": "Pool house", "cat": "lazer"},
+      {"src": "img/e/we-barra-living/05.webp", "legenda": "Lounge WE", "cat": "lazer"},
+      {"src": "img/e/we-barra-living/06.webp", "legenda": "Salão de festas", "cat": "lazer"},
+      {"src": "img/e/we-barra-living/07.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/we-barra-living/08.webp", "legenda": "Playground", "cat": "lazer"},
+      {"src": "img/e/we-barra-living/09.webp", "legenda": "Alameda", "cat": "lazer"},
+      {"src": "img/e/we-barra-living/10.webp", "legenda": "Sky lounge no rooftop", "cat": "vista"},
+      {"src": "img/e/we-barra-living/11.webp", "legenda": "Sky gourmet", "cat": "vista"},
+      {"src": "img/e/we-barra-living/12.webp", "legenda": "Vista aérea do lazer", "cat": "vista"},
+      {"src": "img/e/we-barra-living/13.webp", "legenda": "Varanda com vista", "cat": "apto"},
+      {"src": "img/e/we-barra-living/14.webp", "legenda": "Varanda à noite", "cat": "apto"},
+      {"src": "img/e/we-barra-living/15.webp", "legenda": "Sala ampliada", "cat": "apto"},
+      {"src": "img/e/we-barra-living/16.webp", "legenda": "Suíte", "cat": "apto"},
+      {"src": "img/e/we-barra-living/17.webp", "legenda": "Garden com piscina", "cat": "apto"}
     ],
     destaques: ["5.254 m² de lazer", "Rooftop sky lounge", "Gardens e coberturas", "BRT a 1 min"],
     unidades: [
@@ -261,30 +261,30 @@ window.EMPREENDIMENTOS = [
           "fomo": "Projetos com essa densidade e esse paisagismo raramente voltam a ser lançados na Barra. Quem fica de fora não encontra outro igual.",
           "local": "Na Barra da Tijuca, com acesso pela Via 4 e transporte para o metrô Jardim Oceânico, perto das praias da Barra e da Reserva e dos principais colégios e shoppings."
     },
-    capa: "img/e/ox-park/capa.jpg",
-    localFoto: "img/e/ox-park/local.jpg",
-    plantas: [{"src": "img/e/ox-park/planta-0.jpg", "tipo": "Garden 3 quartos"}, {"src": "img/e/ox-park/planta-1.jpg", "tipo": "Garden 3 quartos"}, {"src": "img/e/ox-park/planta-2.jpg", "tipo": "Apartamento 3 quartos"}, {"src": "img/e/ox-park/planta-3.jpg", "tipo": "Cobertura duplex 4 suítes"}],
+    capa: "img/e/ox-park/capa.webp",
+    localFoto: "img/e/ox-park/local.webp",
+    plantas: [{"src": "img/e/ox-park/planta-0.webp", "tipo": "Garden 3 quartos"}, {"src": "img/e/ox-park/planta-1.webp", "tipo": "Garden 3 quartos"}, {"src": "img/e/ox-park/planta-2.webp", "tipo": "Apartamento 3 quartos"}, {"src": "img/e/ox-park/planta-3.webp", "tipo": "Cobertura duplex 4 suítes"}],
     galeria: [
-      {"src": "img/e/ox-park/00.jpg", "legenda": "Acesso", "cat": "fachada"},
-      {"src": "img/e/ox-park/01.jpg", "legenda": "Fachadas e lazer", "cat": "fachada"},
-      {"src": "img/e/ox-park/02.jpg", "legenda": "Parque by EDSA", "cat": "vista"},
-      {"src": "img/e/ox-park/03.jpg", "legenda": "Pôr do sol sobre o parque", "cat": "vista"},
-      {"src": "img/e/ox-park/04.jpg", "legenda": "Vista noturna do lazer", "cat": "vista"},
-      {"src": "img/e/ox-park/05.jpg", "legenda": "Piscina de raia de 50 m", "cat": "lazer"},
-      {"src": "img/e/ox-park/06.jpg", "legenda": "Piscina recreativa", "cat": "lazer"},
-      {"src": "img/e/ox-park/07.jpg", "legenda": "Aqua park", "cat": "lazer"},
-      {"src": "img/e/ox-park/08.jpg", "legenda": "Cabana OX", "cat": "lazer"},
-      {"src": "img/e/ox-park/09.jpg", "legenda": "Quadra de tênis", "cat": "lazer"},
-      {"src": "img/e/ox-park/10.jpg", "legenda": "Quadra de areia", "cat": "lazer"},
-      {"src": "img/e/ox-park/11.jpg", "legenda": "Churrasqueira ao ar livre", "cat": "lazer"},
-      {"src": "img/e/ox-park/12.jpg", "legenda": "Espaço gourmet", "cat": "lazer"},
-      {"src": "img/e/ox-park/13.jpg", "legenda": "Espaço games", "cat": "lazer"},
-      {"src": "img/e/ox-park/14.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/ox-park/15.jpg", "legenda": "Spa", "cat": "lazer"},
-      {"src": "img/e/ox-park/16.jpg", "legenda": "Sala com vista", "cat": "apto"},
-      {"src": "img/e/ox-park/17.jpg", "legenda": "Sala integrada", "cat": "apto"},
-      {"src": "img/e/ox-park/18.jpg", "legenda": "Living", "cat": "apto"},
-      {"src": "img/e/ox-park/19.jpg", "legenda": "Cobertura com piscina", "cat": "apto"}
+      {"src": "img/e/ox-park/00.webp", "legenda": "Acesso", "cat": "fachada"},
+      {"src": "img/e/ox-park/01.webp", "legenda": "Fachadas e lazer", "cat": "fachada"},
+      {"src": "img/e/ox-park/02.webp", "legenda": "Parque by EDSA", "cat": "vista"},
+      {"src": "img/e/ox-park/03.webp", "legenda": "Pôr do sol sobre o parque", "cat": "vista"},
+      {"src": "img/e/ox-park/04.webp", "legenda": "Vista noturna do lazer", "cat": "vista"},
+      {"src": "img/e/ox-park/05.webp", "legenda": "Piscina de raia de 50 m", "cat": "lazer"},
+      {"src": "img/e/ox-park/06.webp", "legenda": "Piscina recreativa", "cat": "lazer"},
+      {"src": "img/e/ox-park/07.webp", "legenda": "Aqua park", "cat": "lazer"},
+      {"src": "img/e/ox-park/08.webp", "legenda": "Cabana OX", "cat": "lazer"},
+      {"src": "img/e/ox-park/09.webp", "legenda": "Quadra de tênis", "cat": "lazer"},
+      {"src": "img/e/ox-park/10.webp", "legenda": "Quadra de areia", "cat": "lazer"},
+      {"src": "img/e/ox-park/11.webp", "legenda": "Churrasqueira ao ar livre", "cat": "lazer"},
+      {"src": "img/e/ox-park/12.webp", "legenda": "Espaço gourmet", "cat": "lazer"},
+      {"src": "img/e/ox-park/13.webp", "legenda": "Espaço games", "cat": "lazer"},
+      {"src": "img/e/ox-park/14.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/ox-park/15.webp", "legenda": "Spa", "cat": "lazer"},
+      {"src": "img/e/ox-park/16.webp", "legenda": "Sala com vista", "cat": "apto"},
+      {"src": "img/e/ox-park/17.webp", "legenda": "Sala integrada", "cat": "apto"},
+      {"src": "img/e/ox-park/18.webp", "legenda": "Living", "cat": "apto"},
+      {"src": "img/e/ox-park/19.webp", "legenda": "Cobertura com piscina", "cat": "apto"}
     ],
     destaques: ["Apenas 152 unidades", "Parque privativo de 7.700 m²", "Piscina de 50 m", "19 mil m² preservados"],
     unidades: [
@@ -342,30 +342,30 @@ window.EMPREENDIMENTOS = [
           "fomo": "Vista definitiva para o mar na Barra é cada vez mais rara. Quem espera acaba escolhendo o que sobrou.",
           "local": "Na Av. Antônio Evaristo de Moraes, Barra da Tijuca, perto da praia e da orla da Av. Lúcio Costa, com acesso rápido à Av. das Américas."
     },
-    capa: "img/e/coupe-tower/capa.jpg",
-    localFoto: "img/e/coupe-tower/local.jpg",
-    plantas: [{"src": "img/e/coupe-tower/planta-0.jpg", "tipo": "2 e 3 quartos"}, {"src": "img/e/coupe-tower/planta-1.jpg", "tipo": "2 quartos"}, {"src": "img/e/coupe-tower/planta-2.jpg", "tipo": "Cobertura linear 3 suítes"}, {"src": "img/e/coupe-tower/planta-3.jpg", "tipo": "4 suítes"}],
+    capa: "img/e/coupe-tower/capa.webp",
+    localFoto: "img/e/coupe-tower/local.webp",
+    plantas: [{"src": "img/e/coupe-tower/planta-0.webp", "tipo": "2 e 3 quartos"}, {"src": "img/e/coupe-tower/planta-1.webp", "tipo": "2 quartos"}, {"src": "img/e/coupe-tower/planta-2.webp", "tipo": "Cobertura linear 3 suítes"}, {"src": "img/e/coupe-tower/planta-3.webp", "tipo": "4 suítes"}],
     galeria: [
-      {"src": "img/e/coupe-tower/00.jpg", "legenda": "Coupé Tower", "cat": "fachada"},
-      {"src": "img/e/coupe-tower/01.jpg", "legenda": "Fachada", "cat": "fachada"},
-      {"src": "img/e/coupe-tower/02.jpg", "legenda": "Acesso", "cat": "fachada"},
-      {"src": "img/e/coupe-tower/03.jpg", "legenda": "Lounge com vista", "cat": "vista"},
-      {"src": "img/e/coupe-tower/04.jpg", "legenda": "Vista para o mar", "cat": "vista"},
-      {"src": "img/e/coupe-tower/05.jpg", "legenda": "Piscina", "cat": "lazer"},
-      {"src": "img/e/coupe-tower/06.jpg", "legenda": "Piscina e jardins", "cat": "lazer"},
-      {"src": "img/e/coupe-tower/07.jpg", "legenda": "Coupé Bar", "cat": "lazer"},
-      {"src": "img/e/coupe-tower/08.jpg", "legenda": "Coupé Lounge", "cat": "lazer"},
-      {"src": "img/e/coupe-tower/09.jpg", "legenda": "Jardim coberto", "cat": "lazer"},
-      {"src": "img/e/coupe-tower/10.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/coupe-tower/11.jpg", "legenda": "Spa", "cat": "lazer"},
-      {"src": "img/e/coupe-tower/12.jpg", "legenda": "Quadra", "cat": "lazer"},
-      {"src": "img/e/coupe-tower/13.jpg", "legenda": "Lounge externo à noite", "cat": "lazer"},
-      {"src": "img/e/coupe-tower/14.jpg", "legenda": "Varanda com vista para o mar", "cat": "apto"},
-      {"src": "img/e/coupe-tower/15.jpg", "legenda": "Sala com vista", "cat": "apto"},
-      {"src": "img/e/coupe-tower/16.jpg", "legenda": "Living", "cat": "apto"},
-      {"src": "img/e/coupe-tower/17.jpg", "legenda": "Suíte", "cat": "apto"},
-      {"src": "img/e/coupe-tower/18.jpg", "legenda": "Cobertura com piscina", "cat": "apto"},
-      {"src": "img/e/coupe-tower/19.jpg", "legenda": "Piscina da cobertura", "cat": "apto"}
+      {"src": "img/e/coupe-tower/00.webp", "legenda": "Coupé Tower", "cat": "fachada"},
+      {"src": "img/e/coupe-tower/01.webp", "legenda": "Fachada", "cat": "fachada"},
+      {"src": "img/e/coupe-tower/02.webp", "legenda": "Acesso", "cat": "fachada"},
+      {"src": "img/e/coupe-tower/03.webp", "legenda": "Lounge com vista", "cat": "vista"},
+      {"src": "img/e/coupe-tower/04.webp", "legenda": "Vista para o mar", "cat": "vista"},
+      {"src": "img/e/coupe-tower/05.webp", "legenda": "Piscina", "cat": "lazer"},
+      {"src": "img/e/coupe-tower/06.webp", "legenda": "Piscina e jardins", "cat": "lazer"},
+      {"src": "img/e/coupe-tower/07.webp", "legenda": "Coupé Bar", "cat": "lazer"},
+      {"src": "img/e/coupe-tower/08.webp", "legenda": "Coupé Lounge", "cat": "lazer"},
+      {"src": "img/e/coupe-tower/09.webp", "legenda": "Jardim coberto", "cat": "lazer"},
+      {"src": "img/e/coupe-tower/10.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/coupe-tower/11.webp", "legenda": "Spa", "cat": "lazer"},
+      {"src": "img/e/coupe-tower/12.webp", "legenda": "Quadra", "cat": "lazer"},
+      {"src": "img/e/coupe-tower/13.webp", "legenda": "Lounge externo à noite", "cat": "lazer"},
+      {"src": "img/e/coupe-tower/14.webp", "legenda": "Varanda com vista para o mar", "cat": "apto"},
+      {"src": "img/e/coupe-tower/15.webp", "legenda": "Sala com vista", "cat": "apto"},
+      {"src": "img/e/coupe-tower/16.webp", "legenda": "Living", "cat": "apto"},
+      {"src": "img/e/coupe-tower/17.webp", "legenda": "Suíte", "cat": "apto"},
+      {"src": "img/e/coupe-tower/18.webp", "legenda": "Cobertura com piscina", "cat": "apto"},
+      {"src": "img/e/coupe-tower/19.webp", "legenda": "Piscina da cobertura", "cat": "apto"}
     ],
     destaques: ["Vista para o mar", "170 unidades", "Engenharia com Porsche Consulting", "Recarga para carro elétrico"],
     unidades: [
@@ -421,29 +421,29 @@ window.EMPREENDIMENTOS = [
           "fomo": "Um lazer de água desse tamanho não cabe em qualquer terreno. Quando ele for vendido, não haverá outro igual por perto.",
           "local": "Na Av. Cândido Portinari, 170, Barra da Tijuca, com acesso fácil à Av. das Américas, ao Parque Olímpico, a shoppings e colégios."
     },
-    capa: "img/e/orygem/capa.jpg",
-    localFoto: "img/e/orygem/local.jpg",
-    plantas: [{"src": "img/e/orygem/planta-0.jpg", "tipo": "3 quartos"}, {"src": "img/e/orygem/planta-1.jpg", "tipo": "3 quartos"}, {"src": "img/e/orygem/planta-2.jpg", "tipo": "3 suítes"}],
+    capa: "img/e/orygem/capa.webp",
+    localFoto: "img/e/orygem/local.webp",
+    plantas: [{"src": "img/e/orygem/planta-0.webp", "tipo": "3 quartos"}, {"src": "img/e/orygem/planta-1.webp", "tipo": "3 quartos"}, {"src": "img/e/orygem/planta-2.webp", "tipo": "3 suítes"}],
     galeria: [
-      {"src": "img/e/orygem/00.jpg", "legenda": "Acesso", "cat": "fachada"},
-      {"src": "img/e/orygem/01.jpg", "legenda": "Lobby", "cat": "fachada"},
-      {"src": "img/e/orygem/02.jpg", "legenda": "Vista aérea do lazer", "cat": "vista"},
-      {"src": "img/e/orygem/03.jpg", "legenda": "Lazer à noite", "cat": "vista"},
-      {"src": "img/e/orygem/04.jpg", "legenda": "Piscinas entre ilhas de vegetação", "cat": "lazer"},
-      {"src": "img/e/orygem/05.jpg", "legenda": "Prainha", "cat": "lazer"},
-      {"src": "img/e/orygem/06.jpg", "legenda": "Piscina vista de cima", "cat": "lazer"},
-      {"src": "img/e/orygem/07.jpg", "legenda": "Pool house", "cat": "lazer"},
-      {"src": "img/e/orygem/08.jpg", "legenda": "Espaço gourmet", "cat": "lazer"},
-      {"src": "img/e/orygem/09.jpg", "legenda": "Quadra de tênis", "cat": "lazer"},
-      {"src": "img/e/orygem/10.jpg", "legenda": "Salão de jogos", "cat": "lazer"},
-      {"src": "img/e/orygem/11.jpg", "legenda": "Salão de festas", "cat": "lazer"},
-      {"src": "img/e/orygem/12.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/orygem/13.jpg", "legenda": "Sala", "cat": "apto"},
-      {"src": "img/e/orygem/14.jpg", "legenda": "Living", "cat": "apto"},
-      {"src": "img/e/orygem/15.jpg", "legenda": "Varanda", "cat": "apto"},
-      {"src": "img/e/orygem/16.jpg", "legenda": "Terraço da cobertura", "cat": "apto"},
-      {"src": "img/e/orygem/17.jpg", "legenda": "Sala integrada", "cat": "apto"},
-      {"src": "img/e/orygem/18.jpg", "legenda": "Living da cobertura", "cat": "apto"}
+      {"src": "img/e/orygem/00.webp", "legenda": "Acesso", "cat": "fachada"},
+      {"src": "img/e/orygem/01.webp", "legenda": "Lobby", "cat": "fachada"},
+      {"src": "img/e/orygem/02.webp", "legenda": "Vista aérea do lazer", "cat": "vista"},
+      {"src": "img/e/orygem/03.webp", "legenda": "Lazer à noite", "cat": "vista"},
+      {"src": "img/e/orygem/04.webp", "legenda": "Piscinas entre ilhas de vegetação", "cat": "lazer"},
+      {"src": "img/e/orygem/05.webp", "legenda": "Prainha", "cat": "lazer"},
+      {"src": "img/e/orygem/06.webp", "legenda": "Piscina vista de cima", "cat": "lazer"},
+      {"src": "img/e/orygem/07.webp", "legenda": "Pool house", "cat": "lazer"},
+      {"src": "img/e/orygem/08.webp", "legenda": "Espaço gourmet", "cat": "lazer"},
+      {"src": "img/e/orygem/09.webp", "legenda": "Quadra de tênis", "cat": "lazer"},
+      {"src": "img/e/orygem/10.webp", "legenda": "Salão de jogos", "cat": "lazer"},
+      {"src": "img/e/orygem/11.webp", "legenda": "Salão de festas", "cat": "lazer"},
+      {"src": "img/e/orygem/12.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/orygem/13.webp", "legenda": "Sala", "cat": "apto"},
+      {"src": "img/e/orygem/14.webp", "legenda": "Living", "cat": "apto"},
+      {"src": "img/e/orygem/15.webp", "legenda": "Varanda", "cat": "apto"},
+      {"src": "img/e/orygem/16.webp", "legenda": "Terraço da cobertura", "cat": "apto"},
+      {"src": "img/e/orygem/17.webp", "legenda": "Sala integrada", "cat": "apto"},
+      {"src": "img/e/orygem/18.webp", "legenda": "Living da cobertura", "cat": "apto"}
     ],
     destaques: ["Piscina de 50 m", "Pool houses com piscina", "Paisagismo Benedito Abbud", "Quadra de tênis"],
     unidades: [
@@ -499,29 +499,29 @@ window.EMPREENDIMENTOS = [
           "fomo": "Morar ao lado do Shopping Metropolitano, num bairro planejado, com 4 suítes: quem conhece não quer outra coisa.",
           "local": "No Cidade Jardim, na Barra Olímpica, ao lado do Shopping Metropolitano, com parques, ciclovias e quadras do bairro planejado."
     },
-    capa: "img/e/majestic/capa.jpg",
-    localFoto: "img/e/majestic/local.jpg",
-    plantas: [{"src": "img/e/majestic/planta-0.jpg", "tipo": "4 suítes"}, {"src": "img/e/majestic/planta-1.jpg", "tipo": "4 suítes"}],
+    capa: "img/e/majestic/capa.webp",
+    localFoto: "img/e/majestic/local.webp",
+    plantas: [{"src": "img/e/majestic/planta-0.webp", "tipo": "4 suítes"}, {"src": "img/e/majestic/planta-1.webp", "tipo": "4 suítes"}],
     galeria: [
-      {"src": "img/e/majestic/00.jpg", "legenda": "Portaria", "cat": "fachada"},
-      {"src": "img/e/majestic/01.jpg", "legenda": "Acesso", "cat": "fachada"},
-      {"src": "img/e/majestic/02.jpg", "legenda": "Lobby", "cat": "fachada"},
-      {"src": "img/e/majestic/03.jpg", "legenda": "Lobby com palmeiras", "cat": "fachada"},
-      {"src": "img/e/majestic/04.jpg", "legenda": "Barra e Lagoa vistas do alto", "cat": "vista"},
-      {"src": "img/e/majestic/05.jpg", "legenda": "Cidade Jardim", "cat": "vista"},
-      {"src": "img/e/majestic/06.jpg", "legenda": "Piscinas vistas de cima", "cat": "lazer"},
-      {"src": "img/e/majestic/07.jpg", "legenda": "Piscina ao entardecer", "cat": "lazer"},
-      {"src": "img/e/majestic/08.jpg", "legenda": "Bar da piscina", "cat": "lazer"},
-      {"src": "img/e/majestic/09.jpg", "legenda": "Lounge da piscina", "cat": "lazer"},
-      {"src": "img/e/majestic/10.jpg", "legenda": "Piscina à noite", "cat": "lazer"},
-      {"src": "img/e/majestic/11.jpg", "legenda": "Salão de festas", "cat": "lazer"},
-      {"src": "img/e/majestic/12.jpg", "legenda": "Cinema", "cat": "lazer"},
-      {"src": "img/e/majestic/13.jpg", "legenda": "Espaço fitness", "cat": "lazer"},
-      {"src": "img/e/majestic/14.jpg", "legenda": "Playground", "cat": "lazer"},
-      {"src": "img/e/majestic/15.jpg", "legenda": "Sala", "cat": "apto"},
-      {"src": "img/e/majestic/16.jpg", "legenda": "Living", "cat": "apto"},
-      {"src": "img/e/majestic/17.jpg", "legenda": "Cobertura com piscina", "cat": "apto"},
-      {"src": "img/e/majestic/18.jpg", "legenda": "Terraço da cobertura", "cat": "apto"}
+      {"src": "img/e/majestic/00.webp", "legenda": "Portaria", "cat": "fachada"},
+      {"src": "img/e/majestic/01.webp", "legenda": "Acesso", "cat": "fachada"},
+      {"src": "img/e/majestic/02.webp", "legenda": "Lobby", "cat": "fachada"},
+      {"src": "img/e/majestic/03.webp", "legenda": "Lobby com palmeiras", "cat": "fachada"},
+      {"src": "img/e/majestic/04.webp", "legenda": "Barra e Lagoa vistas do alto", "cat": "vista"},
+      {"src": "img/e/majestic/05.webp", "legenda": "Cidade Jardim", "cat": "vista"},
+      {"src": "img/e/majestic/06.webp", "legenda": "Piscinas vistas de cima", "cat": "lazer"},
+      {"src": "img/e/majestic/07.webp", "legenda": "Piscina ao entardecer", "cat": "lazer"},
+      {"src": "img/e/majestic/08.webp", "legenda": "Bar da piscina", "cat": "lazer"},
+      {"src": "img/e/majestic/09.webp", "legenda": "Lounge da piscina", "cat": "lazer"},
+      {"src": "img/e/majestic/10.webp", "legenda": "Piscina à noite", "cat": "lazer"},
+      {"src": "img/e/majestic/11.webp", "legenda": "Salão de festas", "cat": "lazer"},
+      {"src": "img/e/majestic/12.webp", "legenda": "Cinema", "cat": "lazer"},
+      {"src": "img/e/majestic/13.webp", "legenda": "Espaço fitness", "cat": "lazer"},
+      {"src": "img/e/majestic/14.webp", "legenda": "Playground", "cat": "lazer"},
+      {"src": "img/e/majestic/15.webp", "legenda": "Sala", "cat": "apto"},
+      {"src": "img/e/majestic/16.webp", "legenda": "Living", "cat": "apto"},
+      {"src": "img/e/majestic/17.webp", "legenda": "Cobertura com piscina", "cat": "apto"},
+      {"src": "img/e/majestic/18.webp", "legenda": "Terraço da cobertura", "cat": "apto"}
     ],
     destaques: ["4 suítes", "Coberturas com piscina", "Piscina de 50 m", "Ao lado do Shopping Metropolitano"],
     unidades: [
@@ -576,26 +576,26 @@ window.EMPREENDIMENTOS = [
           "fomo": "São as últimas unidades do Living Parque Jardim. Depois delas, não há outra fase para lançar.",
           "local": "Na Barra Olímpica, ao lado do Cidade Jardim: Colégio Marista a 2 min, Shopping Metropolitano a 3 min, Parque Olímpico a 5 min e Barra D'Or a 6 min."
     },
-    capa: "img/e/living-parque-jardim-lirio/capa.jpg",
-    localFoto: "img/e/living-parque-jardim-lirio/local.jpg",
-    plantas: [{"src": "img/e/living-parque-jardim-lirio/planta-0.jpg", "tipo": "Garden 2 quartos com suíte"}, {"src": "img/e/living-parque-jardim-lirio/planta-1.jpg", "tipo": "Garden 2 quartos"}, {"src": "img/e/living-parque-jardim-lirio/planta-2.jpg", "tipo": "2 quartos com suíte"}, {"src": "img/e/living-parque-jardim-lirio/planta-3.jpg", "tipo": "2 quartos"}],
+    capa: "img/e/living-parque-jardim-lirio/capa.webp",
+    localFoto: "img/e/living-parque-jardim-lirio/local.webp",
+    plantas: [{"src": "img/e/living-parque-jardim-lirio/planta-0.webp", "tipo": "Garden 2 quartos com suíte"}, {"src": "img/e/living-parque-jardim-lirio/planta-1.webp", "tipo": "Garden 2 quartos"}, {"src": "img/e/living-parque-jardim-lirio/planta-2.webp", "tipo": "2 quartos com suíte"}, {"src": "img/e/living-parque-jardim-lirio/planta-3.webp", "tipo": "2 quartos"}],
     galeria: [
-      {"src": "img/e/living-parque-jardim-lirio/00.jpg", "legenda": "Acesso", "cat": "fachada"},
-      {"src": "img/e/living-parque-jardim-lirio/01.jpg", "legenda": "Shopping Metropolitano", "cat": "vista"},
-      {"src": "img/e/living-parque-jardim-lirio/02.jpg", "legenda": "Praia da Barra", "cat": "vista"},
-      {"src": "img/e/living-parque-jardim-lirio/03.jpg", "legenda": "Piscina ao entardecer", "cat": "lazer"},
-      {"src": "img/e/living-parque-jardim-lirio/04.jpg", "legenda": "Pool lounge", "cat": "lazer"},
-      {"src": "img/e/living-parque-jardim-lirio/05.jpg", "legenda": "Piscina adulto 25 m", "cat": "lazer"},
-      {"src": "img/e/living-parque-jardim-lirio/06.jpg", "legenda": "Churrasqueira", "cat": "lazer"},
-      {"src": "img/e/living-parque-jardim-lirio/07.jpg", "legenda": "Salão de festas", "cat": "lazer"},
-      {"src": "img/e/living-parque-jardim-lirio/08.jpg", "legenda": "Quadra de areia", "cat": "lazer"},
-      {"src": "img/e/living-parque-jardim-lirio/09.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/living-parque-jardim-lirio/10.jpg", "legenda": "Playground", "cat": "lazer"},
-      {"src": "img/e/living-parque-jardim-lirio/11.jpg", "legenda": "Brinquedoteca", "cat": "lazer"},
-      {"src": "img/e/living-parque-jardim-lirio/12.jpg", "legenda": "Garden com piscina", "cat": "apto"},
-      {"src": "img/e/living-parque-jardim-lirio/13.jpg", "legenda": "Sala", "cat": "apto"},
-      {"src": "img/e/living-parque-jardim-lirio/14.jpg", "legenda": "Quarto", "cat": "apto"},
-      {"src": "img/e/living-parque-jardim-lirio/15.jpg", "legenda": "Varanda", "cat": "apto"}
+      {"src": "img/e/living-parque-jardim-lirio/00.webp", "legenda": "Acesso", "cat": "fachada"},
+      {"src": "img/e/living-parque-jardim-lirio/01.webp", "legenda": "Shopping Metropolitano", "cat": "vista"},
+      {"src": "img/e/living-parque-jardim-lirio/02.webp", "legenda": "Praia da Barra", "cat": "vista"},
+      {"src": "img/e/living-parque-jardim-lirio/03.webp", "legenda": "Piscina ao entardecer", "cat": "lazer"},
+      {"src": "img/e/living-parque-jardim-lirio/04.webp", "legenda": "Pool lounge", "cat": "lazer"},
+      {"src": "img/e/living-parque-jardim-lirio/05.webp", "legenda": "Piscina adulto 25 m", "cat": "lazer"},
+      {"src": "img/e/living-parque-jardim-lirio/06.webp", "legenda": "Churrasqueira", "cat": "lazer"},
+      {"src": "img/e/living-parque-jardim-lirio/07.webp", "legenda": "Salão de festas", "cat": "lazer"},
+      {"src": "img/e/living-parque-jardim-lirio/08.webp", "legenda": "Quadra de areia", "cat": "lazer"},
+      {"src": "img/e/living-parque-jardim-lirio/09.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/living-parque-jardim-lirio/10.webp", "legenda": "Playground", "cat": "lazer"},
+      {"src": "img/e/living-parque-jardim-lirio/11.webp", "legenda": "Brinquedoteca", "cat": "lazer"},
+      {"src": "img/e/living-parque-jardim-lirio/12.webp", "legenda": "Garden com piscina", "cat": "apto"},
+      {"src": "img/e/living-parque-jardim-lirio/13.webp", "legenda": "Sala", "cat": "apto"},
+      {"src": "img/e/living-parque-jardim-lirio/14.webp", "legenda": "Quarto", "cat": "apto"},
+      {"src": "img/e/living-parque-jardim-lirio/15.webp", "legenda": "Varanda", "cat": "apto"}
     ],
     destaques: ["Pronto para morar", "Shopping Metropolitano a 3 min", "Gardens com quintal", "3 condomínios"],
     unidades: [
@@ -652,26 +652,26 @@ window.EMPREENDIMENTOS = [
           "fomo": "Sair do aluguel e morar na Barra Olímpica com lazer de clube: quem adia continua pagando o aluguel de outra pessoa.",
           "local": "Na Barra Olímpica: Parque Olímpico a 7 min, Shopping Metropolitano a 8 min, Bosque da Barra a 10 min e Praia da Barra a 12 min."
     },
-    capa: "img/e/living-vista-parque/capa.jpg",
-    localFoto: "img/e/living-vista-parque/local.jpg",
-    plantas: [{"src": "img/e/living-vista-parque/planta-0.jpg", "tipo": "2 quartos"}, {"src": "img/e/living-vista-parque/planta-1.jpg", "tipo": "2 quartos"}],
+    capa: "img/e/living-vista-parque/capa.webp",
+    localFoto: "img/e/living-vista-parque/local.webp",
+    plantas: [{"src": "img/e/living-vista-parque/planta-0.webp", "tipo": "2 quartos"}, {"src": "img/e/living-vista-parque/planta-1.webp", "tipo": "2 quartos"}],
     galeria: [
-      {"src": "img/e/living-vista-parque/00.jpg", "legenda": "Fachada", "cat": "fachada"},
-      {"src": "img/e/living-vista-parque/01.jpg", "legenda": "Fachada e lazer", "cat": "fachada"},
-      {"src": "img/e/living-vista-parque/02.jpg", "legenda": "Vista para a Pedra Branca", "cat": "vista"},
-      {"src": "img/e/living-vista-parque/03.jpg", "legenda": "Lazer visto de cima", "cat": "vista"},
-      {"src": "img/e/living-vista-parque/04.jpg", "legenda": "Pool lounge & barbecue", "cat": "lazer"},
-      {"src": "img/e/living-vista-parque/05.jpg", "legenda": "Pool lounge", "cat": "lazer"},
-      {"src": "img/e/living-vista-parque/06.jpg", "legenda": "Barbecue space", "cat": "lazer"},
-      {"src": "img/e/living-vista-parque/07.jpg", "legenda": "Piscina com raia", "cat": "lazer"},
-      {"src": "img/e/living-vista-parque/08.jpg", "legenda": "Salão de festas", "cat": "lazer"},
-      {"src": "img/e/living-vista-parque/09.jpg", "legenda": "Lounge", "cat": "lazer"},
-      {"src": "img/e/living-vista-parque/10.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/living-vista-parque/11.jpg", "legenda": "Brinquedoteca", "cat": "lazer"},
-      {"src": "img/e/living-vista-parque/12.jpg", "legenda": "Varanda com vista", "cat": "apto"},
-      {"src": "img/e/living-vista-parque/13.jpg", "legenda": "Sala", "cat": "apto"},
-      {"src": "img/e/living-vista-parque/14.jpg", "legenda": "Quarto", "cat": "apto"},
-      {"src": "img/e/living-vista-parque/15.jpg", "legenda": "Sala e cozinha", "cat": "apto"}
+      {"src": "img/e/living-vista-parque/00.webp", "legenda": "Fachada", "cat": "fachada"},
+      {"src": "img/e/living-vista-parque/01.webp", "legenda": "Fachada e lazer", "cat": "fachada"},
+      {"src": "img/e/living-vista-parque/02.webp", "legenda": "Vista para a Pedra Branca", "cat": "vista"},
+      {"src": "img/e/living-vista-parque/03.webp", "legenda": "Lazer visto de cima", "cat": "vista"},
+      {"src": "img/e/living-vista-parque/04.webp", "legenda": "Pool lounge & barbecue", "cat": "lazer"},
+      {"src": "img/e/living-vista-parque/05.webp", "legenda": "Pool lounge", "cat": "lazer"},
+      {"src": "img/e/living-vista-parque/06.webp", "legenda": "Barbecue space", "cat": "lazer"},
+      {"src": "img/e/living-vista-parque/07.webp", "legenda": "Piscina com raia", "cat": "lazer"},
+      {"src": "img/e/living-vista-parque/08.webp", "legenda": "Salão de festas", "cat": "lazer"},
+      {"src": "img/e/living-vista-parque/09.webp", "legenda": "Lounge", "cat": "lazer"},
+      {"src": "img/e/living-vista-parque/10.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/living-vista-parque/11.webp", "legenda": "Brinquedoteca", "cat": "lazer"},
+      {"src": "img/e/living-vista-parque/12.webp", "legenda": "Varanda com vista", "cat": "apto"},
+      {"src": "img/e/living-vista-parque/13.webp", "legenda": "Sala", "cat": "apto"},
+      {"src": "img/e/living-vista-parque/14.webp", "legenda": "Quarto", "cat": "apto"},
+      {"src": "img/e/living-vista-parque/15.webp", "legenda": "Sala e cozinha", "cat": "apto"}
     ],
     destaques: ["Mais de 1.300 m² de lazer", "Vista para a Pedra Branca", "Opções garden", "Parque Olímpico a 7 min"],
     unidades: [
@@ -726,29 +726,29 @@ window.EMPREENDIMENTOS = [
           "fomo": "Cada mês sem um imóvel gerando renda é um mês de aluguel que poderia ser seu.",
           "local": "Na Av. Vice-Presidente José Alencar, 1.305, no Cidade Jardim, com transporte exclusivo para o metrô e perto do Shopping Metropolitano e do BarraShopping."
     },
-    capa: "img/e/on-resort/capa.jpg",
-    localFoto: "img/e/on-resort/local.jpg",
-    plantas: [{"src": "img/e/on-resort/planta-0.jpg", "tipo": "Garden studio ou 1 quarto"}, {"src": "img/e/on-resort/planta-1.jpg", "tipo": "Garden studio ou 1 quarto"}, {"src": "img/e/on-resort/planta-2.jpg", "tipo": "Studio"}, {"src": "img/e/on-resort/planta-3.jpg", "tipo": "Studio ou 1 quarto"}],
+    capa: "img/e/on-resort/capa.webp",
+    localFoto: "img/e/on-resort/local.webp",
+    plantas: [{"src": "img/e/on-resort/planta-0.webp", "tipo": "Garden studio ou 1 quarto"}, {"src": "img/e/on-resort/planta-1.webp", "tipo": "Garden studio ou 1 quarto"}, {"src": "img/e/on-resort/planta-2.webp", "tipo": "Studio"}, {"src": "img/e/on-resort/planta-3.webp", "tipo": "Studio ou 1 quarto"}],
     galeria: [
-      {"src": "img/e/on-resort/00.jpg", "legenda": "Acesso", "cat": "fachada"},
-      {"src": "img/e/on-resort/01.jpg", "legenda": "Lobby", "cat": "fachada"},
-      {"src": "img/e/on-resort/02.jpg", "legenda": "Barra Olímpica vista do alto", "cat": "vista"},
-      {"src": "img/e/on-resort/03.jpg", "legenda": "Piscina de raia", "cat": "lazer"},
-      {"src": "img/e/on-resort/04.jpg", "legenda": "Piscina", "cat": "lazer"},
-      {"src": "img/e/on-resort/05.jpg", "legenda": "Pool bar", "cat": "lazer"},
-      {"src": "img/e/on-resort/06.jpg", "legenda": "Massagem", "cat": "lazer"},
-      {"src": "img/e/on-resort/07.jpg", "legenda": "Spa", "cat": "lazer"},
-      {"src": "img/e/on-resort/08.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/on-resort/09.jpg", "legenda": "Copa", "cat": "lazer"},
-      {"src": "img/e/on-resort/10.jpg", "legenda": "Jardim", "cat": "lazer"},
-      {"src": "img/e/on-resort/11.jpg", "legenda": "Espaço jogos", "cat": "lazer"},
-      {"src": "img/e/on-resort/12.jpg", "legenda": "Brinquedoteca", "cat": "lazer"},
-      {"src": "img/e/on-resort/13.jpg", "legenda": "Garden com piscina", "cat": "lazer"},
-      {"src": "img/e/on-resort/14.jpg", "legenda": "Espaço gourmet", "cat": "lazer"},
-      {"src": "img/e/on-resort/15.jpg", "legenda": "Studio", "cat": "apto"},
-      {"src": "img/e/on-resort/16.jpg", "legenda": "Studio decorado", "cat": "apto"},
-      {"src": "img/e/on-resort/17.jpg", "legenda": "Sala", "cat": "apto"},
-      {"src": "img/e/on-resort/18.jpg", "legenda": "Quarto", "cat": "apto"}
+      {"src": "img/e/on-resort/00.webp", "legenda": "Acesso", "cat": "fachada"},
+      {"src": "img/e/on-resort/01.webp", "legenda": "Lobby", "cat": "fachada"},
+      {"src": "img/e/on-resort/02.webp", "legenda": "Barra Olímpica vista do alto", "cat": "vista"},
+      {"src": "img/e/on-resort/03.webp", "legenda": "Piscina de raia", "cat": "lazer"},
+      {"src": "img/e/on-resort/04.webp", "legenda": "Piscina", "cat": "lazer"},
+      {"src": "img/e/on-resort/05.webp", "legenda": "Pool bar", "cat": "lazer"},
+      {"src": "img/e/on-resort/06.webp", "legenda": "Massagem", "cat": "lazer"},
+      {"src": "img/e/on-resort/07.webp", "legenda": "Spa", "cat": "lazer"},
+      {"src": "img/e/on-resort/08.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/on-resort/09.webp", "legenda": "Copa", "cat": "lazer"},
+      {"src": "img/e/on-resort/10.webp", "legenda": "Jardim", "cat": "lazer"},
+      {"src": "img/e/on-resort/11.webp", "legenda": "Espaço jogos", "cat": "lazer"},
+      {"src": "img/e/on-resort/12.webp", "legenda": "Brinquedoteca", "cat": "lazer"},
+      {"src": "img/e/on-resort/13.webp", "legenda": "Garden com piscina", "cat": "lazer"},
+      {"src": "img/e/on-resort/14.webp", "legenda": "Espaço gourmet", "cat": "lazer"},
+      {"src": "img/e/on-resort/15.webp", "legenda": "Studio", "cat": "apto"},
+      {"src": "img/e/on-resort/16.webp", "legenda": "Studio decorado", "cat": "apto"},
+      {"src": "img/e/on-resort/17.webp", "legenda": "Sala", "cat": "apto"},
+      {"src": "img/e/on-resort/18.webp", "legenda": "Quarto", "cat": "apto"}
     ],
     destaques: ["Mais de 5 mil m² de lazer", "Ideal para investir", "Locação por temporada", "Bairro planejado"],
     unidades: [
@@ -805,30 +805,30 @@ window.EMPREENDIMENTOS = [
           "fomo": "Morar entre o golfe e a praia é um privilégio de poucos endereços. Quem fica de fora vê pela janela dos outros.",
           "local": "No Riserva Golf, Barra da Tijuca, com balsa para a Praia da Barra pela Lagoa de Marapendi e shuttle até o metrô Jardim Oceânico."
     },
-    capa: "img/e/latitud/capa.jpg",
-    localFoto: "img/e/latitud/local.jpg",
-    plantas: [{"src": "img/e/latitud/planta-0.jpg", "tipo": "3 quartos"}, {"src": "img/e/latitud/planta-1.jpg", "tipo": "3 quartos"}, {"src": "img/e/latitud/planta-2.jpg", "tipo": "4 quartos"}, {"src": "img/e/latitud/planta-3.jpg", "tipo": "4 quartos"}],
+    capa: "img/e/latitud/capa.webp",
+    localFoto: "img/e/latitud/local.webp",
+    plantas: [{"src": "img/e/latitud/planta-0.webp", "tipo": "3 quartos"}, {"src": "img/e/latitud/planta-1.webp", "tipo": "3 quartos"}, {"src": "img/e/latitud/planta-2.webp", "tipo": "4 quartos"}, {"src": "img/e/latitud/planta-3.webp", "tipo": "4 quartos"}],
     galeria: [
-      {"src": "img/e/latitud/00.jpg", "legenda": "Acesso", "cat": "fachada"},
-      {"src": "img/e/latitud/01.jpg", "legenda": "Lobby", "cat": "fachada"},
-      {"src": "img/e/latitud/02.jpg", "legenda": "Fachada e quadra de areia", "cat": "fachada"},
-      {"src": "img/e/latitud/03.jpg", "legenda": "Riserva Golf e praia", "cat": "vista"},
-      {"src": "img/e/latitud/04.jpg", "legenda": "Pôr do sol", "cat": "vista"},
-      {"src": "img/e/latitud/05.jpg", "legenda": "Piscina recreativa de 25 m", "cat": "lazer"},
-      {"src": "img/e/latitud/06.jpg", "legenda": "Piscina", "cat": "lazer"},
-      {"src": "img/e/latitud/07.jpg", "legenda": "Aqua play", "cat": "lazer"},
-      {"src": "img/e/latitud/08.jpg", "legenda": "Pool house", "cat": "lazer"},
-      {"src": "img/e/latitud/09.jpg", "legenda": "Piscinas à noite", "cat": "lazer"},
-      {"src": "img/e/latitud/10.jpg", "legenda": "Quadra recreativa", "cat": "lazer"},
-      {"src": "img/e/latitud/11.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/latitud/12.jpg", "legenda": "Playground", "cat": "lazer"},
-      {"src": "img/e/latitud/13.jpg", "legenda": "Jogos juvenis", "cat": "lazer"},
-      {"src": "img/e/latitud/14.jpg", "legenda": "Espaço gourmet", "cat": "lazer"},
-      {"src": "img/e/latitud/15.jpg", "legenda": "Varanda com vista", "cat": "apto"},
-      {"src": "img/e/latitud/16.jpg", "legenda": "Sala com vista", "cat": "apto"},
-      {"src": "img/e/latitud/17.jpg", "legenda": "Living", "cat": "apto"},
-      {"src": "img/e/latitud/18.jpg", "legenda": "Cobertura com piscina", "cat": "apto"},
-      {"src": "img/e/latitud/19.jpg", "legenda": "Sala", "cat": "apto"}
+      {"src": "img/e/latitud/00.webp", "legenda": "Acesso", "cat": "fachada"},
+      {"src": "img/e/latitud/01.webp", "legenda": "Lobby", "cat": "fachada"},
+      {"src": "img/e/latitud/02.webp", "legenda": "Fachada e quadra de areia", "cat": "fachada"},
+      {"src": "img/e/latitud/03.webp", "legenda": "Riserva Golf e praia", "cat": "vista"},
+      {"src": "img/e/latitud/04.webp", "legenda": "Pôr do sol", "cat": "vista"},
+      {"src": "img/e/latitud/05.webp", "legenda": "Piscina recreativa de 25 m", "cat": "lazer"},
+      {"src": "img/e/latitud/06.webp", "legenda": "Piscina", "cat": "lazer"},
+      {"src": "img/e/latitud/07.webp", "legenda": "Aqua play", "cat": "lazer"},
+      {"src": "img/e/latitud/08.webp", "legenda": "Pool house", "cat": "lazer"},
+      {"src": "img/e/latitud/09.webp", "legenda": "Piscinas à noite", "cat": "lazer"},
+      {"src": "img/e/latitud/10.webp", "legenda": "Quadra recreativa", "cat": "lazer"},
+      {"src": "img/e/latitud/11.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/latitud/12.webp", "legenda": "Playground", "cat": "lazer"},
+      {"src": "img/e/latitud/13.webp", "legenda": "Jogos juvenis", "cat": "lazer"},
+      {"src": "img/e/latitud/14.webp", "legenda": "Espaço gourmet", "cat": "lazer"},
+      {"src": "img/e/latitud/15.webp", "legenda": "Varanda com vista", "cat": "apto"},
+      {"src": "img/e/latitud/16.webp", "legenda": "Sala com vista", "cat": "apto"},
+      {"src": "img/e/latitud/17.webp", "legenda": "Living", "cat": "apto"},
+      {"src": "img/e/latitud/18.webp", "legenda": "Cobertura com piscina", "cat": "apto"},
+      {"src": "img/e/latitud/19.webp", "legenda": "Sala", "cat": "apto"}
     ],
     destaques: ["Ao lado do campo de golfe", "Balsa até a praia", "Shuttle para o metrô", "204 unidades"],
     unidades: [
@@ -884,31 +884,31 @@ window.EMPREENDIMENTOS = [
           "fomo": "Assinatura Yoo com vista para a praia não volta a aparecer tão cedo na Barra.",
           "local": "Na Barra da Tijuca, com vista para a praia, perto da Av. Lúcio Costa, do BarraShopping e do metrô Jardim Oceânico."
     },
-    capa: "img/e/wave-by-yoo/capa.jpg",
-    localFoto: "img/e/wave-by-yoo/local.jpg",
-    plantas: [{"src": "img/e/wave-by-yoo/planta-0.jpg", "tipo": "Garden 3 suítes"}, {"src": "img/e/wave-by-yoo/planta-1.jpg", "tipo": "Garden 3 quartos"}, {"src": "img/e/wave-by-yoo/planta-2.jpg", "tipo": "3 quartos"}, {"src": "img/e/wave-by-yoo/planta-3.jpg", "tipo": "3 suítes"}],
+    capa: "img/e/wave-by-yoo/capa.webp",
+    localFoto: "img/e/wave-by-yoo/local.webp",
+    plantas: [{"src": "img/e/wave-by-yoo/planta-0.webp", "tipo": "Garden 3 suítes"}, {"src": "img/e/wave-by-yoo/planta-1.webp", "tipo": "Garden 3 quartos"}, {"src": "img/e/wave-by-yoo/planta-2.webp", "tipo": "3 quartos"}, {"src": "img/e/wave-by-yoo/planta-3.webp", "tipo": "3 suítes"}],
     galeria: [
-      {"src": "img/e/wave-by-yoo/00.jpg", "legenda": "Fachada", "cat": "fachada"},
-      {"src": "img/e/wave-by-yoo/01.jpg", "legenda": "Edifício", "cat": "fachada"},
-      {"src": "img/e/wave-by-yoo/02.jpg", "legenda": "Fachada ao anoitecer", "cat": "fachada"},
-      {"src": "img/e/wave-by-yoo/03.jpg", "legenda": "Lobby", "cat": "fachada"},
-      {"src": "img/e/wave-by-yoo/04.jpg", "legenda": "Vista para o mar", "cat": "vista"},
-      {"src": "img/e/wave-by-yoo/05.jpg", "legenda": "Mar visto da cobertura", "cat": "vista"},
-      {"src": "img/e/wave-by-yoo/06.jpg", "legenda": "Piscina de 25 m", "cat": "lazer"},
-      {"src": "img/e/wave-by-yoo/07.jpg", "legenda": "Pool lounge", "cat": "lazer"},
-      {"src": "img/e/wave-by-yoo/08.jpg", "legenda": "Piscina", "cat": "lazer"},
-      {"src": "img/e/wave-by-yoo/09.jpg", "legenda": "Alameda Wave", "cat": "lazer"},
-      {"src": "img/e/wave-by-yoo/10.jpg", "legenda": "Lounge Yoo", "cat": "lazer"},
-      {"src": "img/e/wave-by-yoo/11.jpg", "legenda": "Salão de festas", "cat": "lazer"},
-      {"src": "img/e/wave-by-yoo/12.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/wave-by-yoo/13.jpg", "legenda": "Brinquedoteca", "cat": "lazer"},
-      {"src": "img/e/wave-by-yoo/14.jpg", "legenda": "Jardins", "cat": "lazer"},
-      {"src": "img/e/wave-by-yoo/15.jpg", "legenda": "Varanda com vista para o mar", "cat": "apto"},
-      {"src": "img/e/wave-by-yoo/16.jpg", "legenda": "Sala", "cat": "apto"},
-      {"src": "img/e/wave-by-yoo/17.jpg", "legenda": "Living", "cat": "apto"},
-      {"src": "img/e/wave-by-yoo/18.jpg", "legenda": "Suíte", "cat": "apto"},
-      {"src": "img/e/wave-by-yoo/19.jpg", "legenda": "Cobertura com piscina", "cat": "apto"},
-      {"src": "img/e/wave-by-yoo/20.jpg", "legenda": "Terraço da cobertura", "cat": "apto"}
+      {"src": "img/e/wave-by-yoo/00.webp", "legenda": "Fachada", "cat": "fachada"},
+      {"src": "img/e/wave-by-yoo/01.webp", "legenda": "Edifício", "cat": "fachada"},
+      {"src": "img/e/wave-by-yoo/02.webp", "legenda": "Fachada ao anoitecer", "cat": "fachada"},
+      {"src": "img/e/wave-by-yoo/03.webp", "legenda": "Lobby", "cat": "fachada"},
+      {"src": "img/e/wave-by-yoo/04.webp", "legenda": "Vista para o mar", "cat": "vista"},
+      {"src": "img/e/wave-by-yoo/05.webp", "legenda": "Mar visto da cobertura", "cat": "vista"},
+      {"src": "img/e/wave-by-yoo/06.webp", "legenda": "Piscina de 25 m", "cat": "lazer"},
+      {"src": "img/e/wave-by-yoo/07.webp", "legenda": "Pool lounge", "cat": "lazer"},
+      {"src": "img/e/wave-by-yoo/08.webp", "legenda": "Piscina", "cat": "lazer"},
+      {"src": "img/e/wave-by-yoo/09.webp", "legenda": "Alameda Wave", "cat": "lazer"},
+      {"src": "img/e/wave-by-yoo/10.webp", "legenda": "Lounge Yoo", "cat": "lazer"},
+      {"src": "img/e/wave-by-yoo/11.webp", "legenda": "Salão de festas", "cat": "lazer"},
+      {"src": "img/e/wave-by-yoo/12.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/wave-by-yoo/13.webp", "legenda": "Brinquedoteca", "cat": "lazer"},
+      {"src": "img/e/wave-by-yoo/14.webp", "legenda": "Jardins", "cat": "lazer"},
+      {"src": "img/e/wave-by-yoo/15.webp", "legenda": "Varanda com vista para o mar", "cat": "apto"},
+      {"src": "img/e/wave-by-yoo/16.webp", "legenda": "Sala", "cat": "apto"},
+      {"src": "img/e/wave-by-yoo/17.webp", "legenda": "Living", "cat": "apto"},
+      {"src": "img/e/wave-by-yoo/18.webp", "legenda": "Suíte", "cat": "apto"},
+      {"src": "img/e/wave-by-yoo/19.webp", "legenda": "Cobertura com piscina", "cat": "apto"},
+      {"src": "img/e/wave-by-yoo/20.webp", "legenda": "Terraço da cobertura", "cat": "apto"}
     ],
     destaques: ["Design Yoo Studio", "Vista para a praia", "Pranchário", "166 unidades"],
     unidades: [
@@ -965,29 +965,29 @@ window.EMPREENDIMENTOS = [
           "fomo": "Num projeto de 77 unidades, esperar significa escolher entre o que sobrou.",
           "local": "Na Av. Rosauro Estellita, 35, Barra da Tijuca, perto do BarraShopping, do Village Mall e das praias da Barra e da Reserva."
     },
-    capa: "img/e/concept/capa.jpg",
-    localFoto: "img/e/concept/local.jpg",
-    plantas: [{"src": "img/e/concept/planta-0.jpg", "tipo": "4 quartos"}, {"src": "img/e/concept/planta-1.jpg", "tipo": "3 suítes"}, {"src": "img/e/concept/planta-2.jpg", "tipo": "Cobertura linear 3 suítes"}, {"src": "img/e/concept/planta-3.jpg", "tipo": "4 suítes"}],
+    capa: "img/e/concept/capa.webp",
+    localFoto: "img/e/concept/local.webp",
+    plantas: [{"src": "img/e/concept/planta-0.webp", "tipo": "4 quartos"}, {"src": "img/e/concept/planta-1.webp", "tipo": "3 suítes"}, {"src": "img/e/concept/planta-2.webp", "tipo": "Cobertura linear 3 suítes"}, {"src": "img/e/concept/planta-3.webp", "tipo": "4 suítes"}],
     galeria: [
-      {"src": "img/e/concept/00.jpg", "legenda": "Fachada", "cat": "fachada"},
-      {"src": "img/e/concept/01.jpg", "legenda": "Edifício", "cat": "fachada"},
-      {"src": "img/e/concept/02.jpg", "legenda": "Lobby", "cat": "fachada"},
-      {"src": "img/e/concept/03.jpg", "legenda": "Lazer visto de cima", "cat": "vista"},
-      {"src": "img/e/concept/04.jpg", "legenda": "Vista da Barra", "cat": "vista"},
-      {"src": "img/e/concept/05.jpg", "legenda": "Piscinas", "cat": "lazer"},
-      {"src": "img/e/concept/06.jpg", "legenda": "Pool house sobre espelho d'água", "cat": "lazer"},
-      {"src": "img/e/concept/07.jpg", "legenda": "Lounge gourmet", "cat": "lazer"},
-      {"src": "img/e/concept/08.jpg", "legenda": "Churrasqueira gourmet", "cat": "lazer"},
-      {"src": "img/e/concept/09.jpg", "legenda": "Quadra de areia", "cat": "lazer"},
-      {"src": "img/e/concept/10.jpg", "legenda": "Quadra recreativa", "cat": "lazer"},
-      {"src": "img/e/concept/11.jpg", "legenda": "Jogos", "cat": "lazer"},
-      {"src": "img/e/concept/12.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/concept/13.jpg", "legenda": "Spa", "cat": "lazer"},
-      {"src": "img/e/concept/14.jpg", "legenda": "Brinquedoteca", "cat": "lazer"},
-      {"src": "img/e/concept/15.jpg", "legenda": "Sala", "cat": "apto"},
-      {"src": "img/e/concept/16.jpg", "legenda": "Varanda com vista", "cat": "apto"},
-      {"src": "img/e/concept/17.jpg", "legenda": "Suíte", "cat": "apto"},
-      {"src": "img/e/concept/18.jpg", "legenda": "Terraço da cobertura", "cat": "apto"}
+      {"src": "img/e/concept/00.webp", "legenda": "Fachada", "cat": "fachada"},
+      {"src": "img/e/concept/01.webp", "legenda": "Edifício", "cat": "fachada"},
+      {"src": "img/e/concept/02.webp", "legenda": "Lobby", "cat": "fachada"},
+      {"src": "img/e/concept/03.webp", "legenda": "Lazer visto de cima", "cat": "vista"},
+      {"src": "img/e/concept/04.webp", "legenda": "Vista da Barra", "cat": "vista"},
+      {"src": "img/e/concept/05.webp", "legenda": "Piscinas", "cat": "lazer"},
+      {"src": "img/e/concept/06.webp", "legenda": "Pool house sobre espelho d'água", "cat": "lazer"},
+      {"src": "img/e/concept/07.webp", "legenda": "Lounge gourmet", "cat": "lazer"},
+      {"src": "img/e/concept/08.webp", "legenda": "Churrasqueira gourmet", "cat": "lazer"},
+      {"src": "img/e/concept/09.webp", "legenda": "Quadra de areia", "cat": "lazer"},
+      {"src": "img/e/concept/10.webp", "legenda": "Quadra recreativa", "cat": "lazer"},
+      {"src": "img/e/concept/11.webp", "legenda": "Jogos", "cat": "lazer"},
+      {"src": "img/e/concept/12.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/concept/13.webp", "legenda": "Spa", "cat": "lazer"},
+      {"src": "img/e/concept/14.webp", "legenda": "Brinquedoteca", "cat": "lazer"},
+      {"src": "img/e/concept/15.webp", "legenda": "Sala", "cat": "apto"},
+      {"src": "img/e/concept/16.webp", "legenda": "Varanda com vista", "cat": "apto"},
+      {"src": "img/e/concept/17.webp", "legenda": "Suíte", "cat": "apto"},
+      {"src": "img/e/concept/18.webp", "legenda": "Terraço da cobertura", "cat": "apto"}
     ],
     destaques: ["Apenas 77 unidades", "Pool houses", "Transporte para a praia", "Paisagismo Benedito Abbud"],
     unidades: [
@@ -1042,30 +1042,30 @@ window.EMPREENDIMENTOS = [
           "fomo": "Quem perdeu o OX tem agora a chance de morar no mesmo parque. Ela não vai durar muito.",
           "local": "Na Barra da Tijuca, no complexo Park Design by EDSA, vizinho ao OX, com transporte para o metrô Jardim Oceânico e perto das praias da Barra e da Reserva."
     },
-    capa: "img/e/woods/capa.jpg",
-    localFoto: "img/e/woods/local.jpg",
-    plantas: [{"src": "img/e/woods/planta-0.jpg", "tipo": "Garden 4 quartos"}, {"src": "img/e/woods/planta-1.jpg", "tipo": "Garden 3 quartos"}, {"src": "img/e/woods/planta-2.jpg", "tipo": "Apartamento 3 e 4 quartos"}, {"src": "img/e/woods/planta-3.jpg", "tipo": "Cobertura duplex 4 suítes"}],
+    capa: "img/e/woods/capa.webp",
+    localFoto: "img/e/woods/local.webp",
+    plantas: [{"src": "img/e/woods/planta-0.webp", "tipo": "Garden 4 quartos"}, {"src": "img/e/woods/planta-1.webp", "tipo": "Garden 3 quartos"}, {"src": "img/e/woods/planta-2.webp", "tipo": "Apartamento 3 e 4 quartos"}, {"src": "img/e/woods/planta-3.webp", "tipo": "Cobertura duplex 4 suítes"}],
     galeria: [
-      {"src": "img/e/woods/00.jpg", "legenda": "Acesso", "cat": "fachada"},
-      {"src": "img/e/woods/01.jpg", "legenda": "Fachada", "cat": "fachada"},
-      {"src": "img/e/woods/02.jpg", "legenda": "Parque Woods", "cat": "vista"},
-      {"src": "img/e/woods/03.jpg", "legenda": "Área preservada", "cat": "vista"},
-      {"src": "img/e/woods/04.jpg", "legenda": "Piscina de raia de 50 m", "cat": "lazer"},
-      {"src": "img/e/woods/05.jpg", "legenda": "Piscina recreativa", "cat": "lazer"},
-      {"src": "img/e/woods/06.jpg", "legenda": "Cabana Woods", "cat": "lazer"},
-      {"src": "img/e/woods/07.jpg", "legenda": "Quadras", "cat": "lazer"},
-      {"src": "img/e/woods/08.jpg", "legenda": "Quadra de areia", "cat": "lazer"},
-      {"src": "img/e/woods/09.jpg", "legenda": "Park track", "cat": "lazer"},
-      {"src": "img/e/woods/10.jpg", "legenda": "Yoga no parque", "cat": "lazer"},
-      {"src": "img/e/woods/11.jpg", "legenda": "Espaço gourmet", "cat": "lazer"},
-      {"src": "img/e/woods/12.jpg", "legenda": "Espaço games", "cat": "lazer"},
-      {"src": "img/e/woods/13.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/woods/14.jpg", "legenda": "Spa", "cat": "lazer"},
-      {"src": "img/e/woods/15.jpg", "legenda": "Sala com vista", "cat": "apto"},
-      {"src": "img/e/woods/16.jpg", "legenda": "Living", "cat": "apto"},
-      {"src": "img/e/woods/17.jpg", "legenda": "Varanda", "cat": "apto"},
-      {"src": "img/e/woods/18.jpg", "legenda": "Sala", "cat": "apto"},
-      {"src": "img/e/woods/19.jpg", "legenda": "Terraço", "cat": "apto"}
+      {"src": "img/e/woods/00.webp", "legenda": "Acesso", "cat": "fachada"},
+      {"src": "img/e/woods/01.webp", "legenda": "Fachada", "cat": "fachada"},
+      {"src": "img/e/woods/02.webp", "legenda": "Parque Woods", "cat": "vista"},
+      {"src": "img/e/woods/03.webp", "legenda": "Área preservada", "cat": "vista"},
+      {"src": "img/e/woods/04.webp", "legenda": "Piscina de raia de 50 m", "cat": "lazer"},
+      {"src": "img/e/woods/05.webp", "legenda": "Piscina recreativa", "cat": "lazer"},
+      {"src": "img/e/woods/06.webp", "legenda": "Cabana Woods", "cat": "lazer"},
+      {"src": "img/e/woods/07.webp", "legenda": "Quadras", "cat": "lazer"},
+      {"src": "img/e/woods/08.webp", "legenda": "Quadra de areia", "cat": "lazer"},
+      {"src": "img/e/woods/09.webp", "legenda": "Park track", "cat": "lazer"},
+      {"src": "img/e/woods/10.webp", "legenda": "Yoga no parque", "cat": "lazer"},
+      {"src": "img/e/woods/11.webp", "legenda": "Espaço gourmet", "cat": "lazer"},
+      {"src": "img/e/woods/12.webp", "legenda": "Espaço games", "cat": "lazer"},
+      {"src": "img/e/woods/13.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/woods/14.webp", "legenda": "Spa", "cat": "lazer"},
+      {"src": "img/e/woods/15.webp", "legenda": "Sala com vista", "cat": "apto"},
+      {"src": "img/e/woods/16.webp", "legenda": "Living", "cat": "apto"},
+      {"src": "img/e/woods/17.webp", "legenda": "Varanda", "cat": "apto"},
+      {"src": "img/e/woods/18.webp", "legenda": "Sala", "cat": "apto"},
+      {"src": "img/e/woods/19.webp", "legenda": "Terraço", "cat": "apto"}
     ],
     destaques: ["Parque privativo de 8.700 m²", "Piscina de 50 m", "18 mil m² preservados", "Cabanas com piscina"],
     unidades: [
@@ -1123,29 +1123,29 @@ window.EMPREENDIMENTOS = [
           "fomo": "A Península é um dos bairros mais valorizados da Barra. Quem não entra no lançamento paga mais depois.",
           "local": "Na Rua Tamarindos da Península, 55, Barra da Tijuca, dentro do bairro planejado Península, perto da Av. das Américas, do BarraShopping e do metrô Jardim Oceânico."
     },
-    capa: "img/e/endless/capa.jpg",
-    localFoto: "img/e/endless/local.jpg",
-    plantas: [{"src": "img/e/endless/planta-0.jpg", "tipo": "Garden 2 e 3 quartos"}, {"src": "img/e/endless/planta-1.jpg", "tipo": "Garden 3 e 4 quartos"}, {"src": "img/e/endless/planta-2.jpg", "tipo": "Apartamento 4 quartos"}, {"src": "img/e/endless/planta-3.jpg", "tipo": "Cobertura duplex 4 suítes"}],
+    capa: "img/e/endless/capa.webp",
+    localFoto: "img/e/endless/local.webp",
+    plantas: [{"src": "img/e/endless/planta-0.webp", "tipo": "Garden 2 e 3 quartos"}, {"src": "img/e/endless/planta-1.webp", "tipo": "Garden 3 e 4 quartos"}, {"src": "img/e/endless/planta-2.webp", "tipo": "Apartamento 4 quartos"}, {"src": "img/e/endless/planta-3.webp", "tipo": "Cobertura duplex 4 suítes"}],
     galeria: [
-      {"src": "img/e/endless/00.jpg", "legenda": "Acesso", "cat": "fachada"},
-      {"src": "img/e/endless/01.jpg", "legenda": "Endless Mall", "cat": "fachada"},
-      {"src": "img/e/endless/02.jpg", "legenda": "Península vista do alto", "cat": "vista"},
-      {"src": "img/e/endless/03.jpg", "legenda": "Vista ao entardecer", "cat": "vista"},
-      {"src": "img/e/endless/04.jpg", "legenda": "Piscina de água salgada", "cat": "lazer"},
-      {"src": "img/e/endless/05.jpg", "legenda": "Piscinas vistas de cima", "cat": "lazer"},
-      {"src": "img/e/endless/06.jpg", "legenda": "Churrasqueira gourmet", "cat": "lazer"},
-      {"src": "img/e/endless/07.jpg", "legenda": "Piscina recreativa", "cat": "lazer"},
-      {"src": "img/e/endless/08.jpg", "legenda": "Quadra", "cat": "lazer"},
-      {"src": "img/e/endless/09.jpg", "legenda": "Playground", "cat": "lazer"},
-      {"src": "img/e/endless/10.jpg", "legenda": "Piscina indoor climatizada de 25 m", "cat": "lazer"},
-      {"src": "img/e/endless/11.jpg", "legenda": "Espaço gourmet", "cat": "lazer"},
-      {"src": "img/e/endless/12.jpg", "legenda": "Fitness", "cat": "lazer"},
-      {"src": "img/e/endless/13.jpg", "legenda": "Brinquedoteca", "cat": "lazer"},
-      {"src": "img/e/endless/14.jpg", "legenda": "Terraço", "cat": "apto"},
-      {"src": "img/e/endless/15.jpg", "legenda": "Sala", "cat": "apto"},
-      {"src": "img/e/endless/16.jpg", "legenda": "Varanda com vista", "cat": "apto"},
-      {"src": "img/e/endless/17.jpg", "legenda": "Living", "cat": "apto"},
-      {"src": "img/e/endless/18.jpg", "legenda": "Suíte", "cat": "apto"}
+      {"src": "img/e/endless/00.webp", "legenda": "Acesso", "cat": "fachada"},
+      {"src": "img/e/endless/01.webp", "legenda": "Endless Mall", "cat": "fachada"},
+      {"src": "img/e/endless/02.webp", "legenda": "Península vista do alto", "cat": "vista"},
+      {"src": "img/e/endless/03.webp", "legenda": "Vista ao entardecer", "cat": "vista"},
+      {"src": "img/e/endless/04.webp", "legenda": "Piscina de água salgada", "cat": "lazer"},
+      {"src": "img/e/endless/05.webp", "legenda": "Piscinas vistas de cima", "cat": "lazer"},
+      {"src": "img/e/endless/06.webp", "legenda": "Churrasqueira gourmet", "cat": "lazer"},
+      {"src": "img/e/endless/07.webp", "legenda": "Piscina recreativa", "cat": "lazer"},
+      {"src": "img/e/endless/08.webp", "legenda": "Quadra", "cat": "lazer"},
+      {"src": "img/e/endless/09.webp", "legenda": "Playground", "cat": "lazer"},
+      {"src": "img/e/endless/10.webp", "legenda": "Piscina indoor climatizada de 25 m", "cat": "lazer"},
+      {"src": "img/e/endless/11.webp", "legenda": "Espaço gourmet", "cat": "lazer"},
+      {"src": "img/e/endless/12.webp", "legenda": "Fitness", "cat": "lazer"},
+      {"src": "img/e/endless/13.webp", "legenda": "Brinquedoteca", "cat": "lazer"},
+      {"src": "img/e/endless/14.webp", "legenda": "Terraço", "cat": "apto"},
+      {"src": "img/e/endless/15.webp", "legenda": "Sala", "cat": "apto"},
+      {"src": "img/e/endless/16.webp", "legenda": "Varanda com vista", "cat": "apto"},
+      {"src": "img/e/endless/17.webp", "legenda": "Living", "cat": "apto"},
+      {"src": "img/e/endless/18.webp", "legenda": "Suíte", "cat": "apto"}
     ],
     destaques: ["8 mil m² de lazer", "Piscina indoor climatizada", "Bairro Península", "Endless Mall no térreo"],
     unidades: [
@@ -1205,138 +1205,138 @@ window.EMPREENDIMENTOS = [
       "fomo": "Os três primeiros edifícios já estão prontos e habitados. Quando o Ed. Life for entregue, o Like estará 100% vendido.",
       "local": "Na Estrada Cel. Pedro Corrêa, 140, na Barra Olímpica, perto do Shopping Metropolitano, do Riocentro, do Colégio Marista São José, da Perinatal e do BRT Transcarioca e Transolímpica."
     },
-    "capa": "img/e/rjz-cyrela-like/capa.jpg",
-    "localFoto": "img/e/rjz-cyrela-like/local.jpg",
+    "capa": "img/e/rjz-cyrela-like/capa.webp",
+    "localFoto": "img/e/rjz-cyrela-like/local.webp",
     "plantas": [
       {
-        "src": "img/e/rjz-cyrela-like/planta-0.jpg",
+        "src": "img/e/rjz-cyrela-like/planta-0.webp",
         "tipo": "2 quartos"
       },
       {
-        "src": "img/e/rjz-cyrela-like/planta-1.jpg",
+        "src": "img/e/rjz-cyrela-like/planta-1.webp",
         "tipo": "3 quartos"
       },
       {
-        "src": "img/e/rjz-cyrela-like/planta-2.jpg",
+        "src": "img/e/rjz-cyrela-like/planta-2.webp",
         "tipo": "Garden 2 e 3 quartos · 100% vendido"
       },
       {
-        "src": "img/e/rjz-cyrela-like/planta-3.jpg",
+        "src": "img/e/rjz-cyrela-like/planta-3.webp",
         "tipo": "Cobertura duplex 2 ou 3 quartos"
       },
       {
-        "src": "img/e/rjz-cyrela-like/planta-4.jpg",
+        "src": "img/e/rjz-cyrela-like/planta-4.webp",
         "tipo": "Cobertura duplex 3 quartos"
       }
     ],
     "galeria": [
       {
-        "src": "img/e/rjz-cyrela-like/00.jpg",
+        "src": "img/e/rjz-cyrela-like/00.webp",
         "legenda": "Fachada",
         "cat": "fachada"
       },
       {
-        "src": "img/e/rjz-cyrela-like/01.jpg",
+        "src": "img/e/rjz-cyrela-like/01.webp",
         "legenda": "Edifício e piscina",
         "cat": "fachada"
       },
       {
-        "src": "img/e/rjz-cyrela-like/02.jpg",
+        "src": "img/e/rjz-cyrela-like/02.webp",
         "legenda": "Fachada ao anoitecer",
         "cat": "fachada"
       },
       {
-        "src": "img/e/rjz-cyrela-like/03.jpg",
+        "src": "img/e/rjz-cyrela-like/03.webp",
         "legenda": "Acesso",
         "cat": "fachada"
       },
       {
-        "src": "img/e/rjz-cyrela-like/04.jpg",
+        "src": "img/e/rjz-cyrela-like/04.webp",
         "legenda": "Lazer visto de cima",
         "cat": "vista"
       },
       {
-        "src": "img/e/rjz-cyrela-like/05.jpg",
+        "src": "img/e/rjz-cyrela-like/05.webp",
         "legenda": "Piscina com raia de 25 m",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/06.jpg",
+        "src": "img/e/rjz-cyrela-like/06.webp",
         "legenda": "Piscina",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/07.jpg",
+        "src": "img/e/rjz-cyrela-like/07.webp",
         "legenda": "Deck e piscina",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/08.jpg",
+        "src": "img/e/rjz-cyrela-like/08.webp",
         "legenda": "Solarium",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/09.jpg",
+        "src": "img/e/rjz-cyrela-like/09.webp",
         "legenda": "Churrasqueira",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/10.jpg",
+        "src": "img/e/rjz-cyrela-like/10.webp",
         "legenda": "Alameda ao anoitecer",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/11.jpg",
+        "src": "img/e/rjz-cyrela-like/11.webp",
         "legenda": "Salão de festas",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/12.jpg",
+        "src": "img/e/rjz-cyrela-like/12.webp",
         "legenda": "Fitness",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/13.jpg",
+        "src": "img/e/rjz-cyrela-like/13.webp",
         "legenda": "Playground",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/14.jpg",
+        "src": "img/e/rjz-cyrela-like/14.webp",
         "legenda": "Brinquedoteca",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/15.jpg",
+        "src": "img/e/rjz-cyrela-like/15.webp",
         "legenda": "Spa",
         "cat": "lazer"
       },
       {
-        "src": "img/e/rjz-cyrela-like/16.jpg",
+        "src": "img/e/rjz-cyrela-like/16.webp",
         "legenda": "Sala",
         "cat": "apto"
       },
       {
-        "src": "img/e/rjz-cyrela-like/17.jpg",
+        "src": "img/e/rjz-cyrela-like/17.webp",
         "legenda": "Sala integrada",
         "cat": "apto"
       },
       {
-        "src": "img/e/rjz-cyrela-like/18.jpg",
+        "src": "img/e/rjz-cyrela-like/18.webp",
         "legenda": "Quarto",
         "cat": "apto"
       },
       {
-        "src": "img/e/rjz-cyrela-like/19.jpg",
+        "src": "img/e/rjz-cyrela-like/19.webp",
         "legenda": "Varanda",
         "cat": "apto"
       },
       {
-        "src": "img/e/rjz-cyrela-like/20.jpg",
+        "src": "img/e/rjz-cyrela-like/20.webp",
         "legenda": "Living",
         "cat": "apto"
       },
       {
-        "src": "img/e/rjz-cyrela-like/21.jpg",
+        "src": "img/e/rjz-cyrela-like/21.webp",
         "legenda": "Garden",
         "cat": "apto"
       }
@@ -1439,129 +1439,129 @@ window.EMPREENDIMENTOS = [
       "fomo": "Ilha Pura é um bairro pronto, com parque, mall e escola a pé. Quem entra na Fase I garante as melhores posições de vista para a lagoa.",
       "local": "No bairro planejado Ilha Pura, com Ilha Pura Mall, Colégio pH e mercado a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
     },
-    "capa": "img/e/pura/capa.jpg",
-    "localFoto": "img/e/pura/local.jpg",
+    "capa": "img/e/pura/capa.webp",
+    "localFoto": "img/e/pura/local.webp",
     "plantas": [
       {
-        "src": "img/e/pura/planta-0.jpg",
+        "src": "img/e/pura/planta-0.webp",
         "tipo": "4 quartos com 2 suítes"
       },
       {
-        "src": "img/e/pura/planta-1.jpg",
+        "src": "img/e/pura/planta-1.webp",
         "tipo": "3 quartos"
       },
       {
-        "src": "img/e/pura/planta-2.jpg",
+        "src": "img/e/pura/planta-2.webp",
         "tipo": "Cobertura duplex · pavimento inferior"
       },
       {
-        "src": "img/e/pura/planta-3.jpg",
+        "src": "img/e/pura/planta-3.webp",
         "tipo": "Cobertura duplex · pavimento superior"
       }
     ],
     "galeria": [
       {
-        "src": "img/e/pura/00.jpg",
+        "src": "img/e/pura/00.webp",
         "legenda": "Fachada",
         "cat": "fachada"
       },
       {
-        "src": "img/e/pura/01.jpg",
+        "src": "img/e/pura/01.webp",
         "legenda": "Edifícios ao anoitecer",
         "cat": "fachada"
       },
       {
-        "src": "img/e/pura/02.jpg",
+        "src": "img/e/pura/02.webp",
         "legenda": "Lobby com painel do Coletivo MUDA",
         "cat": "fachada"
       },
       {
-        "src": "img/e/pura/03.jpg",
+        "src": "img/e/pura/03.webp",
         "legenda": "Ilha Pura e lagoa",
         "cat": "vista"
       },
       {
-        "src": "img/e/pura/04.jpg",
+        "src": "img/e/pura/04.webp",
         "legenda": "Lazer visto de cima",
         "cat": "vista"
       },
       {
-        "src": "img/e/pura/05.jpg",
+        "src": "img/e/pura/05.webp",
         "legenda": "Parque Ilha Pura, paisagismo Burle Marx",
         "cat": "vista"
       },
       {
-        "src": "img/e/pura/06.jpg",
+        "src": "img/e/pura/06.webp",
         "legenda": "Deck espetáculo",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/07.jpg",
+        "src": "img/e/pura/07.webp",
         "legenda": "Piscinas",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/08.jpg",
+        "src": "img/e/pura/08.webp",
         "legenda": "Pool house com piscina privativa",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/09.jpg",
+        "src": "img/e/pura/09.webp",
         "legenda": "Parque aquático e deck",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/10.jpg",
+        "src": "img/e/pura/10.webp",
         "legenda": "Churrasqueiras com forno de pizza",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/11.jpg",
+        "src": "img/e/pura/11.webp",
         "legenda": "Salão de festas adulto",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/12.jpg",
+        "src": "img/e/pura/12.webp",
         "legenda": "Podcast",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/13.jpg",
+        "src": "img/e/pura/13.webp",
         "legenda": "Estúdio de música",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/14.jpg",
+        "src": "img/e/pura/14.webp",
         "legenda": "Club house premium",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/15.jpg",
+        "src": "img/e/pura/15.webp",
         "legenda": "Espaço gourmet",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/16.jpg",
+        "src": "img/e/pura/16.webp",
         "legenda": "Spa",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/17.jpg",
+        "src": "img/e/pura/17.webp",
         "legenda": "Academia",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/18.jpg",
+        "src": "img/e/pura/18.webp",
         "legenda": "Sala de spinning",
         "cat": "lazer"
       },
       {
-        "src": "img/e/pura/19.jpg",
+        "src": "img/e/pura/19.webp",
         "legenda": "Living",
         "cat": "apto"
       },
       {
-        "src": "img/e/pura/20.jpg",
+        "src": "img/e/pura/20.webp",
         "legenda": "Design Artefacto",
         "cat": "apto"
       }
@@ -1727,130 +1727,130 @@ window.EMPREENDIMENTOS = [
       "Américas Shopping – 10 min",
       "Praia da Barra – 14 min"
     ],
-    "capa": "img/e/oro/capa.jpg",
-    "localFoto": "img/e/oro/local.jpg",
+    "capa": "img/e/oro/capa.webp",
+    "localFoto": "img/e/oro/local.webp",
     "galeria": [
       {
-        "src": "img/e/oro/00.jpg",
+        "src": "img/e/oro/00.webp",
         "legenda": "Fachada",
         "cat": "fachada"
       },
       {
-        "src": "img/e/oro/01.jpg",
+        "src": "img/e/oro/01.webp",
         "legenda": "Edifícios e lazer",
         "cat": "fachada"
       },
       {
-        "src": "img/e/oro/02.jpg",
+        "src": "img/e/oro/02.webp",
         "legenda": "Pôr do sol sobre a lagoa",
         "cat": "vista"
       },
       {
-        "src": "img/e/oro/03.jpg",
+        "src": "img/e/oro/03.webp",
         "legenda": "Parque Ilha Pura",
         "cat": "vista"
       },
       {
-        "src": "img/e/oro/04.jpg",
+        "src": "img/e/oro/04.webp",
         "legenda": "Lounge",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/05.jpg",
+        "src": "img/e/oro/05.webp",
         "legenda": "Deck gourmet",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/06.jpg",
+        "src": "img/e/oro/06.webp",
         "legenda": "Lazer ao anoitecer",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/07.jpg",
+        "src": "img/e/oro/07.webp",
         "legenda": "Piscina com raia",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/08.jpg",
+        "src": "img/e/oro/08.webp",
         "legenda": "Piscinas vistas de cima",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/09.jpg",
+        "src": "img/e/oro/09.webp",
         "legenda": "Pool lounge",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/10.jpg",
+        "src": "img/e/oro/10.webp",
         "legenda": "Espaço gourmet",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/11.jpg",
+        "src": "img/e/oro/11.webp",
         "legenda": "Salão de jogos",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/12.jpg",
+        "src": "img/e/oro/12.webp",
         "legenda": "Brinquedoteca",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/13.jpg",
+        "src": "img/e/oro/13.webp",
         "legenda": "Cinema",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/14.jpg",
+        "src": "img/e/oro/14.webp",
         "legenda": "Spa",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/15.jpg",
+        "src": "img/e/oro/15.webp",
         "legenda": "Sauna",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/16.jpg",
+        "src": "img/e/oro/16.webp",
         "legenda": "Fitness",
         "cat": "lazer"
       },
       {
-        "src": "img/e/oro/17.jpg",
+        "src": "img/e/oro/17.webp",
         "legenda": "Living com vista",
         "cat": "apto"
       },
       {
-        "src": "img/e/oro/18.jpg",
+        "src": "img/e/oro/18.webp",
         "legenda": "Sala de jantar",
         "cat": "apto"
       },
       {
-        "src": "img/e/oro/19.jpg",
+        "src": "img/e/oro/19.webp",
         "legenda": "Quarto",
         "cat": "apto"
       },
       {
-        "src": "img/e/oro/20.jpg",
+        "src": "img/e/oro/20.webp",
         "legenda": "Suíte master",
         "cat": "apto"
       }
     ],
     "plantas": [
       {
-        "src": "img/e/oro/planta-0.jpg",
+        "src": "img/e/oro/planta-0.webp",
         "tipo": "Anklet · 3 suítes"
       },
       {
-        "src": "img/e/oro/planta-1.jpg",
+        "src": "img/e/oro/planta-1.webp",
         "tipo": "Anklet · cobertura duplex"
       },
       {
-        "src": "img/e/oro/planta-2.jpg",
+        "src": "img/e/oro/planta-2.webp",
         "tipo": "Anillo · 4 suítes"
       },
       {
-        "src": "img/e/oro/planta-3.jpg",
+        "src": "img/e/oro/planta-3.webp",
         "tipo": "Anillo · cobertura duplex"
       }
     ],
@@ -1955,129 +1955,129 @@ window.EMPREENDIMENTOS = [
       "Américas Shopping – 10 min",
       "Praia da Barra – 14 min"
     ],
-    "capa": "img/e/elos/capa.jpg",
-    "localFoto": "img/e/elos/local.jpg",
+    "capa": "img/e/elos/capa.webp",
+    "localFoto": "img/e/elos/local.webp",
     "galeria": [
       {
-        "src": "img/e/elos/00.jpg",
+        "src": "img/e/elos/00.webp",
         "legenda": "Fachada",
         "cat": "fachada"
       },
       {
-        "src": "img/e/elos/01.jpg",
+        "src": "img/e/elos/01.webp",
         "legenda": "Edifícios",
         "cat": "fachada"
       },
       {
-        "src": "img/e/elos/02.jpg",
+        "src": "img/e/elos/02.webp",
         "legenda": "Lobby",
         "cat": "fachada"
       },
       {
-        "src": "img/e/elos/03.jpg",
+        "src": "img/e/elos/03.webp",
         "legenda": "Ilha Pura vista do alto",
         "cat": "vista"
       },
       {
-        "src": "img/e/elos/04.jpg",
+        "src": "img/e/elos/04.webp",
         "legenda": "Lagoa",
         "cat": "vista"
       },
       {
-        "src": "img/e/elos/05.jpg",
+        "src": "img/e/elos/05.webp",
         "legenda": "Piscinas",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/06.jpg",
+        "src": "img/e/elos/06.webp",
         "legenda": "Piscina com deck molhado",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/07.jpg",
+        "src": "img/e/elos/07.webp",
         "legenda": "Pergolado da piscina",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/08.jpg",
+        "src": "img/e/elos/08.webp",
         "legenda": "Piscina aquecida",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/09.jpg",
+        "src": "img/e/elos/09.webp",
         "legenda": "Área gourmet",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/10.jpg",
+        "src": "img/e/elos/10.webp",
         "legenda": "Pub",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/11.jpg",
+        "src": "img/e/elos/11.webp",
         "legenda": "Espaço jogos",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/12.jpg",
+        "src": "img/e/elos/12.webp",
         "legenda": "Minicidade",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/13.jpg",
+        "src": "img/e/elos/13.webp",
         "legenda": "Brinquedoteca",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/14.jpg",
+        "src": "img/e/elos/14.webp",
         "legenda": "Fitness",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/15.jpg",
+        "src": "img/e/elos/15.webp",
         "legenda": "Coworking",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/16.jpg",
+        "src": "img/e/elos/16.webp",
         "legenda": "Sala de reunião",
         "cat": "lazer"
       },
       {
-        "src": "img/e/elos/17.jpg",
+        "src": "img/e/elos/17.webp",
         "legenda": "Sala",
         "cat": "apto"
       },
       {
-        "src": "img/e/elos/18.jpg",
+        "src": "img/e/elos/18.webp",
         "legenda": "Living",
         "cat": "apto"
       },
       {
-        "src": "img/e/elos/19.jpg",
+        "src": "img/e/elos/19.webp",
         "legenda": "Sala integrada",
         "cat": "apto"
       }
     ],
     "plantas": [
       {
-        "src": "img/e/elos/planta-0.jpg",
+        "src": "img/e/elos/planta-0.webp",
         "tipo": "2 quartos"
       },
       {
-        "src": "img/e/elos/planta-1.jpg",
+        "src": "img/e/elos/planta-1.webp",
         "tipo": "3 quartos com 2 suítes"
       },
       {
-        "src": "img/e/elos/planta-2.jpg",
+        "src": "img/e/elos/planta-2.webp",
         "tipo": "3 quartos"
       },
       {
-        "src": "img/e/elos/planta-3.jpg",
+        "src": "img/e/elos/planta-3.webp",
         "tipo": "4 quartos"
       },
       {
-        "src": "img/e/elos/planta-4.jpg",
+        "src": "img/e/elos/planta-4.webp",
         "tipo": "Cobertura duplex"
       }
     ],
@@ -2174,126 +2174,126 @@ window.EMPREENDIMENTOS = [
       "Américas Shopping – 10 min",
       "Praia da Barra – 14 min"
     ],
-    "capa": "img/e/saint-michel/capa.jpg",
-    "localFoto": "img/e/saint-michel/local.jpg",
+    "capa": "img/e/saint-michel/capa.webp",
+    "localFoto": "img/e/saint-michel/local.webp",
     "galeria": [
       {
-        "src": "img/e/saint-michel/00.jpg",
+        "src": "img/e/saint-michel/00.webp",
         "legenda": "Edifícios e lagoa",
         "cat": "fachada"
       },
       {
-        "src": "img/e/saint-michel/01.jpg",
+        "src": "img/e/saint-michel/01.webp",
         "legenda": "Portaria",
         "cat": "fachada"
       },
       {
-        "src": "img/e/saint-michel/02.jpg",
+        "src": "img/e/saint-michel/02.webp",
         "legenda": "Lobby",
         "cat": "fachada"
       },
       {
-        "src": "img/e/saint-michel/03.jpg",
+        "src": "img/e/saint-michel/03.webp",
         "legenda": "Ilha Pura ao anoitecer",
         "cat": "vista"
       },
       {
-        "src": "img/e/saint-michel/04.jpg",
+        "src": "img/e/saint-michel/04.webp",
         "legenda": "Lazer visto de cima",
         "cat": "vista"
       },
       {
-        "src": "img/e/saint-michel/05.jpg",
+        "src": "img/e/saint-michel/05.webp",
         "legenda": "Piscina à noite",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/06.jpg",
+        "src": "img/e/saint-michel/06.webp",
         "legenda": "Piscina",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/07.jpg",
+        "src": "img/e/saint-michel/07.webp",
         "legenda": "Espaço gourmet externo",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/08.jpg",
+        "src": "img/e/saint-michel/08.webp",
         "legenda": "Playground",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/09.jpg",
+        "src": "img/e/saint-michel/09.webp",
         "legenda": "Espaço gourmet",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/10.jpg",
+        "src": "img/e/saint-michel/10.webp",
         "legenda": "Salão de festas",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/11.jpg",
+        "src": "img/e/saint-michel/11.webp",
         "legenda": "Salão de jogos",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/12.jpg",
+        "src": "img/e/saint-michel/12.webp",
         "legenda": "Fitness",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/13.jpg",
+        "src": "img/e/saint-michel/13.webp",
         "legenda": "Spa com piscina indoor",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/14.jpg",
+        "src": "img/e/saint-michel/14.webp",
         "legenda": "Lounge",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/15.jpg",
+        "src": "img/e/saint-michel/15.webp",
         "legenda": "Pub",
         "cat": "lazer"
       },
       {
-        "src": "img/e/saint-michel/16.jpg",
+        "src": "img/e/saint-michel/16.webp",
         "legenda": "Living",
         "cat": "apto"
       },
       {
-        "src": "img/e/saint-michel/17.jpg",
+        "src": "img/e/saint-michel/17.webp",
         "legenda": "Sala",
         "cat": "apto"
       },
       {
-        "src": "img/e/saint-michel/18.jpg",
+        "src": "img/e/saint-michel/18.webp",
         "legenda": "Quarto",
         "cat": "apto"
       },
       {
-        "src": "img/e/saint-michel/19.jpg",
+        "src": "img/e/saint-michel/19.webp",
         "legenda": "Suíte",
         "cat": "apto"
       },
       {
-        "src": "img/e/saint-michel/20.jpg",
+        "src": "img/e/saint-michel/20.webp",
         "legenda": "Varanda com vista",
         "cat": "apto"
       }
     ],
     "plantas": [
       {
-        "src": "img/e/saint-michel/planta-0.jpg",
+        "src": "img/e/saint-michel/planta-0.webp",
         "tipo": "4 quartos"
       },
       {
-        "src": "img/e/saint-michel/planta-1.jpg",
+        "src": "img/e/saint-michel/planta-1.webp",
         "tipo": "3 quartos"
       },
       {
-        "src": "img/e/saint-michel/planta-2.jpg",
+        "src": "img/e/saint-michel/planta-2.webp",
         "tipo": "Cobertura"
       }
     ],
@@ -2376,87 +2376,87 @@ window.EMPREENDIMENTOS = [
       "Américas Shopping – 10 min",
       "Praia da Barra – 14 min"
     ],
-    "capa": "img/e/millenio/capa.jpg",
-    "localFoto": "img/e/millenio/local.jpg",
+    "capa": "img/e/millenio/capa.webp",
+    "localFoto": "img/e/millenio/local.webp",
     "galeria": [
       {
-        "src": "img/e/millenio/00.jpg",
+        "src": "img/e/millenio/00.webp",
         "legenda": "Fachada",
         "cat": "fachada"
       },
       {
-        "src": "img/e/millenio/01.jpg",
+        "src": "img/e/millenio/01.webp",
         "legenda": "Lobby",
         "cat": "fachada"
       },
       {
-        "src": "img/e/millenio/02.jpg",
+        "src": "img/e/millenio/02.webp",
         "legenda": "Hall",
         "cat": "fachada"
       },
       {
-        "src": "img/e/millenio/03.jpg",
+        "src": "img/e/millenio/03.webp",
         "legenda": "Piscinas vistas de cima",
         "cat": "vista"
       },
       {
-        "src": "img/e/millenio/04.jpg",
+        "src": "img/e/millenio/04.webp",
         "legenda": "Piscina",
         "cat": "lazer"
       },
       {
-        "src": "img/e/millenio/05.jpg",
+        "src": "img/e/millenio/05.webp",
         "legenda": "Fitness",
         "cat": "lazer"
       },
       {
-        "src": "img/e/millenio/06.jpg",
+        "src": "img/e/millenio/06.webp",
         "legenda": "Espaço gourmet",
         "cat": "lazer"
       },
       {
-        "src": "img/e/millenio/07.jpg",
+        "src": "img/e/millenio/07.webp",
         "legenda": "Bar",
         "cat": "lazer"
       },
       {
-        "src": "img/e/millenio/08.jpg",
+        "src": "img/e/millenio/08.webp",
         "legenda": "Salão de jogos",
         "cat": "lazer"
       },
       {
-        "src": "img/e/millenio/09.jpg",
+        "src": "img/e/millenio/09.webp",
         "legenda": "Spa",
         "cat": "lazer"
       },
       {
-        "src": "img/e/millenio/10.jpg",
+        "src": "img/e/millenio/10.webp",
         "legenda": "Salão de festas",
         "cat": "lazer"
       },
       {
-        "src": "img/e/millenio/11.jpg",
+        "src": "img/e/millenio/11.webp",
         "legenda": "Massagem",
         "cat": "lazer"
       },
       {
-        "src": "img/e/millenio/12.jpg",
+        "src": "img/e/millenio/12.webp",
         "legenda": "Sala de reunião",
         "cat": "lazer"
       },
       {
-        "src": "img/e/millenio/13.jpg",
+        "src": "img/e/millenio/13.webp",
         "legenda": "Playground",
         "cat": "lazer"
       }
     ],
     "plantas": [
       {
-        "src": "img/e/millenio/planta-0.jpg",
+        "src": "img/e/millenio/planta-0.webp",
         "tipo": "2 suítes"
       },
       {
-        "src": "img/e/millenio/planta-1.jpg",
+        "src": "img/e/millenio/planta-1.webp",
         "tipo": "2 suítes · opção"
       }
     ],
@@ -2553,103 +2553,292 @@ window.EMPREENDIMENTOS = [
       "Américas Shopping – 10 min",
       "Praia da Barra – 14 min"
     ],
-    "capa": "img/e/viure/capa.jpg",
-    "localFoto": "img/e/viure/local.jpg",
+    "capa": "img/e/viure/capa.webp",
+    "localFoto": "img/e/viure/local.webp",
     "galeria": [
       {
-        "src": "img/e/viure/00.jpg",
+        "src": "img/e/viure/00.webp",
         "legenda": "Lobby",
         "cat": "fachada"
       },
       {
-        "src": "img/e/viure/01.jpg",
+        "src": "img/e/viure/01.webp",
         "legenda": "Edifícios e piscinas vistos do alto",
         "cat": "vista"
       },
       {
-        "src": "img/e/viure/02.jpg",
+        "src": "img/e/viure/02.webp",
         "legenda": "Complexo de piscinas",
         "cat": "vista"
       },
       {
-        "src": "img/e/viure/03.jpg",
+        "src": "img/e/viure/03.webp",
         "legenda": "Piscina com raia de 25 m",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/04.jpg",
+        "src": "img/e/viure/04.webp",
         "legenda": "Piscina",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/05.jpg",
+        "src": "img/e/viure/05.webp",
         "legenda": "Playground",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/06.jpg",
+        "src": "img/e/viure/06.webp",
         "legenda": "Deck com spa",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/07.jpg",
+        "src": "img/e/viure/07.webp",
         "legenda": "Espaço gourmet",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/08.jpg",
+        "src": "img/e/viure/08.webp",
         "legenda": "Salão de festas",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/09.jpg",
+        "src": "img/e/viure/09.webp",
         "legenda": "Salão teen",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/10.jpg",
+        "src": "img/e/viure/10.webp",
         "legenda": "Garage band e jogos",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/11.jpg",
+        "src": "img/e/viure/11.webp",
         "legenda": "Espaço office",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/12.jpg",
+        "src": "img/e/viure/12.webp",
         "legenda": "Cinema",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/13.jpg",
+        "src": "img/e/viure/13.webp",
         "legenda": "Festas infantil",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/14.jpg",
+        "src": "img/e/viure/14.webp",
         "legenda": "Spa",
         "cat": "lazer"
       },
       {
-        "src": "img/e/viure/15.jpg",
+        "src": "img/e/viure/15.webp",
         "legenda": "Massagem",
         "cat": "lazer"
       }
     ],
     "plantas": [
       {
-        "src": "img/e/viure/planta-0.jpg",
+        "src": "img/e/viure/planta-0.webp",
         "tipo": "2 quartos"
       },
       {
-        "src": "img/e/viure/planta-1.jpg",
+        "src": "img/e/viure/planta-1.webp",
         "tipo": "3 quartos · 100% vendido"
       },
       {
-        "src": "img/e/viure/planta-2.jpg",
+        "src": "img/e/viure/planta-2.webp",
         "tipo": "Cobertura duplex · 100% vendido"
       }
+    ],
+    "bairro": "Barra Olímpica · Ilha Pura",
+    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+  },
+  {
+    "slug": "astra",
+    "status": "obras",
+    "entrega": "Fase 1 (Selene e Luna): fevereiro de 2027 · Fase 2 (Gaia): abril de 2027",
+    "nome": "Astra",
+    "assinatura": "Ilha Pura",
+    "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+    "cor": "#1593B0",
+    "tema": {
+      "escuro": "#0B4D63",
+      "acento": "#7FD6E6"
+    },
+    "chamada": "2 quartos e double suítes de 86 a 94 m² no Ilha Pura, com spa, piscina aquecida e quadras de saibro.",
+    "descricao": "Edifícios Luna, Lyra, Selene e Gaia no bairro planejado Ilha Pura, com plantas de 2 quartos e double suítes de 86 a 94 m² e varanda gourmet. Lazer com piscina, spa com piscina aquecida, sauna seca e úmida, massagem, academia, espaço gourmet, braseiro, quadras de saibro e minimercado, ao lado do Parque Ilha Pura.",
+    "pitch": {
+      "titulo": "Uma paisagem que você não vai esquecer.",
+      "desejos": [
+        {
+          "t": "Double suítes",
+          "d": "Duas suítes com o mesmo padrão: ideal para casais, quem divide o apartamento ou investe."
+        },
+        {
+          "t": "Spa com piscina aquecida",
+          "d": "Sauna seca e úmida, massagem e piscina aquecida para usar o ano inteiro."
+        },
+        {
+          "t": "Esporte no dia a dia",
+          "d": "Quadras de saibro, academia e o Parque Ilha Pura logo ao lado."
+        }
+      ],
+      "escassez": "Lançamento com mais de 500 unidades vendidas em menos de 48 horas.",
+      "urgencia": "A Fase 1 entrega em fevereiro de 2027. Quem fecha agora ainda escolhe entre as últimas unidades.",
+      "fomo": "Mais de 500 famílias garantiram o seu Astra em 48 horas. As unidades que restam são as últimas.",
+      "local": "No Astra, no bairro planejado Ilha Pura, com o Parque Ilha Pura (72 mil m², paisagismo Burle Marx), Ilha Pura Mall e Colégio pH a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
+    },
+    "capa": "img/e/astra/capa.webp",
+    "localFoto": "img/e/astra/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/astra/planta-0.webp",
+        "tipo": "2 quartos"
+      },
+      {
+        "src": "img/e/astra/planta-1.webp",
+        "tipo": "2 quartos · opção"
+      },
+      {
+        "src": "img/e/astra/planta-2.webp",
+        "tipo": "Double suítes"
+      },
+      {
+        "src": "img/e/astra/planta-3.webp",
+        "tipo": "Double suítes · opção"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/astra/00.webp",
+        "legenda": "Edifícios",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/astra/01.webp",
+        "legenda": "Acesso",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/astra/02.webp",
+        "legenda": "Lobby",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/astra/03.webp",
+        "legenda": "Fachadas e montanhas",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/astra/04.webp",
+        "legenda": "Ilha Pura ao pôr do sol",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/astra/05.webp",
+        "legenda": "Ilha Pura vista do alto",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/astra/06.webp",
+        "legenda": "Quadras de saibro vistas de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/astra/07.webp",
+        "legenda": "Parque Ilha Pura",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/astra/08.webp",
+        "legenda": "Piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/astra/09.webp",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/astra/10.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/astra/11.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/astra/12.webp",
+        "legenda": "Salão de jogos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/astra/13.webp",
+        "legenda": "Varanda com vista",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/astra/14.webp",
+        "legenda": "Sala e cozinha",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/astra/15.webp",
+        "legenda": "Quarto",
+        "cat": "apto"
+      }
+    ],
+    "destaques": [
+      "500 unidades vendidas em 48h",
+      "Spa com piscina aquecida",
+      "Quadras de saibro",
+      "Double suítes"
+    ],
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 quartos",
+        "area": "87 a 94 m²",
+        "preco": 872439
+      },
+      {
+        "tipo": "2q",
+        "nome": "Double suítes",
+        "area": "87 a 94 m²",
+        "preco": 854215
+      }
+    ],
+    "lazer": [
+      "Piscina adulto",
+      "Piscina infantil",
+      "Spa com piscina aquecida",
+      "Sauna seca",
+      "Sauna úmida",
+      "Massagem",
+      "Academia",
+      "Espaço vida saudável",
+      "Espaço gourmet",
+      "Braseiro",
+      "Salão de festas",
+      "Salão de jogos",
+      "Brinquedoteca",
+      "Quadras de saibro",
+      "Lago das plantas aquáticas",
+      "Fonte da inspiração",
+      "Minimercado",
+      "Pet place"
+    ],
+    "proximidades": [
+      "Parque Ilha Pura – acesso direto",
+      "Ilha Pura Mall – 6 min",
+      "Parque Olímpico – próximo",
+      "Av. das Américas – 6 min",
+      "Praia do Recreio – 10 min",
+      "Av. Ayrton Senna – 11 min",
+      "Praia da Barra – 15 min"
     ],
     "bairro": "Barra Olímpica · Ilha Pura",
     "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"

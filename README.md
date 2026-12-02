@@ -30,3 +30,9 @@ Site na Cloudflare (Workers + D1) com três etapas e um CRM único:
 ## Links para anúncios
 
 `/#preco-ate-600`, `/#tipo-3q`, `/?utm_source=instagram&utm_campaign=x#ox-park` etc. Os `utm_*` aparecem na origem do lead.
+
+## Desempenho: quando o site crescer
+
+Imagens em WebP (desde dez/2026). Quando passar de ~30–40 empreendimentos, pedir ao Claude:
+
+> "Faça o ajuste de desempenho: miniaturas de 900 px para os cards da home, fotos do carrossel em 1.600 px e paginação/abas por região na lista."
