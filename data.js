@@ -67,13 +67,13 @@ window.EMPREENDIMENTOS = [
   {
     slug: "in-the-park",
     status: "lancamento",
-    entrega: "A confirmar",
+    entrega: "Maio de 2029",
     nome: "In The Park",
     assinatura: "Cidade Jardim",
     incorporadora: "RJZ Cyrela e Leblon Realty",
     bairro: "Barra Olímpica · Cidade Jardim",
     endereco: "Av. Vice-Presidente José Alencar, 1.245 – Barra Olímpica, Rio de Janeiro",
-    chamada: "Studios, 2 e 3 quartos dentro do bairro planejado Cidade Jardim, com pool houses debruçadas no Parque Linear.",
+    chamada: "Studios, sala e quarto e 3 quartos dentro do bairro planejado Cidade Jardim, com pool houses debruçadas no Parque Linear.",
     descricao: "Dois edifícios (Boulevard e Park) num terreno de 14.664 m², com 6 mil m² de lazer e acesso a toda a estrutura do Cidade Jardim: parques, ciclovias, 5 quadras de tênis, campos society e a Jardineira que leva os moradores à praia todos os dias. Unidades compactas e eficientes, pensadas também para quem investe.",
     cor: "#2F6B4F",
     tema: {"escuro": "#1F3D2E", "acento": "#D2BC86"},
@@ -90,7 +90,7 @@ window.EMPREENDIMENTOS = [
                 },
                 {
                       "t": "Compacto, eficiente e rentável",
-                      "d": "Studios e plantas de 2 e 3 quartos pensados para morar bem ou alugar com facilidade."
+                      "d": "Studios, opção sala e quarto e plantas de 3 quartos pensados para morar bem ou alugar com facilidade."
                 }
           ],
           "escassez": "Apenas dois edifícios dentro do bairro planejado mais desejado da Barra Olímpica.",
@@ -124,9 +124,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["6 mil m² de lazer", "Bairro planejado", "Airbnb-friendly", "Transporte para metrô e praia"],
     unidades: [
-      { tipo: "studio", nome: "Studio",     area: "32 a 36 m²",  preco: 396612 },
-      { tipo: "2q",     nome: "2 quartos",  area: "54 a 55 m²",  preco: 634938 },
-      { tipo: "3q",     nome: "3 quartos",  area: "64 a 65 m²",  preco: 706071 }
+      { tipo: "studio", nome: "Studio", area: "33 m²", preco: 455389 },
+      { tipo: "1q", nome: "Sala e quarto", area: "36 m²", preco: 477068 },
+      { tipo: "3q", nome: "3 quartos", area: "64 a 65 m²", preco: 770727 }
     ],
     lazer: [
       "Pool houses no Parque Linear", "Piscinas com deck molhado", "Spa descoberto",
@@ -202,10 +202,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["5.254 m² de lazer", "Rooftop sky lounge", "Gardens e coberturas", "BRT a 1 min"],
     unidades: [
-      { tipo: "3q",        nome: "3 quartos",                 area: "83 a 101 m²",  preco: 936453 },
-      { tipo: "4q",        nome: "4 quartos",                 area: "118 a 126 m²", preco: 1091242 },
-      { tipo: "garden",    nome: "Garden 3 e 4 quartos",     area: "100 a 200 m²", preco: 980143 },
-      { tipo: "cobertura", nome: "Cobertura duplex e linear", area: "140 a 232 m²", preco: 1473833 }
+      { tipo: "3q", nome: "3 quartos", area: "83 a 84 m²", preco: 939904 },
+      { tipo: "4q", nome: "4 quartos", area: "100 a 118 m²", preco: 1095263 },
+      { tipo: "garden", nome: "Garden 2 suítes e 4 quartos", area: "106 a 184 m²", preco: 983755 },
+      { tipo: "cobertura", nome: "Cobertura duplex", area: "126 a 199 m²", preco: 1479265 }
     ],
     lazer: [
       "Piscina adulto raia 25 m", "Piscina com deck molhado", "Piscina infantil", "Pool house",
@@ -523,7 +523,7 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["4 suítes", "Coberturas com piscina", "Piscina de 50 m", "Ao lado do Shopping Metropolitano"],
     unidades: [
-      { tipo: "4q",        nome: "4 suítes",              area: "143 a 170 m²", preco: 1467378 },
+      { tipo: "4q", nome: "4 suítes", area: "143 a 146 m²", preco: 1541218 },
       { tipo: "cobertura", nome: "Cobertura com piscina", area: "294 a 343 m²", preco: null }
     ],
     lazer: [
@@ -693,7 +693,7 @@ window.EMPREENDIMENTOS = [
   {
     slug: "on-resort",
     status: "lancamento",
-    entrega: "Outubro de 2029",
+    entrega: "Dezembro de 2029",
     nome: "ON Resort",
     assinatura: "Cidade Jardim",
     incorporadora: "RJZ Cyrela e Leblon Realty",
@@ -750,10 +750,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Mais de 5 mil m² de lazer", "Ideal para investir", "Locação por temporada", "Bairro planejado"],
     unidades: [
-      { tipo: "studio", nome: "Studio",                 area: "32 a 33 m²", preco: 399510 },
-      { tipo: "1q",     nome: "Studio ou 1 quarto",     area: "39 a 40 m²", preco: null },
-      { tipo: "2q",     nome: "2 quartos",              area: "59 a 60 m²", preco: 729206 },
-      { tipo: "garden", nome: "Garden studio a 2 quartos", area: "52 a 92 m²", preco: null }
+      { tipo: "studio", nome: "Studio", area: "33 a 34 m²", preco: 397604 },
+      { tipo: "1q", nome: "1 quarto", area: "39 a 41 m²", preco: 490428 },
+      { tipo: "2q", nome: "2 quartos", area: "59 a 61 m²", preco: 695008 },
+      { tipo: "garden", nome: "Garden studio, 1 e 2 quartos", area: "52 a 93 m²", preco: 542536 }
     ],
     lazer: [
       "Piscina de raia de 25 m", "Piscinas com deck", "Pool bar", "Spa", "Fitness", "Coworking",
@@ -1090,7 +1090,7 @@ window.EMPREENDIMENTOS = [
   {
     slug: "endless",
     status: "obras",
-    entrega: "Dezembro de 2028",
+    entrega: "Fevereiro de 2029 (Ed. Lagoa: agosto de 2029)",
     nome: "Endless",
     assinatura: "Península",
     incorporadora: "RJZ Cyrela",
@@ -1147,10 +1147,11 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["8 mil m² de lazer", "Piscina indoor climatizada", "Bairro Península", "Endless Mall no térreo"],
     unidades: [
-      { tipo: "2q",        nome: "2 quartos",             area: "69 a 73 m²",   preco: 1161532 },
-      { tipo: "4q",        nome: "4 quartos",             area: "118 a 131 m²", preco: 1704189 },
-      { tipo: "garden",    nome: "Garden 2 a 4 quartos",  area: "111 a 265 m²", preco: 2268665 },
-      { tipo: "cobertura", nome: "Cobertura 3 e 4 suítes", area: "149 a 264 m²", preco: 3406465 }
+      { tipo: "2q", nome: "2 quartos", area: "70 a 74 m²", preco: 1239671 },
+      { tipo: "3q", nome: "3 quartos", area: "91 a 92 m²", preco: 1405678 },
+      { tipo: "4q", nome: "4 quartos", area: "118 a 132 m²", preco: 1864879 },
+      { tipo: "garden", nome: "Garden 4 quartos", area: "201 a 237 m²", preco: 2326730 },
+      { tipo: "cobertura", nome: "Cobertura 3 e 4 suítes", area: "149 a 254 m²", preco: 2325870 }
     ],
     lazer: [
       "Piscina de água salgada", "Piscina recreativa com raia de 25 m", "Piscina indoor climatizada de 25 m",
