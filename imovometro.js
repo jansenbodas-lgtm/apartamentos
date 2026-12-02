@@ -31,7 +31,7 @@
     o.pr = Math.round(o.tab * (1 - (p.disc || 0) / 100));
     p.units.push(o);
   });
-  const ALL = DB.P.filter((p) => p.units.length && p.flow);
+  const ALL = DB.P.filter((p) => p.units.length);
   const pronto = (p) => p.entKey === 0;
 
   const html = `
@@ -40,18 +40,16 @@
       <div class="imo-head">
         <span class="eyebrow">Imovômetro</span>
         <h2>Descubra o que cabe no seu bolso</h2>
-        <p class="lede-dark">Conte quanto tem de entrada e quanto pode pagar por mês. Cruzamos com o fluxo de pagamento e a tabela de cada empreendimento: imóveis prontos dependem principalmente da entrada, e os da planta também das parcelas até as chaves.</p>
+        <p class="lede-dark">Conte quanto tem para dar de entrada e qual é a sua renda. Calculamos quanto o banco pode financiar e mostramos os imóveis em que a sua entrada cobre o restante, sempre com entrada mínima de 20% do valor do imóvel.</p>
       </div>
       <form class="imo-form" id="fImo" novalidate>
         <div class="imo-grid">
-          <div class="field"><label for="iEnt">Entrada disponível no ato</label><div class="money"><span>R$</span><input id="iEnt" inputmode="numeric" placeholder="150.000" autocomplete="off"></div></div>
-          <div class="field"><label for="iMen">Quanto pode pagar por mês até as chaves</label><div class="money"><span>R$</span><input id="iMen" inputmode="numeric" placeholder="5.000" autocomplete="off"></div></div>
-          <div class="field"><label for="iSem">Reforço semestral (opcional)</label><div class="money"><span>R$</span><input id="iSem" inputmode="numeric" placeholder="0" autocomplete="off"></div></div>
+          <div class="field"><label for="iEnt">Quanto você tem para dar de entrada</label><div class="money"><span>R$</span><input id="iEnt" inputmode="numeric" placeholder="Insira o quanto quer investir" autocomplete="off"></div></div>
           <div class="field"><label>Tem FGTS para usar?</label><div class="toggle" id="tFg"><button type="button" aria-pressed="false" data-v="1">Sim</button><button type="button" aria-pressed="true" data-v="0">Não</button></div></div>
-          <div class="field" id="fgBox" hidden><label for="iFg">Saldo de FGTS</label><div class="money"><span>R$</span><input id="iFg" inputmode="numeric" placeholder="50.000" autocomplete="off"></div></div>
-          <div class="field"><label for="iRen">Renda bruta mensal</label><div class="money"><span>R$</span><input id="iRen" inputmode="numeric" placeholder="25.000" autocomplete="off"></div></div>
-          <div class="field"><label for="iRen2">Renda do cônjuge (opcional)</label><div class="money"><span>R$</span><input id="iRen2" inputmode="numeric" placeholder="0" autocomplete="off"></div></div>
-          <div class="field"><label for="iIda">Idade do comprador mais velho</label><input class="num" id="iIda" inputmode="numeric" placeholder="40" maxlength="2" autocomplete="off"><small>O banco limita a soma da idade com o prazo.</small></div>
+          <div class="field" id="fgBox" hidden><label for="iFg">Saldo de FGTS</label><div class="money"><span>R$</span><input id="iFg" inputmode="numeric" placeholder="Insira o quanto quer investir" autocomplete="off"></div><small>Usado só em imóveis prontos, para abater a entrada. Você precisa ter ao menos 7% do valor em recursos próprios.</small></div>
+          <div class="field"><label for="iRen">Renda bruta mensal</label><div class="money"><span>R$</span><input id="iRen" inputmode="numeric" placeholder="Insira o quanto quer investir" autocomplete="off"></div></div>
+          <div class="field"><label for="iRen2">Renda do cônjuge (opcional)</label><div class="money"><span>R$</span><input id="iRen2" inputmode="numeric" placeholder="Insira o quanto quer investir" autocomplete="off"></div></div>
+          <div class="field"><label for="iIda">Idade do comprador mais velho</label><input class="num" id="iIda" inputmode="numeric" placeholder="Insira sua idade" maxlength="2" autocomplete="off"><small>O banco limita a soma da idade com o prazo.</small></div>
         </div>
         <details class="adj"><summary>Ajustes da simulação</summary>
           <div class="imo-grid">
@@ -99,36 +97,49 @@
   }
 
   function calc() {
-    const E = val("iEnt"), M = val("iMen"), Sm = val("iSem"), F = FG ? val("iFg") : 0, R = val("iRen") + val("iRen2"), age = +$("iIda").value || 0;
+    const E = val("iEnt"), F = FG ? val("iFg") : 0, R = val("iRen") + val("iRen2"), age = +$("iIda").value || 0;
     CFG.tx = parseFloat($("aTx").value.replace(",", ".")) || CFG.tx; CFG.pz = +$("aPz").value || CFG.pz; CFG.co = +$("aCo").value || CFG.co; CFG.ct = +$("aCt").value || CFG.ct;
     const i = Math.pow(1 + CFG.tx / 100, 1 / 12) - 1;
     const n = Math.max(0, Math.min(CFG.pz, age ? Math.floor((80.5 - age) * 12) : CFG.pz));
     const pmt = R * CFG.co / 100;
     const fac = n > 0 ? (1 - Math.pow(1 + i, -n)) / i : 0;
     const PV = pmt * fac;
-    $("power").innerHTML = `<div><span>Financiamento estimado</span><b>até ${brl(PV)}</b></div><div><span>Parcela máxima</span><b>${brl(pmt)}</b></div><div><span>Prazo</span><b>${n} meses</b></div>`;
-    $("powerNote").textContent = `Tabela Price, taxa de balcão de ${String(CFG.tx).replace(".", ",")}% ao ano + TR, ${CFG.co}% da renda bruta${R ? " de " + brl(R) : ""} e até ${CFG.ct}% do valor do imóvel. Estimativa sem seguros e tarifas, sujeita à análise de crédito.`;
-    ctxResumo = `Imovômetro: entrada ${brl(E)}, mensal ${brl(M)}${R ? ", renda " + brl(R) : ""}`;
+    $("power").innerHTML = `<div><span>A sua renda financia</span><b>até ${brl(PV)}</b></div><div><span>Parcela máxima</span><b>${brl(pmt)}</b></div><div><span>Prazo</span><b>${n} meses</b></div>`;
+    $("powerNote").textContent = `Tabela Price, taxa de balcão de ${String(CFG.tx).replace(".", ",")}% ao ano + TR e ${CFG.co}% da renda bruta${R ? " de " + brl(R) : ""}. Regra bancária: entrada mínima de 20% do valor do imóvel; financiamento de 90% só com aprovação do banco. FGTS abate a entrada apenas em imóveis prontos, com no mínimo 7% de recursos próprios. Estimativa sem seguros e tarifas, sujeita à análise de crédito.`;
+    ctxResumo = `Imovômetro: entrada ${brl(E)}${R ? ", renda " + brl(R) : ""}${F ? ", FGTS " + brl(F) : ""}`;
+    // avalia uma unidade com um teto de financiamento (80% ou 90% do valor)
+    const avalia = (u, teto) => {
+      const V = u.pr, pronto = u.p.entKey === 0;
+      const fin = Math.min(PV, V * teto);
+      const ent = V - fin;                                   // entrada necessária
+      const fg = pronto ? Math.max(0, Math.min(F, ent - V * 0.07)) : 0;   // FGTS abate até sobrar 7% próprios
+      const prop = ent - fg;                                  // recursos próprios necessários
+      return { fin, ent, fg, prop, gap: Math.max(0, prop - E), pmt: n > 0 && fin > 0 ? fin / fac : 0 };
+    };
     items = [];
     ALL.forEach((p) => {
-      const f = p.flow, ok = [], near = [];
+      if (p.flow && p.flow.direto) return;                   // pagamento direto com a construtora: sem financiamento bancário
+      const ok = [], ok90 = [], near = [];
       p.units.forEach((u) => {
-        const V = u.pr, sinal = V * f.s, obra = V * f.o, m = f.m || 0;
-        const finNeed = Math.max(0, V * f.f - (f.direto ? 0 : F));
-        const finCap = f.direto ? 0 : Math.min(PV, V * CFG.ct / 100);
-        const cap = (E - sinal) + M * m + Sm * Math.floor(m / 6);
-        const gap = Math.max(0, sinal - E) + Math.max(0, obra - cap) + Math.max(0, finNeed - finCap);
-        u._fin = finNeed; u._pmt = n > 0 && finNeed > 0 ? finNeed / fac : 0;
-        if (gap <= 0) ok.push(u); else if (gap <= V * 0.08) near.push(u);
+        const a80 = avalia(u, CFG.ct / 100);
+        if (a80.gap <= 0) { u._c = a80; u._modo = "80"; ok.push(u); return; }
+        if (PV >= u.pr * 0.9) {
+          const a90 = avalia(u, 0.9);
+          if (a90.gap <= 0) { u._c = a90; u._modo = "90"; ok90.push(u); return; }
+        }
+        if (a80.gap <= u.pr * 0.08) { u._c = a80; u._modo = "near"; near.push(u); }
       });
-      if (ok.length || near.length) {
-        const fits = ok.length ? ok : near, best = fits.reduce((x, y) => y.pr > x.pr ? y : x), cheap = fits.reduce((x, y) => y.pr < x.pr ? y : x);
-        const badge = `<span class="fit ${ok.length ? (f.est ? "est" : "ok") : "near"}">${ok.length ? (f.est ? "Cabe (fluxo estimado)" : "Cabe no seu bolso") : "Quase lá: falta pouco"}</span>`;
-        const rows = `<div><dt>Até</dt><dd>${brl(best.pr)}</dd></div>` +
-          (f.direto ? `<div><dt>Pagamento</dt><dd>Direto com a construtora</dd></div>` : `<div><dt>Financiamento estimado</dt><dd>${brl(cheap._fin)}${cheap._pmt ? " · " + brl(cheap._pmt) + "/mês" : ""}</dd></div>`) +
-          `<div><dt>Sinal no ato</dt><dd>${brl(cheap.pr * f.s)}</dd></div><div><dt>Fluxo</dt><dd class="flow">${esc(f.lbl)}</dd></div>`;
-        items.push({ p, us: fits, ok: !!ok.length, badge, rows, cheap, score: ok.length ? 2 : 1 });
-      }
+      const fits = ok.length ? ok : ok90.length ? ok90 : near;
+      if (!fits.length) return;
+      const tipo = ok.length ? "ok" : ok90.length ? "banco" : "near";
+      const best = fits.reduce((x, y) => y.pr > x.pr ? y : x), cheap = fits.reduce((x, y) => y.pr < x.pr ? y : x), c = cheap._c;
+      const badge = { ok: `<span class="fit ok">Cabe no seu bolso</span>`, banco: `<span class="fit est">Sujeito a aprovação do banco (90% financiado)</span>`, near: `<span class="fit near">Quase lá: falta ${brl(c.gap)} de entrada</span>` }[tipo];
+      const rows = `<div><dt>Até</dt><dd>${brl(best.pr)}</dd></div>` +
+        `<div><dt>Entrada necessária</dt><dd>${brl(c.ent)}</dd></div>` +
+        (c.fg ? `<div><dt>FGTS usado na entrada</dt><dd>${brl(c.fg)}</dd></div><div><dt>Recursos próprios</dt><dd>${brl(c.prop)}</dd></div>` : "") +
+        `<div><dt>Financiamento</dt><dd>${brl(c.fin)}${c.pmt ? " · " + brl(c.pmt) + "/mês" : ""}</dd></div>` +
+        `<div><dt>Condição</dt><dd class="flow">${tipo === "banco" ? "90% financiado e 10% de entrada, sujeito a aprovação junto ao banco" : Math.round(c.fin / cheap.pr * 100) + "% financiado e " + Math.round(c.ent / cheap.pr * 100) + "% de entrada"}</dd></div>`;
+      items.push({ p, us: fits, ok: tipo !== "near", badge, rows, cheap, score: tipo === "ok" ? 3 : tipo === "banco" ? 2 : 1 });
     });
     items.sort((a, b) => b.score - a.score || Math.max(...b.us.map((u) => u.pr)) - Math.max(...a.us.map((u) => u.pr)));
     tab = "todos"; drawTabs(); draw();
