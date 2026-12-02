@@ -460,6 +460,25 @@ footer .jbi{color:var(--muted)}
 
 .imo + .wrap{padding-top:clamp(48px,7vw,80px)}
 
+/* Status / entrega */
+.entrega{display:inline-flex;align-items:center;gap:7px;justify-self:start;width:max-content;max-width:100%;font-size:.82rem;font-weight:700;padding:5px 11px;border-radius:999px;background:var(--surface-2);color:var(--ink)}
+.entrega svg,.e-status svg{width:15px;height:15px;flex:none}
+.entrega.st-pronto{background:#DDF1E6;color:#16603F}
+.entrega.st-obras{background:#FBEBD2;color:#7A4A06}
+.entrega.st-lancamento{background:#F6DDE5;color:#8E2746}
+.e-status{display:inline-flex;align-items:center;gap:8px;justify-self:start;font-weight:700;font-size:.88rem;padding:7px 13px;border-radius:999px;background:rgba(0,0,0,.45);backdrop-filter:blur(6px);color:#fff}
+.e-status.st-pronto{background:#1F7A55}
+.e-status.st-obras{background:#A8650C}
+.e-status.st-lancamento{background:#A3345A}
+.e-hero-in{grid-template-rows:auto 1fr auto auto auto auto auto}
+.e-eyebrow{align-self:end}
+
+@media (max-width:640px){
+  .panel-head .tabs{width:100%;display:grid;grid-template-columns:1fr 1fr;border-radius:18px}
+  .panel-head .tab{justify-content:center;padding:10px 8px}
+  .panel-head .tab:nth-child(3){grid-column:1/-1}
+}
+
 /* ===== Ajustes responsivos ===== */
 @media (max-width:1000px){
   .e-plans{grid-template-columns:repeat(2,minmax(0,1fr))}

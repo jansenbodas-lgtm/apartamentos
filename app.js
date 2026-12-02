@@ -1,6 +1,7 @@
 (function () {
   "use strict";
 
+  const MOMS = window.MOMENTOS || [];
   const C = window.CONFIG, EMPS = window.EMPREENDIMENTOS, FAIXAS = window.FAIXAS, TIPOS = window.TIPOLOGIAS;
   const $ = (s, el = document) => el.querySelector(s);
   const app = $("#app");
@@ -22,6 +23,7 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} }
   };
   const ICON = {
+    key: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg>',
     bed: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></svg>',
     tag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg>',
     pin: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
@@ -78,11 +80,24 @@
   function parseHomeHash(h) {
     if (h.startsWith("tipo-")) { state.aba = "tipologia"; state.sel = h.slice(5); }
     else if (h.startsWith("preco-")) { state.aba = "preco"; state.sel = h.slice(6); }
+    else if (h.startsWith("momento-")) { state.aba = "momento"; state.sel = h.slice(8); }
   }
+
+  const momentoOk = (e, id) => id === "pronto" ? e.status === "pronto" : id === "planta" ? (e.status === "obras" || e.status === "lancamento") : false;
+  const statusTxt = (e) => {
+    const ent = (e.entrega || "").replace(/^(Janeiro|Fevereiro|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro|A confirmar)/, (m) => m.toLowerCase());
+    if (e.status === "pronto") return "Pronto para morar";
+    if (e.status === "obras") return "Em obras · entrega " + ent;
+    if (e.status === "lancamento") return "Lançamento · entrega " + ent;
+    return "Entrega: consulte";
+  };
+  window.statusTxt = statusTxt;
+  const momLabel = (id) => (MOMS.find((m) => m.id === id) || {}).label || id;
 
   function filtrar() {
     return EMPS.map((e) => {
       const match = (u) => !state.sel ? true
+        : state.aba === "momento" ? momentoOk(e, state.sel)
         : state.aba === "tipologia" ? u.tipo === state.sel
         : (() => { const f = FAIXAS.find((x) => x.id === state.sel); return f && u.preco != null && u.preco >= f.min && u.preco < f.max; })();
       return { e, hits: e.unidades.filter(match) };
@@ -93,7 +108,13 @@
   function renderHome(keepScroll) {
     document.title = "Imóveis na Barra";
     const qtd = (n) => n ? n + (n > 1 ? " opções" : " opção") : "em breve";
-    const opts = state.aba === "tipologia"
+    const opts = state.aba === "momento"
+      ? MOMS.map((m) => {
+          const es = EMPS.filter((e) => momentoOk(e, m.id)), n = es.length;
+          const sub = m.id === "pronto" ? "assine e já pode morar" : "entregas de 2027 a 2029";
+          return `<button class="chip" type="button" data-sel="${m.id}" aria-pressed="${state.sel === m.id}" ${n ? "" : "disabled"}><span class="big">${esc(m.label)}</span><small>${qtd(n)} · ${sub}</small></button>`;
+        }).join("")
+      : state.aba === "tipologia"
       ? TIPOS.map((t) => {
           const us = EMPS.flatMap((e) => e.unidades.filter((u) => u.tipo === t.id));
           const n = EMPS.filter((e) => e.unidades.some((u) => u.tipo === t.id)).length;
@@ -106,9 +127,10 @@
 
     const res = filtrar();
     const titulo = !state.sel ? "Todos os empreendimentos"
+      : state.aba === "momento" ? (state.sel === "pronto" ? "Prontos para morar" : "Na planta e em obras")
       : state.aba === "tipologia" ? "Opções com " + tipoLabel(state.sel).toLowerCase()
       : "Opções " + (FAIXAS.find((f) => f.id === state.sel) || {}).label.replace(/^Até/, "até").replace(/^R\$/, "de R$").replace(/^Acima/, "acima");
-    ultimaBusca = state.sel ? (state.aba === "tipologia" ? "Busca por tipologia: " + tipoLabel(state.sel) : "Busca por preço: " + (FAIXAS.find((f) => f.id === state.sel) || {}).label) : "";
+    ultimaBusca = state.sel ? (state.aba === "momento" ? "Busca por momento: " + momLabel(state.sel) : state.aba === "tipologia" ? "Busca por tipologia: " + tipoLabel(state.sel) : "Busca por preço: " + (FAIXAS.find((f) => f.id === state.sel) || {}).label) : "";
 
     const bairros = [...new Set(EMPS.map((e) => e.bairro.split(" · ")[0]))];
     const mosaic = (window.HERO_MOSAICO || []).filter((m) => empBySlug(m.slug)).slice(0, 6);
@@ -119,7 +141,7 @@
           <div class="hero-copy">
             <span class="eyebrow">Barra da Tijuca · Lançamentos</span>
             <h1>Seu próximo endereço na <em>Barra</em> começa aqui.</h1>
-            <p class="lede">Uma seleção de ${EMPS.length} lançamentos, do studio para investir à cobertura de frente para o verde. Compare por tipologia ou faixa de preço e fale direto com um consultor.</p>
+            <p class="lede">Uma seleção de ${EMPS.length} lançamentos, do studio para investir à cobertura de frente para o verde. Compare por tipologia, faixa de preço ou se está pronto para morar, e fale direto com um consultor.</p>
             <div class="hero-cta">
               <a class="btn btn-light" href="#lista" id="heroVer">Ver empreendimentos</a>
               <button class="btn btn-outline-light" type="button" data-lead="geral">${ICON.wa} Falar com consultor</button>
@@ -140,9 +162,10 @@
             <div class="tabs" role="tablist" aria-label="Tipo de busca">
               <button class="tab" role="tab" type="button" data-aba="tipologia" aria-selected="${state.aba === "tipologia"}">${ICON.bed} Tipologia</button>
               <button class="tab" role="tab" type="button" data-aba="preco" aria-selected="${state.aba === "preco"}">${ICON.tag} Preço</button>
+              <button class="tab" role="tab" type="button" data-aba="momento" aria-selected="${state.aba === "momento"}">${ICON.key} Pronto ou na planta</button>
             </div>
           </div>
-          <div class="chips" role="group" aria-label="${state.aba === "tipologia" ? "Tipologias" : "Faixas de preço"}">${opts}</div>
+          <div class="chips" role="group" aria-label="${state.aba === "tipologia" ? "Tipologias" : state.aba === "momento" ? "Pronto ou na planta" : "Faixas de preço"}">${opts}</div>
         </div>
         <a class="imo-banner" href="#imovometro"><span>Não sabe quanto pode investir? <b>Use o Imovômetro</b> e veja o que cabe no seu bolso.</span><span aria-hidden="true">→</span></a>
         <div class="stats">
@@ -182,7 +205,7 @@
     app.querySelectorAll("[data-aba]").forEach((b) => b.onclick = () => { state.aba = b.dataset.aba; state.sel = null; setHash("inicio"); renderHome(true); });
     app.querySelectorAll("[data-sel]").forEach((b) => b.onclick = () => {
       state.sel = state.sel === b.dataset.sel ? null : b.dataset.sel;
-      setHash(state.sel ? (state.aba === "tipologia" ? "tipo-" : "preco-") + state.sel : "inicio");
+      setHash(state.sel ? ({ tipologia: "tipo-", preco: "preco-", momento: "momento-" })[state.aba] + state.sel : "inicio");
       renderHome(true);
     });
     const l = $("#limpar"); if (l) l.onclick = () => { state.sel = null; setHash("inicio"); renderHome(true); };
@@ -213,6 +236,7 @@
         </a>
         <div class="card-body">
           <div class="loc">${ICON.pin}<span>${esc(e.bairro)}</span></div>
+          <span class="entrega st-${esc(e.status || "nd")}">${ICON.key}${esc(statusTxt(e))}</span>
           <p class="muted" style="font-size:.93rem">${esc(e.chamada)}</p>
           <ul class="units">
             ${e.unidades.map((u) => `<li class="${state.sel ? (hitSet.has(u) ? "hit" : "off") : ""}"><span>${esc(u.nome)} · ${esc(u.area)}</span><b>${brl(u.preco)}</b></li>`).join("")}
@@ -262,6 +286,7 @@
         <div class="wrap e-hero-in">
           <a class="e-back" href="#inicio">← Todos os lançamentos</a>
           <span class="e-eyebrow">${esc(e.bairro)}</span>
+          <span class="e-status st-${esc(e.status || "nd")}">${ICON.key}${esc(statusTxt(e))}</span>
           <h1>${esc(e.nome)} <span>${esc(e.assinatura)}</span></h1>
           <p class="e-claim">${esc(p.titulo || e.chamada)}</p>
           <div class="e-hero-row">

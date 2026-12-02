@@ -26,6 +26,11 @@ window.FAIXAS = [
 /* =========================================================================
    TIPOLOGIAS (filtro da home)
    ========================================================================= */
+window.MOMENTOS = [
+  { id: "pronto", label: "Pronto para morar" },
+  { id: "planta", label: "Na planta" }
+];
+
 window.TIPOLOGIAS = [
   { id: "studio",    label: "Studio" },
   { id: "1q",        label: "1 quarto" },
@@ -61,6 +66,8 @@ window.HERO_MOSAICO = [
 window.EMPREENDIMENTOS = [
   {
     slug: "in-the-park",
+    status: "lancamento",
+    entrega: "A confirmar",
     nome: "In The Park",
     assinatura: "Cidade Jardim",
     incorporadora: "RJZ Cyrela e Leblon Realty",
@@ -138,6 +145,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "we-barra-living",
+    status: "lancamento",
+    entrega: "Maio e agosto de 2029",
     nome: "WE",
     assinatura: "Barra Living",
     incorporadora: "Living (Grupo Cyrela) e Leblon Realty",
@@ -218,6 +227,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "ox-park",
+    status: "obras",
+    entrega: "Dezembro de 2027",
     nome: "OX",
     assinatura: "Park Design by EDSA",
     incorporadora: "RJZ Cyrela e J. Safra Properties",
@@ -297,6 +308,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "coupe-tower",
+    status: "obras",
+    entrega: "Novembro de 2028",
     nome: "Coupé Tower",
     assinatura: "Barra da Tijuca",
     incorporadora: "RJZ Cyrela",
@@ -374,6 +387,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "orygem",
+    status: "pronto",
+    entrega: "Pronto para morar",
     nome: "Orygem",
     assinatura: "Acqua Home",
     incorporadora: "RJZ Cyrela",
@@ -450,6 +465,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "majestic",
+    status: "obras",
+    entrega: "Ed. Topázio: julho de 2027",
     nome: "Majestic",
     assinatura: "Cidade Jardim",
     incorporadora: "Carvalho Hosken e RJZ Cyrela",
@@ -525,13 +542,15 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "living-parque-jardim-lirio",
+    status: "pronto",
+    entrega: "Pronto para morar",
     nome: "Living Parque Jardim",
-    assinatura: "Lírio",
+    assinatura: "Jasmim, Orquídea e Lírio",
     incorporadora: "Living (Grupo Cyrela)",
     bairro: "Barra Olímpica · ao lado do Cidade Jardim",
     endereco: "Barra Olímpica, ao lado do Cidade Jardim – Rio de Janeiro",
-    chamada: "1 e 2 quartos e gardens, a 3 minutos do Shopping Metropolitano. O terceiro e último condomínio do Living Parque Jardim.",
-    descricao: "400 unidades em blocos de 5 pavimentos num terreno de 19.437 m², com piscina de 25 m, quadra de areia, minimarket e brinquedoteca. Opções garden com quintal privativo e plantas de 41 m² a 86 m², pensadas para morar ou investir.",
+    chamada: "2 quartos e gardens prontos para morar, a 3 minutos do Shopping Metropolitano. Três condomínios: Jasmim, Orquídea e Lírio.",
+    descricao: "Os três condomínios do Living Parque Jardim (Jasmim, Orquídea e Lírio) estão prontos para morar, ao lado do Cidade Jardim. Plantas de 2 quartos a partir de 41 m², opções com suíte e gardens de até 86 m² com quintal privativo. Lazer com piscina de 25 m, quadra de areia, minimarket e brinquedoteca.",
     cor: "#1F5B4E",
     tema: {"escuro": "#0E4A42", "acento": "#D6B46E"},
     pitch: {
@@ -550,9 +569,9 @@ window.EMPREENDIMENTOS = [
                       "d": "Espaço ao ar livre para crianças e pets."
                 }
           ],
-          "escassez": "Terceiro e último condomínio do Living Parque Jardim. Depois dele, o projeto se encerra.",
-          "urgencia": "Os gardens são poucos por bloco e os primeiros a ser escolhidos.",
-          "fomo": "Esta é a última oportunidade de morar no Living Parque Jardim. Quem ficar de fora agora não terá outra fase.",
+          "escassez": "Unidades prontas para morar nos três condomínios do Living Parque Jardim. Restam poucas por bloco.",
+          "urgencia": "Imóvel pronto: você assina e já pode morar ou alugar. Os gardens são poucos por bloco e saem primeiro.",
+          "fomo": "São as últimas unidades do Living Parque Jardim. Depois delas, não há outra fase para lançar.",
           "local": "Na Barra Olímpica, ao lado do Cidade Jardim: Colégio Marista a 2 min, Shopping Metropolitano a 3 min, Parque Olímpico a 5 min e Barra D'Or a 6 min."
     },
     capa: "img/e/living-parque-jardim-lirio/capa.jpg",
@@ -576,11 +595,11 @@ window.EMPREENDIMENTOS = [
       {"src": "img/e/living-parque-jardim-lirio/14.jpg", "legenda": "Quarto", "cat": "apto"},
       {"src": "img/e/living-parque-jardim-lirio/15.jpg", "legenda": "Varanda", "cat": "apto"}
     ],
-    destaques: ["Shopping Metropolitano a 3 min", "Piscina de 25 m", "Opções garden", "Minimarket"],
+    destaques: ["Pronto para morar", "Shopping Metropolitano a 3 min", "Gardens com quintal", "3 condomínios"],
     unidades: [
-      { tipo: "1q",     nome: "1 quarto",          area: "41 a 46 m²", preco: 330000 },
-      { tipo: "2q",     nome: "2 quartos",         area: "64 a 86 m²", preco: 450000 },
-      { tipo: "garden", nome: "Garden 1 e 2 quartos", area: "64 a 86 m²", preco: 520000 }
+      { tipo: "2q",     nome: "2 quartos",           area: "41 a 43 m²", preco: 336982 },
+      { tipo: "2q",     nome: "2 quartos com suíte", area: "45 m²",      preco: 452699 },
+      { tipo: "garden", nome: "Garden 2 quartos",    area: "64 a 86 m²", preco: 405865 }
     ],
     lazer: [
       "Alameda de acesso", "Piscina adulto 25 m", "Deck molhado", "Solarium",
@@ -599,6 +618,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "living-vista-parque",
+    status: null,
+    entrega: "Consulte a entrega",
     nome: "Living Vista Parque",
     assinatura: "Barra Olímpica",
     incorporadora: "Living (Grupo Cyrela)",
@@ -671,6 +692,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "on-resort",
+    status: "lancamento",
+    entrega: "Outubro de 2029",
     nome: "ON Resort",
     assinatura: "Cidade Jardim",
     incorporadora: "RJZ Cyrela e Leblon Realty",
@@ -748,6 +771,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "latitud",
+    status: "pronto",
+    entrega: "Pronto para morar",
     nome: "Latitud",
     assinatura: "Riserva Golf",
     incorporadora: "RJZ Cyrela",
@@ -825,6 +850,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "wave-by-yoo",
+    status: "pronto",
+    entrega: "Pronto para morar",
     nome: "Wave",
     assinatura: "by Yoo",
     incorporadora: "RJZ Cyrela",
@@ -904,6 +931,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "concept",
+    status: "pronto",
+    entrega: "Pronto para morar",
     nome: "Concept",
     assinatura: "by RJZ Cyrela",
     incorporadora: "RJZ Cyrela",
@@ -979,6 +1008,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "woods",
+    status: "obras",
+    entrega: "Fevereiro de 2028",
     nome: "Woods",
     assinatura: "Park Design by EDSA",
     incorporadora: "RJZ Cyrela e J. Safra Properties",
@@ -1058,6 +1089,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     slug: "endless",
+    status: "obras",
+    entrega: "Dezembro de 2028",
     nome: "Endless",
     assinatura: "Península",
     incorporadora: "RJZ Cyrela",
