@@ -1855,7 +1855,7 @@ window.EMPREENDIMENTOS = [
       }
     ],
     "bairro": "Barra Olímpica · Ilha Pura",
-    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+    "endereco": "Rua Escritor Rodrigo Melo Franco, 1020 – Ilha Pura, Barra Olímpica, Rio de Janeiro"
   },
   {
     "slug": "elos",
@@ -2082,7 +2082,7 @@ window.EMPREENDIMENTOS = [
       }
     ],
     "bairro": "Barra Olímpica · Ilha Pura",
-    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+    "endereco": "Av. Salvador Allende, 3200 – Ilha Pura, Barra Olímpica, Rio de Janeiro"
   },
   {
     "slug": "saint-michel",
@@ -2298,7 +2298,7 @@ window.EMPREENDIMENTOS = [
       }
     ],
     "bairro": "Barra Olímpica · Ilha Pura",
-    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+    "endereco": "Rua Escritor Rodrigo Melo Franco, 160 – Ilha Pura, Barra Olímpica, Rio de Janeiro"
   },
   {
     "slug": "millenio",
@@ -2461,7 +2461,7 @@ window.EMPREENDIMENTOS = [
       }
     ],
     "bairro": "Barra Olímpica · Ilha Pura",
-    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+    "endereco": "Av. Abraham Medina, 355 – Ilha Pura, Barra Olímpica, Rio de Janeiro"
   },
   {
     "slug": "viure",
@@ -2652,7 +2652,7 @@ window.EMPREENDIMENTOS = [
       }
     ],
     "bairro": "Barra Olímpica · Ilha Pura",
-    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+    "endereco": "Rua Escritor Rodrigo Melo Franco, 400 – Ilha Pura, Barra Olímpica, Rio de Janeiro"
   },
   {
     "slug": "astra",
@@ -2841,6 +2841,6 @@ window.EMPREENDIMENTOS = [
       "Praia da Barra – 15 min"
     ],
     "bairro": "Barra Olímpica · Ilha Pura",
-    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+    "endereco": "Av. Salvador Allende, 3200 – Ilha Pura, Barra Olímpica, Rio de Janeiro"
   }
 ];
