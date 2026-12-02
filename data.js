@@ -2842,5 +2842,269 @@ window.EMPREENDIMENTOS = [
     ],
     "bairro": "Barra Olímpica · Ilha Pura",
     "endereco": "Av. Abraham Medina, 655 – Ilha Pura, Barra Olímpica, Rio de Janeiro – CEP 22783-123"
+  },
+  {
+    "slug": "cyano",
+    "status": "pronto",
+    "entrega": "Pronto para morar",
+    "nome": "Cyano",
+    "assinatura": "Exclusive Residences",
+    "incorporadora": "Gafisa e Calçada",
+    "bairro": "Barra da Tijuca · Praia da Barra (Av. Lúcio Costa)",
+    "endereco": "Av. Lúcio Costa, 4.260 – Barra da Tijuca, Rio de Janeiro",
+    "cor": "#19B5A8",
+    "tema": {
+      "escuro": "#0E4448",
+      "acento": "#7EE3D6"
+    },
+    "chamada": "Mansões suspensas de frente para o mar: 4 e 6 suítes de 286 a 871 m² e coberturas lineares de até 889 m², prontas para morar.",
+    "descricao": "Apenas 45 unidades em três edifícios baixos de cinco andares (Mare, Sabbia e Cielo), na Av. Lúcio Costa, de frente para a Praia da Barra. São 40 apartamentos e 5 coberturas lineares, todos voltados para o mar, com varanda gourmet, acesso exclusivo por edifício e box privativo na garagem em parte das unidades. Lazer com piscina de raia de 25 m, piscina climatizada, spa, wine bar e fitness. Realização Gafisa e desenvolvimento Calçada.",
+    "pitch": {
+      "titulo": "Admire. Respire. Inspire-se.",
+      "desejos": [
+        {
+          "t": "De frente para o mar",
+          "d": "Todas as unidades são voltadas para o mar da Barra, na Av. Lúcio Costa."
+        },
+        {
+          "t": "Mansões suspensas",
+          "d": "Plantas de 286 a 871 m² e coberturas lineares de até 889 m², com varanda gourmet."
+        },
+        {
+          "t": "Exclusividade real",
+          "d": "Apenas 45 unidades em três edifícios de cinco andares, com acesso exclusivo por edifício."
+        }
+      ],
+      "escassez": "Apenas 45 unidades em todo o condomínio, todas de frente para o mar.",
+      "urgencia": "Pronto para morar: as poucas unidades disponíveis podem ser visitadas e ocupadas imediatamente.",
+      "fomo": "Imóveis novos de frente para o mar na Lúcio Costa praticamente não existem mais. Quando estas unidades forem vendidas, não haverá outras iguais.",
+      "local": "Na Av. Lúcio Costa, 4.260, de frente para a Praia da Barra da Tijuca, em um trecho nobre da orla, com comércio, restaurantes e serviços da Barra por perto."
+    },
+    "capa": "img/e/cyano/capa.webp",
+    "localFoto": "img/e/cyano/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/cyano/planta-0.webp",
+        "tipo": "Ed. Mare · 6 suítes · 871 m²"
+      },
+      {
+        "src": "img/e/cyano/planta-1.webp",
+        "tipo": "Ed. Mare · cobertura 889 m²"
+      },
+      {
+        "src": "img/e/cyano/planta-2.webp",
+        "tipo": "Ed. Sabbia · 4 suítes · 367 m²"
+      },
+      {
+        "src": "img/e/cyano/planta-3.webp",
+        "tipo": "Ed. Sabbia · cobertura 601 m²"
+      },
+      {
+        "src": "img/e/cyano/planta-4.webp",
+        "tipo": "Ed. Cielo · 4 suítes · 286 m²"
+      },
+      {
+        "src": "img/e/cyano/planta-5.webp",
+        "tipo": "Ed. Cielo · cobertura 619 m²"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/cyano/00.webp",
+        "legenda": "Ed. Mare",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/01.webp",
+        "legenda": "Ed. Sabbia",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/02.webp",
+        "legenda": "Ed. Cielo",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/03.webp",
+        "legenda": "Fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/04.webp",
+        "legenda": "Lobby",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/05.webp",
+        "legenda": "Mar da Barra",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/cyano/06.webp",
+        "legenda": "Praia da Barra",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/cyano/07.webp",
+        "legenda": "Kitesurf em frente ao condomínio",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/cyano/08.webp",
+        "legenda": "Piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/09.webp",
+        "legenda": "Piscinas e jardins",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/10.webp",
+        "legenda": "Piscina com raia de 25 m",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/11.webp",
+        "legenda": "Jardins",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/12.webp",
+        "legenda": "Playground",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/13.webp",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/14.webp",
+        "legenda": "Wine bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/15.webp",
+        "legenda": "Jogos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/16.webp",
+        "legenda": "Estudos e reunião",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/17.webp",
+        "legenda": "Piscina climatizada",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/18.webp",
+        "legenda": "Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/19.webp",
+        "legenda": "Massagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/20.webp",
+        "legenda": "Fitness",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/21.webp",
+        "legenda": "Spinning",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/22.webp",
+        "legenda": "Box privativo na garagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/23.webp",
+        "legenda": "Varanda gourmet com vista para o mar",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/cyano/24.webp",
+        "legenda": "Living",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/cyano/25.webp",
+        "legenda": "Sala de jantar",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/cyano/26.webp",
+        "legenda": "Sala",
+        "cat": "apto"
+      }
+    ],
+    "destaques": [
+      "De frente para o mar",
+      "Apenas 45 unidades",
+      "Coberturas de até 889 m²",
+      "Pronto para morar"
+    ],
+    "unidades": [
+      {
+        "tipo": "4q",
+        "nome": "4 suítes",
+        "area": "286 a 381 m²",
+        "preco": null
+      },
+      {
+        "tipo": "4q",
+        "nome": "6 suítes (Ed. Mare)",
+        "area": "871 m²",
+        "preco": null
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura linear",
+        "area": "560 a 889 m²",
+        "preco": null
+      }
+    ],
+    "lazer": [
+      "Piscina com raia de 25 m",
+      "Piscina adulto",
+      "Piscina infantil",
+      "Deck molhado",
+      "Solarium",
+      "Bar da piscina",
+      "Gazebo",
+      "Piscina climatizada",
+      "Spa",
+      "Sauna a vapor",
+      "Massagem",
+      "Fitness",
+      "Spinning",
+      "Squash",
+      "Quadra",
+      "Espaço gourmet",
+      "Varanda gourmet",
+      "Wine bar",
+      "Salão de festas",
+      "Jogos teen",
+      "Terraço teen",
+      "Brinquedoteca",
+      "Terraço kids",
+      "Playground",
+      "Sala de estudos",
+      "Sala de reunião",
+      "Pet place"
+    ],
+    "proximidades": [
+      "Praia da Barra – em frente",
+      "Av. Lúcio Costa",
+      "Av. das Américas",
+      "Restaurantes e serviços da orla da Barra"
+    ]
   }
 ];

@@ -290,7 +290,7 @@
           <h1>${esc(e.nome)} <span>${esc(e.assinatura)}</span></h1>
           <p class="e-claim">${esc(p.titulo || e.chamada)}</p>
           <div class="e-hero-row">
-            <div class="e-price"><small>Unidades a partir de</small><b>${brl(minPreco(e))}</b><small>${esc(tipos)}</small></div>
+            <div class="e-price"><small>${minPreco(e) == null ? "Valores" : "Unidades a partir de"}</small><b>${minPreco(e) == null ? "Sob consulta" : brl(minPreco(e))}</b><small>${esc(tipos)}</small></div>
             <div class="e-hero-cta">
               <button class="btn e-btn-acc" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela e plantas</button>
               <button class="btn btn-wa" type="button" data-lead="${e.slug}">${ICON.wa} WhatsApp</button>
@@ -331,7 +331,7 @@
       <section class="wrap e-section" id="precos">
         <div class="e-head">
           <span class="e-kicker">Plantas e valores</span>
-          <h2>De ${brl(minPreco(e))} a ${brl(maxPreco(e))}</h2>
+          <h2>${minPreco(e) == null ? "Valores sob consulta" : minPreco(e) === maxPreco(e) ? "A partir de " + brl(minPreco(e)) : "De " + brl(minPreco(e)) + " a " + brl(maxPreco(e))}</h2>
         </div>
         <div class="e-plans">${e.unidades.map((u) => `
           <article class="e-plan${u.vendido ? " is-sold" : ""}">
