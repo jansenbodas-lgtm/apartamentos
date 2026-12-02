@@ -13,7 +13,7 @@
     "orygem": "orygem", "concept": "concept", "latitud": "latitud", "we-barra": "we-barra-living",
     "majestic": "majestic", "coupe": "coupe-tower", "in-the-park": "in-the-park", "endless": "endless",
     "wave": "wave-by-yoo", "woods": "woods", "ox": "ox-park", "on-resort": "on-resort",
-    "lpj-jasmim": "living-parque-jardim-lirio", "lpj-orquidea": "living-parque-jardim-lirio", "lpj-lirio": "living-parque-jardim-lirio", "lvp": "living-vista-parque", "like": "rjz-cyrela-like"
+    "lpj-jasmim": "living-parque-jardim-lirio", "lpj-orquidea": "living-parque-jardim-lirio", "lpj-lirio": "living-parque-jardim-lirio", "lvp": "living-vista-parque", "like": "rjz-cyrela-like", "pura": "pura"
   };
   const ST = { pronto: "Pronto", obras: "Em obras", lancamento: "Lançamento" };
   const KIND = { apto: "Apartamento", garden: "Garden", cob: "Cobertura", studio: "Studio", double: "Double suíte", townhouse: "Townhouse" };

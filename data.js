@@ -1401,5 +1401,239 @@ window.EMPREENDIMENTOS = [
       "BRT Transcarioca e Transolímpica",
       "Jeunesse Arena e Parque Olímpico"
     ]
+  },
+  {
+    "slug": "pura",
+    "status": "obras",
+    "entrega": "Junho de 2027",
+    "nome": "Pura",
+    "assinatura": "Ilha Pura",
+    "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+    "bairro": "Barra Olímpica · Ilha Pura",
+    "endereco": "Rua Escritor Rodrigo Melo Franco, 830 – Ilha Pura, Barra da Tijuca, Rio de Janeiro",
+    "chamada": "3 e 4 quartos e coberturas duplex com design Artefacto, de frente para o Parque Ilha Pura e a lagoa.",
+    "descricao": "Quatro edifícios (Vida, Alma, Essência e Cor) com 544 unidades no bairro planejado Ilha Pura, com design de interiores Artefacto e painéis de arte do Coletivo MUDA. Lazer com deck espetáculo, parque aquático, pool houses com piscina privativa, spa, estúdio de música, podcast e club house premium, com acesso direto ao Parque Ilha Pura, de 72 mil m², com paisagismo do escritório Burle Marx.",
+    "cor": "#D2532F",
+    "tema": {
+      "escuro": "#1C2B4A",
+      "acento": "#F08A5D"
+    },
+    "pitch": {
+      "titulo": "O encontro do essencial com o extraordinário.",
+      "desejos": [
+        {
+          "t": "Design Artefacto",
+          "d": "Áreas comuns assinadas pela marca que é referência em design de alto padrão no Brasil há 50 anos."
+        },
+        {
+          "t": "Parque de 72 mil m² na porta",
+          "d": "Acesso direto ao Parque Ilha Pura, com paisagismo Burle Marx e vista para a lagoa."
+        },
+        {
+          "t": "Lazer de resort e de criação",
+          "d": "Parque aquático, pool houses com piscina privativa, spa, estúdio de música e podcast."
+        }
+      ],
+      "escassez": "Fase I com unidades nos edifícios Essência e Cor. As coberturas duplex são poucas por edifício.",
+      "urgencia": "A tabela de lançamento é a melhor condição do empreendimento e muda a cada etapa de vendas.",
+      "fomo": "Ilha Pura é um bairro pronto, com parque, mall e escola a pé. Quem entra na Fase I garante as melhores posições de vista para a lagoa.",
+      "local": "No bairro planejado Ilha Pura, com Ilha Pura Mall, Colégio pH e mercado a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
+    },
+    "capa": "img/e/pura/capa.jpg",
+    "localFoto": "img/e/pura/local.jpg",
+    "plantas": [
+      {
+        "src": "img/e/pura/planta-0.jpg",
+        "tipo": "4 quartos com 2 suítes"
+      },
+      {
+        "src": "img/e/pura/planta-1.jpg",
+        "tipo": "3 quartos"
+      },
+      {
+        "src": "img/e/pura/planta-2.jpg",
+        "tipo": "Cobertura duplex · pavimento inferior"
+      },
+      {
+        "src": "img/e/pura/planta-3.jpg",
+        "tipo": "Cobertura duplex · pavimento superior"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/pura/00.jpg",
+        "legenda": "Fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/pura/01.jpg",
+        "legenda": "Edifícios ao anoitecer",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/pura/02.jpg",
+        "legenda": "Lobby com painel do Coletivo MUDA",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/pura/03.jpg",
+        "legenda": "Ilha Pura e lagoa",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/pura/04.jpg",
+        "legenda": "Lazer visto de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/pura/05.jpg",
+        "legenda": "Parque Ilha Pura, paisagismo Burle Marx",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/pura/06.jpg",
+        "legenda": "Deck espetáculo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/07.jpg",
+        "legenda": "Piscinas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/08.jpg",
+        "legenda": "Pool house com piscina privativa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/09.jpg",
+        "legenda": "Parque aquático e deck",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/10.jpg",
+        "legenda": "Churrasqueiras com forno de pizza",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/11.jpg",
+        "legenda": "Salão de festas adulto",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/12.jpg",
+        "legenda": "Podcast",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/13.jpg",
+        "legenda": "Estúdio de música",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/14.jpg",
+        "legenda": "Club house premium",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/15.jpg",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/16.jpg",
+        "legenda": "Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/17.jpg",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/18.jpg",
+        "legenda": "Sala de spinning",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/pura/19.jpg",
+        "legenda": "Living",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/pura/20.jpg",
+        "legenda": "Design Artefacto",
+        "cat": "apto"
+      }
+    ],
+    "destaques": [
+      "Design Artefacto",
+      "Parque de 72 mil m²",
+      "Vista para a lagoa",
+      "Coberturas duplex até 286 m²"
+    ],
+    "unidades": [
+      {
+        "tipo": "3q",
+        "nome": "3 quartos",
+        "area": "118 a 127 m²",
+        "preco": 1199000
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 quartos com 2 suítes",
+        "area": "124 a 126 m²",
+        "preco": 1259000
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex",
+        "area": "250 a 264 m²",
+        "preco": 2349472
+      }
+    ],
+    "lazer": [
+      "Deck espetáculo",
+      "Parque aquático",
+      "Piscina adulto de 25 m",
+      "Solário",
+      "Pool houses com piscina privativa",
+      "Pool bar",
+      "Fire pit",
+      "Churrasqueiras com forno de pizza",
+      "Spa externo",
+      "Espaço refúgio",
+      "Playground",
+      "Fitness externo",
+      "Pet place",
+      "Acesso ao Parque Ilha Pura",
+      "Spa",
+      "Sauna",
+      "Salão de beleza",
+      "Academia",
+      "Pet care",
+      "Brinquedoteca",
+      "Sala de festas infantis",
+      "Salão de festas teen",
+      "Salão de festas adulto",
+      "Jogos virtuais e analógicos",
+      "Bar central",
+      "Espaço gourmet",
+      "Club house premium",
+      "Estúdio de música",
+      "Podcast",
+      "Sala de reunião",
+      "Chroma key"
+    ],
+    "proximidades": [
+      "Ilha Pura Mall, Colégio pH e mercado – a pé",
+      "Parque Olímpico – próximo",
+      "Av. das Américas – 6 min",
+      "Praia do Recreio – 10 min",
+      "Américas Shopping – 10 min",
+      "Vogue Square – 11 min",
+      "Praia da Barra – 14 min",
+      "Village Mall – 16 min"
+    ]
   }
 ];
