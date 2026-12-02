@@ -11,8 +11,14 @@
   "assets": {
     "directory": "./",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": ["/api/*", "/admin", "/admin.html"]
   },
+  "vars": {
+    // CRM unificado de todos os empreendimentos: os leads do portal vão para lá
+    "CRM_URL": "https://crm.lancamentobarra.com.br"
+  },
+  // mantém as variáveis e segredos criados no painel da Cloudflare (ex.: ADMIN_PASSWORD)
+  "keep_vars": true,
   "d1_databases": [
     {
       "binding": "DB",

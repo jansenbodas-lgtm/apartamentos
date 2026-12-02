@@ -31,7 +31,7 @@
   };
 
   /* ---------- origem do lead (UTM) ---------- */
-  const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid"];
+  const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "gbraid", "wbraid", "fbclid"];
   const utm = (() => {
     let saved = {};
     try { saved = JSON.parse(sessionStorage.getItem("utm") || "{}"); } catch (_) {}
@@ -496,6 +496,7 @@
       busca: (ex && ex.busca) || ultimaBusca,
       origem: utm.utm_source ? [utm.utm_source, utm.utm_medium, utm.utm_campaign].filter(Boolean).join(" / ") : "Site",
       utm,
+      pagina: location.href, referrer: document.referrer || "",
       aceiteContato: $("#f-ok").checked,
       status: "Novo"
     };
