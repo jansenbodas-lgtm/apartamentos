@@ -1635,5 +1635,1023 @@ window.EMPREENDIMENTOS = [
       "Praia da Barra – 14 min",
       "Village Mall – 16 min"
     ]
+  },
+  {
+    "slug": "oro",
+    "status": "obras",
+    "entrega": "Fase I: março de 2027 · Fase II (Alianza): julho de 2027",
+    "nome": "ORO",
+    "assinatura": "Ilha Pura by Ornare",
+    "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+    "cor": "#9A6B3A",
+    "tema": {
+      "escuro": "#3B2A1A",
+      "acento": "#D9B27C"
+    },
+    "chamada": "Apartamentos de 3 e 4 suítes de 171 a 227 m² e coberturas de até 461 m², com marcenaria Ornare e vista para a lagoa.",
+    "descricao": "Edifícios Anklet, Collar, Anillo e Alianza no bairro planejado Ilha Pura, com assinatura de interiores da Ornare. Apartamentos amplos com varanda gourmet e coberturas com piscina privativa, lazer com piscina de raia, spa, sauna, cinema e deck com vista para o Parque Ilha Pura e a Lagoa da Barra.",
+    "pitch": {
+      "titulo": "Raro como uma joia, feito sob medida.",
+      "desejos": [
+        {
+          "t": "Assinatura Ornare",
+          "d": "Marcenaria e design da Ornare, referência em alto padrão no Brasil e no exterior."
+        },
+        {
+          "t": "Vista para a lagoa",
+          "d": "Plantas de 171 a 227 m² voltadas para o Parque Ilha Pura e a Lagoa da Barra."
+        },
+        {
+          "t": "Coberturas com piscina",
+          "d": "Até 461 m² com piscina privativa e terraço para receber."
+        }
+      ],
+      "escassez": "Poucas unidades por andar e coberturas contadas em cada edifício.",
+      "urgencia": "A Fase I entrega em março de 2027: quem fecha agora ainda paga parte da entrada em parcelas antes das chaves.",
+      "fomo": "Apartamentos deste tamanho com vista para a lagoa são raros na Barra. Quando a Fase I for entregue, a escolha de andar e vista será bem menor.",
+      "local": "No ORO, no bairro planejado Ilha Pura, com o Parque Ilha Pura (72 mil m², paisagismo Burle Marx), Ilha Pura Mall, Colégio pH e mercado a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
+    },
+    "unidades": [
+      {
+        "tipo": "3q",
+        "nome": "3 suítes",
+        "area": "171 m²",
+        "preco": 1723156
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes",
+        "area": "178 a 227 m²",
+        "preco": 1784900
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex",
+        "area": "351 a 461 m²",
+        "preco": 3628294
+      }
+    ],
+    "destaques": [
+      "Interiores Ornare",
+      "Vista para a lagoa",
+      "Coberturas até 461 m²",
+      "Parque Ilha Pura"
+    ],
+    "lazer": [
+      "Piscina com raia",
+      "Piscina de lazer",
+      "Pool lounge",
+      "Deck com vista para o parque",
+      "Espaço gourmet",
+      "Salão de jogos",
+      "Cinema",
+      "Brinquedoteca",
+      "Espaço baby",
+      "Playground",
+      "Spa",
+      "Sauna",
+      "Salão de beleza",
+      "Massagem",
+      "Fitness",
+      "Quadra de areia",
+      "Quadra de areia com prainha",
+      "Pet place",
+      "Acesso ao Parque Ilha Pura"
+    ],
+    "proximidades": [
+      "Parque Ilha Pura – acesso direto",
+      "Ilha Pura Mall, Colégio pH e mercado – a pé",
+      "Parque Olímpico – próximo",
+      "Av. das Américas – 6 min",
+      "Praia do Recreio – 10 min",
+      "Américas Shopping – 10 min",
+      "Praia da Barra – 14 min"
+    ],
+    "capa": "img/e/oro/capa.jpg",
+    "localFoto": "img/e/oro/local.jpg",
+    "galeria": [
+      {
+        "src": "img/e/oro/00.jpg",
+        "legenda": "Fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/oro/01.jpg",
+        "legenda": "Edifícios e lazer",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/oro/02.jpg",
+        "legenda": "Pôr do sol sobre a lagoa",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/oro/03.jpg",
+        "legenda": "Parque Ilha Pura",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/oro/04.jpg",
+        "legenda": "Lounge",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/05.jpg",
+        "legenda": "Deck gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/06.jpg",
+        "legenda": "Lazer ao anoitecer",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/07.jpg",
+        "legenda": "Piscina com raia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/08.jpg",
+        "legenda": "Piscinas vistas de cima",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/09.jpg",
+        "legenda": "Pool lounge",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/10.jpg",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/11.jpg",
+        "legenda": "Salão de jogos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/12.jpg",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/13.jpg",
+        "legenda": "Cinema",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/14.jpg",
+        "legenda": "Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/15.jpg",
+        "legenda": "Sauna",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/16.jpg",
+        "legenda": "Fitness",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oro/17.jpg",
+        "legenda": "Living com vista",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/oro/18.jpg",
+        "legenda": "Sala de jantar",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/oro/19.jpg",
+        "legenda": "Quarto",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/oro/20.jpg",
+        "legenda": "Suíte master",
+        "cat": "apto"
+      }
+    ],
+    "plantas": [
+      {
+        "src": "img/e/oro/planta-0.jpg",
+        "tipo": "Anklet · 3 suítes"
+      },
+      {
+        "src": "img/e/oro/planta-1.jpg",
+        "tipo": "Anklet · cobertura duplex"
+      },
+      {
+        "src": "img/e/oro/planta-2.jpg",
+        "tipo": "Anillo · 4 suítes"
+      },
+      {
+        "src": "img/e/oro/planta-3.jpg",
+        "tipo": "Anillo · cobertura duplex"
+      }
+    ],
+    "bairro": "Barra Olímpica · Ilha Pura",
+    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+  },
+  {
+    "slug": "elos",
+    "status": "pronto",
+    "entrega": "Pronto para morar",
+    "nome": "Elos",
+    "assinatura": "Ilha Pura",
+    "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+    "cor": "#1E9BD7",
+    "tema": {
+      "escuro": "#0E3A4F",
+      "acento": "#9BD54A"
+    },
+    "chamada": "2 a 4 quartos e coberturas duplex prontos para morar, com acesso direto ao Parque Ilha Pura.",
+    "descricao": "Cinco edifícios (Íris, Jasmim, Lótus, Agave e Lírio) prontos no bairro planejado Ilha Pura. Plantas de 2 quartos com 86 m², 3 e 4 quartos de 110 a 126 m² e coberturas duplex de até 5 quartos. Lazer com piscina adulto com deck molhado, piscina aquecida, wet play, coworking, pub e acesso direto ao parque.",
+    "pitch": {
+      "titulo": "Pronto para viver tudo o que o Ilha Pura oferece.",
+      "desejos": [
+        {
+          "t": "Pronto para morar",
+          "d": "Assine e mude: sem obra, sem espera e com o bairro já funcionando."
+        },
+        {
+          "t": "Parque na porta",
+          "d": "Acesso direto ao Parque Ilha Pura, com 72 mil m² de verde e lagos."
+        },
+        {
+          "t": "Lazer para todas as idades",
+          "d": "Wet play, brinquedoteca, piscina aquecida, coworking e pub com varanda."
+        }
+      ],
+      "escassez": "Últimas unidades prontas nos cinco edifícios do Elos.",
+      "urgencia": "Imóvel pronto: o financiamento sai em poucas semanas e a mudança é imediata.",
+      "fomo": "Enquanto você espera um lançamento, quem compra no Elos já está morando no Ilha Pura.",
+      "local": "No Elos, no bairro planejado Ilha Pura, com o Parque Ilha Pura (72 mil m², paisagismo Burle Marx), Ilha Pura Mall, Colégio pH e mercado a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
+    },
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 quartos",
+        "area": "86 m²",
+        "preco": 938668
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 quartos",
+        "area": "110 a 125 m²",
+        "preco": 1172477
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 quartos",
+        "area": "123 a 125 m²",
+        "preco": 1224107
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex",
+        "area": "158 a 257 m²",
+        "preco": 1480714
+      }
+    ],
+    "destaques": [
+      "Pronto para morar",
+      "Acesso direto ao parque",
+      "Piscina aquecida",
+      "5 edifícios"
+    ],
+    "lazer": [
+      "Piscina adulto com deck molhado",
+      "Piscina infantil",
+      "Wet play",
+      "Bar da piscina",
+      "Piscina aquecida",
+      "Sauna a vapor",
+      "Área gourmet",
+      "Pub com varanda",
+      "Salão de festas adulto",
+      "Espaço jogos",
+      "Brinquedoteca kids",
+      "Brinquedoteca baby",
+      "Minicidade",
+      "Espaço piquenique",
+      "Tenda zen e redário",
+      "Fitness",
+      "Fitness externo",
+      "Coworking",
+      "Sala de reunião",
+      "Acesso ao Parque Ilha Pura"
+    ],
+    "proximidades": [
+      "Parque Ilha Pura – acesso direto",
+      "Ilha Pura Mall, Colégio pH e mercado – a pé",
+      "Parque Olímpico – próximo",
+      "Av. das Américas – 6 min",
+      "Praia do Recreio – 10 min",
+      "Américas Shopping – 10 min",
+      "Praia da Barra – 14 min"
+    ],
+    "capa": "img/e/elos/capa.jpg",
+    "localFoto": "img/e/elos/local.jpg",
+    "galeria": [
+      {
+        "src": "img/e/elos/00.jpg",
+        "legenda": "Fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/elos/01.jpg",
+        "legenda": "Edifícios",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/elos/02.jpg",
+        "legenda": "Lobby",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/elos/03.jpg",
+        "legenda": "Ilha Pura vista do alto",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/elos/04.jpg",
+        "legenda": "Lagoa",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/elos/05.jpg",
+        "legenda": "Piscinas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/06.jpg",
+        "legenda": "Piscina com deck molhado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/07.jpg",
+        "legenda": "Pergolado da piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/08.jpg",
+        "legenda": "Piscina aquecida",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/09.jpg",
+        "legenda": "Área gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/10.jpg",
+        "legenda": "Pub",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/11.jpg",
+        "legenda": "Espaço jogos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/12.jpg",
+        "legenda": "Minicidade",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/13.jpg",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/14.jpg",
+        "legenda": "Fitness",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/15.jpg",
+        "legenda": "Coworking",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/16.jpg",
+        "legenda": "Sala de reunião",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/elos/17.jpg",
+        "legenda": "Sala",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/elos/18.jpg",
+        "legenda": "Living",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/elos/19.jpg",
+        "legenda": "Sala integrada",
+        "cat": "apto"
+      }
+    ],
+    "plantas": [
+      {
+        "src": "img/e/elos/planta-0.jpg",
+        "tipo": "2 quartos"
+      },
+      {
+        "src": "img/e/elos/planta-1.jpg",
+        "tipo": "3 quartos com 2 suítes"
+      },
+      {
+        "src": "img/e/elos/planta-2.jpg",
+        "tipo": "3 quartos"
+      },
+      {
+        "src": "img/e/elos/planta-3.jpg",
+        "tipo": "4 quartos"
+      },
+      {
+        "src": "img/e/elos/planta-4.jpg",
+        "tipo": "Cobertura duplex"
+      }
+    ],
+    "bairro": "Barra Olímpica · Ilha Pura",
+    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+  },
+  {
+    "slug": "saint-michel",
+    "status": "pronto",
+    "entrega": "Pronto para morar",
+    "nome": "Saint Michel",
+    "assinatura": "Ilha Pura",
+    "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+    "cor": "#7A1F2B",
+    "tema": {
+      "escuro": "#4A1219",
+      "acento": "#C9A35A"
+    },
+    "chamada": "3 e 4 quartos de 131 a 160 m² e coberturas de até 283 m², prontos para morar e interligados ao Parque Ilha Pura.",
+    "descricao": "Cinco edifícios (Bordeaux, Bourgogne, Provence, Alsace e Champagne) prontos em um terreno de 21 mil m², com 476 unidades. Lazer completo com spa e piscina indoor, piscinas externas, espaço gourmet, pub, salão de jogos e acesso direto ao Parque Ilha Pura.",
+    "pitch": {
+      "titulo": "A vida é melhor no plural.",
+      "desejos": [
+        {
+          "t": "Plantas amplas",
+          "d": "3 quartos de 131 a 142 m² e 4 quartos de 160 m², com espaço para a família toda."
+        },
+        {
+          "t": "Spa com piscina indoor",
+          "d": "Bem-estar o ano inteiro, além das piscinas externas com deck."
+        },
+        {
+          "t": "Interligado ao parque",
+          "d": "Do condomínio direto para o Parque Ilha Pura, com 72 mil m² de verde."
+        }
+      ],
+      "escassez": "Restam poucas unidades nos cinco edifícios, e as coberturas são contadas.",
+      "urgencia": "Pronto para morar: você assina, financia e muda em poucas semanas.",
+      "fomo": "Apartamento de 160 m² pronto, com parque na porta, é cada vez mais difícil de encontrar na Barra.",
+      "local": "No Saint Michel, no bairro planejado Ilha Pura, com o Parque Ilha Pura (72 mil m², paisagismo Burle Marx), Ilha Pura Mall, Colégio pH e mercado a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
+    },
+    "unidades": [
+      {
+        "tipo": "3q",
+        "nome": "3 quartos",
+        "area": "134 a 142 m²",
+        "preco": 1219542
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 quartos",
+        "area": "160 m²",
+        "preco": 1574482
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura",
+        "area": "281 m²",
+        "preco": 2242046
+      }
+    ],
+    "destaques": [
+      "Pronto para morar",
+      "Spa com piscina indoor",
+      "Interligado ao parque",
+      "476 unidades"
+    ],
+    "lazer": [
+      "Piscinas externas com deck",
+      "Bar da piscina",
+      "Spa com piscina indoor",
+      "Sauna",
+      "Salão de beleza",
+      "Fitness",
+      "Espaço gourmet",
+      "Salão de festas",
+      "Pub",
+      "Salão de jogos",
+      "Espaço games",
+      "Espaço multiuso",
+      "Brinquedoteca",
+      "Espaço baby",
+      "Playground",
+      "Parque infantil",
+      "Lounge",
+      "Acesso ao Parque Ilha Pura"
+    ],
+    "proximidades": [
+      "Parque Ilha Pura – acesso direto",
+      "Ilha Pura Mall, Colégio pH e mercado – a pé",
+      "Parque Olímpico – próximo",
+      "Av. das Américas – 6 min",
+      "Praia do Recreio – 10 min",
+      "Américas Shopping – 10 min",
+      "Praia da Barra – 14 min"
+    ],
+    "capa": "img/e/saint-michel/capa.jpg",
+    "localFoto": "img/e/saint-michel/local.jpg",
+    "galeria": [
+      {
+        "src": "img/e/saint-michel/00.jpg",
+        "legenda": "Edifícios e lagoa",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/saint-michel/01.jpg",
+        "legenda": "Portaria",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/saint-michel/02.jpg",
+        "legenda": "Lobby",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/saint-michel/03.jpg",
+        "legenda": "Ilha Pura ao anoitecer",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/saint-michel/04.jpg",
+        "legenda": "Lazer visto de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/saint-michel/05.jpg",
+        "legenda": "Piscina à noite",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/06.jpg",
+        "legenda": "Piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/07.jpg",
+        "legenda": "Espaço gourmet externo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/08.jpg",
+        "legenda": "Playground",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/09.jpg",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/10.jpg",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/11.jpg",
+        "legenda": "Salão de jogos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/12.jpg",
+        "legenda": "Fitness",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/13.jpg",
+        "legenda": "Spa com piscina indoor",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/14.jpg",
+        "legenda": "Lounge",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/15.jpg",
+        "legenda": "Pub",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/saint-michel/16.jpg",
+        "legenda": "Living",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/saint-michel/17.jpg",
+        "legenda": "Sala",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/saint-michel/18.jpg",
+        "legenda": "Quarto",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/saint-michel/19.jpg",
+        "legenda": "Suíte",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/saint-michel/20.jpg",
+        "legenda": "Varanda com vista",
+        "cat": "apto"
+      }
+    ],
+    "plantas": [
+      {
+        "src": "img/e/saint-michel/planta-0.jpg",
+        "tipo": "4 quartos"
+      },
+      {
+        "src": "img/e/saint-michel/planta-1.jpg",
+        "tipo": "3 quartos"
+      },
+      {
+        "src": "img/e/saint-michel/planta-2.jpg",
+        "tipo": "Cobertura"
+      }
+    ],
+    "bairro": "Barra Olímpica · Ilha Pura",
+    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+  },
+  {
+    "slug": "millenio",
+    "status": "pronto",
+    "entrega": "Pronto para morar",
+    "nome": "Millenio",
+    "assinatura": "Ilha Pura",
+    "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+    "cor": "#1F3F66",
+    "tema": {
+      "escuro": "#13284A",
+      "acento": "#7FC3D9"
+    },
+    "chamada": "Residencial com 2 suítes de 77 a 83 m², pronto para morar no bairro planejado Ilha Pura.",
+    "descricao": "Três edifícios (Chicago, Singapura e Sydney) com 408 unidades, prontos no Ilha Pura, em um terreno de 11 mil m² com paisagismo de Benedito Abbud. Plantas double suíte de 77 a 83 m², com hall independente para as suítes e home suíte de até 54 m². Lazer com piscinas, fitness, espaço gourmet, bar, salão de jogos, spa, sala de reunião e playground, com o parque e o Ilha Pura Mall a poucos passos.",
+    "pitch": {
+      "titulo": "Duas suítes, pronto para morar, no melhor do Ilha Pura.",
+      "desejos": [
+        {
+          "t": "Duas suítes",
+          "d": "Privacidade para o casal, para quem divide o apartamento ou para receber hóspedes."
+        },
+        {
+          "t": "Pronto para morar",
+          "d": "Mude já, sem obra e sem espera."
+        },
+        {
+          "t": "Ótimo para investir",
+          "d": "Planta compacta e versátil, fácil de alugar no Ilha Pura."
+        }
+      ],
+      "escassez": "Restam poucas unidades nos edifícios Chicago, Singapura e Sydney.",
+      "urgencia": "Imóvel pronto: aluguel ou mudança começam logo após o financiamento.",
+      "fomo": "Cada mês sem o seu imóvel é um mês de aluguel pago para outra pessoa.",
+      "local": "No Millenio, no bairro planejado Ilha Pura, com o Parque Ilha Pura (72 mil m², paisagismo Burle Marx), Ilha Pura Mall, Colégio pH e mercado a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
+    },
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 suítes (double suíte)",
+        "area": "79 a 83 m²",
+        "preco": 784292
+      }
+    ],
+    "destaques": [
+      "Pronto para morar",
+      "2 suítes",
+      "Ideal para investir",
+      "Parque Ilha Pura"
+    ],
+    "lazer": [
+      "Piscina adulto com deck",
+      "Piscina infantil",
+      "Spa externo",
+      "Bar da piscina",
+      "Praça das jabuticabeiras",
+      "Fitness",
+      "Espaço gourmet",
+      "Bar",
+      "Salão de festas",
+      "Salão de jogos",
+      "Spa",
+      "Massagem",
+      "Sala de reunião",
+      "Brinquedoteca",
+      "Playground",
+      "Acesso ao Parque Ilha Pura"
+    ],
+    "proximidades": [
+      "Parque Ilha Pura – acesso direto",
+      "Ilha Pura Mall, Colégio pH e mercado – a pé",
+      "Parque Olímpico – próximo",
+      "Av. das Américas – 6 min",
+      "Praia do Recreio – 10 min",
+      "Américas Shopping – 10 min",
+      "Praia da Barra – 14 min"
+    ],
+    "capa": "img/e/millenio/capa.jpg",
+    "localFoto": "img/e/millenio/local.jpg",
+    "galeria": [
+      {
+        "src": "img/e/millenio/00.jpg",
+        "legenda": "Fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/millenio/01.jpg",
+        "legenda": "Lobby",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/millenio/02.jpg",
+        "legenda": "Hall",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/millenio/03.jpg",
+        "legenda": "Piscinas vistas de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/millenio/04.jpg",
+        "legenda": "Piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/millenio/05.jpg",
+        "legenda": "Fitness",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/millenio/06.jpg",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/millenio/07.jpg",
+        "legenda": "Bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/millenio/08.jpg",
+        "legenda": "Salão de jogos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/millenio/09.jpg",
+        "legenda": "Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/millenio/10.jpg",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/millenio/11.jpg",
+        "legenda": "Massagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/millenio/12.jpg",
+        "legenda": "Sala de reunião",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/millenio/13.jpg",
+        "legenda": "Playground",
+        "cat": "lazer"
+      }
+    ],
+    "plantas": [
+      {
+        "src": "img/e/millenio/planta-0.jpg",
+        "tipo": "2 suítes"
+      },
+      {
+        "src": "img/e/millenio/planta-1.jpg",
+        "tipo": "2 suítes · opção"
+      }
+    ],
+    "bairro": "Barra Olímpica · Ilha Pura",
+    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
+  },
+  {
+    "slug": "viure",
+    "status": "pronto",
+    "entrega": "Pronto para morar",
+    "nome": "Viure",
+    "assinatura": "Ilha Pura",
+    "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+    "cor": "#1E5C66",
+    "tema": {
+      "escuro": "#123A40",
+      "acento": "#E3B65B"
+    },
+    "chamada": "2 quartos de 85 m², pronto para morar no Ilha Pura. 3 quartos e coberturas já 100% vendidos.",
+    "descricao": "Edifícios Dalí, Miró, Picasso e Gaudí, com projeto de arquitetura da Raiar, decoração de Débora Aguiar e paisagismo de Benedito Abbud. Pensado para famílias jovens, com complexo de piscinas, piscina com raia de 25 m, cinema, garage band, espaço office e spa.",
+    "pitch": {
+      "titulo": "Espaços pensados para a família crescer junto.",
+      "desejos": [
+        {
+          "t": "Complexo de piscinas",
+          "d": "Piscina com raia de 25 m, piscina infantil e deck com spa."
+        },
+        {
+          "t": "Lazer para todas as idades",
+          "d": "Cinema, garage band, salão teen, brinquedoteca e playground."
+        },
+        {
+          "t": "Pronto para morar",
+          "d": "Assine e mude, no bairro planejado Ilha Pura."
+        }
+      ],
+      "escassez": "Os 3 quartos e as coberturas já estão 100% vendidos. Restam unidades de 2 quartos.",
+      "urgencia": "Com as outras tipologias esgotadas, os 2 quartos são a última chance de morar no Viure.",
+      "fomo": "Quem esperou ficou sem 3 quartos e sem cobertura. Os últimos 2 quartos vão pelo mesmo caminho.",
+      "local": "No Viure, no bairro planejado Ilha Pura, com o Parque Ilha Pura (72 mil m², paisagismo Burle Marx), Ilha Pura Mall, Colégio pH e mercado a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
+    },
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 quartos",
+        "area": "85 m²",
+        "preco": 890000
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 quartos",
+        "area": "110 a 115 m²",
+        "preco": null,
+        "vendido": true
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex",
+        "area": "157 a 250 m²",
+        "preco": null,
+        "vendido": true
+      }
+    ],
+    "destaques": [
+      "Pronto para morar",
+      "Piscina com raia de 25 m",
+      "Cinema e garage band",
+      "Paisagismo Benedito Abbud"
+    ],
+    "lazer": [
+      "Complexo de piscinas",
+      "Piscina com raia de 25 m",
+      "Piscina infantil",
+      "Deck com spa",
+      "Playground",
+      "Espaço gourmet",
+      "Salão de festas adulto",
+      "Salão teen",
+      "Garage band",
+      "Espaço jogos",
+      "Espaço office",
+      "Cinema",
+      "Festas infantil",
+      "Spa",
+      "Massagem",
+      "Lobby"
+    ],
+    "proximidades": [
+      "Parque Ilha Pura – acesso direto",
+      "Ilha Pura Mall, Colégio pH e mercado – a pé",
+      "Parque Olímpico – próximo",
+      "Av. das Américas – 6 min",
+      "Praia do Recreio – 10 min",
+      "Américas Shopping – 10 min",
+      "Praia da Barra – 14 min"
+    ],
+    "capa": "img/e/viure/capa.jpg",
+    "localFoto": "img/e/viure/local.jpg",
+    "galeria": [
+      {
+        "src": "img/e/viure/00.jpg",
+        "legenda": "Lobby",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/viure/01.jpg",
+        "legenda": "Edifícios e piscinas vistos do alto",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/viure/02.jpg",
+        "legenda": "Complexo de piscinas",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/viure/03.jpg",
+        "legenda": "Piscina com raia de 25 m",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/04.jpg",
+        "legenda": "Piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/05.jpg",
+        "legenda": "Playground",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/06.jpg",
+        "legenda": "Deck com spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/07.jpg",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/08.jpg",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/09.jpg",
+        "legenda": "Salão teen",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/10.jpg",
+        "legenda": "Garage band e jogos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/11.jpg",
+        "legenda": "Espaço office",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/12.jpg",
+        "legenda": "Cinema",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/13.jpg",
+        "legenda": "Festas infantil",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/14.jpg",
+        "legenda": "Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/viure/15.jpg",
+        "legenda": "Massagem",
+        "cat": "lazer"
+      }
+    ],
+    "plantas": [
+      {
+        "src": "img/e/viure/planta-0.jpg",
+        "tipo": "2 quartos"
+      },
+      {
+        "src": "img/e/viure/planta-1.jpg",
+        "tipo": "3 quartos · 100% vendido"
+      },
+      {
+        "src": "img/e/viure/planta-2.jpg",
+        "tipo": "Cobertura duplex · 100% vendido"
+      }
+    ],
+    "bairro": "Barra Olímpica · Ilha Pura",
+    "endereco": "Bairro Ilha Pura – Barra Olímpica, Rio de Janeiro"
   }
 ];
