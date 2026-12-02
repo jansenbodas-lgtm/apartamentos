@@ -118,7 +118,7 @@
       ? TIPOS.map((t) => {
           const us = EMPS.flatMap((e) => e.unidades.filter((u) => u.tipo === t.id && !u.vendido));
           const n = EMPS.filter((e) => e.unidades.some((u) => u.tipo === t.id && !u.vendido)).length;
-          return `<button class="chip" type="button" data-sel="${t.id}" aria-pressed="${state.sel === t.id}" ${n ? "" : "disabled"}><span class="big">${esc(t.label)}</span><small>${qtd(n)}${minOf(us) != null ? " · desde " + brl(minOf(us)) : ""}</small></button>`;
+          return `<button class="chip" type="button" data-sel="${t.id}" aria-pressed="${state.sel === t.id}" ${n ? "" : "disabled"}><span class="big">${esc(t.label)}</span><small>${qtd(n)}${minOf(us) != null ? " · a partir de " + brl(minOf(us)) : ""}</small></button>`;
         }).join("")
       : FAIXAS.map((f) => {
           const n = EMPS.filter((e) => e.unidades.some((u) => u.preco != null && u.preco >= f.min && u.preco < f.max)).length;
@@ -230,7 +230,7 @@
       <article class="card">
         <a class="card-media" href="#${e.slug}" tabindex="-1" aria-hidden="true">
           <span class="media-clip"><img class="card-img" src="${esc(e.capa)}" alt="" loading="lazy"></span>
-          <span class="price-pill">${de != null ? `${state.sel ? "Na sua busca, desde" : "A partir de"} <b>${brl(de)}</b>` : "Valores sob consulta"}</span>
+          <span class="price-pill">${de != null ? `${state.sel ? "Na sua busca, a partir de" : "A partir de"} <b>${brl(de)}</b>` : "Valores sob consulta"}</span>
           <div class="card-over"><h3>${esc(e.nome)}</h3><span>${esc(e.assinatura)}</span></div>
           <div class="thumbs">${thumbsDe(e).map((g) => `<div class="thumb"><img src="${esc(g.src)}" alt="" loading="lazy"></div>`).join("")}</div>
         </a>

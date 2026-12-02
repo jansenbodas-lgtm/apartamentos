@@ -1167,5 +1167,239 @@ window.EMPREENDIMENTOS = [
       "Av. das Américas",
       "BarraShopping e Metrô Jardim Oceânico"
     ]
+  },
+  {
+    "slug": "rjz-cyrela-like",
+    "status": "obras",
+    "entrega": "Ed. Life: abril de 2027",
+    "nome": "RJZ Cyrela Like",
+    "assinatura": "Residencial Club",
+    "incorporadora": "RJZ Cyrela",
+    "bairro": "Barra Olímpica · Estrada Cel. Pedro Corrêa",
+    "endereco": "Estrada Cel. Pedro Corrêa, 140 – Barra Olímpica, Rio de Janeiro",
+    "chamada": "2 e 3 quartos e coberturas duplex num clube residencial com mais de 6 mil m² de lazer, a minutos do Shopping Metropolitano.",
+    "descricao": "Quatro edifícios (Fun, Music, Sunset e Life) com 714 unidades e mais de 6 mil m² de lazer, com piscina de raia de 25 m, spa, quadras e espaços para todas as idades. Três edifícios já estão prontos e o Ed. Life entrega em abril de 2027. Shuttle exclusivo para moradores até o metrô, a praia e o Shopping Metropolitano.",
+    "cor": "#9C4A2C",
+    "tema": {
+      "escuro": "#4A2316",
+      "acento": "#E3B27A"
+    },
+    "pitch": {
+      "titulo": "Viva momentos. Compartilhe emoções.",
+      "desejos": [
+        {
+          "t": "Clube residencial completo",
+          "d": "Mais de 6 mil m² de lazer com piscina de raia de 25 m, spa, quadras, salão de festas e brinquedoteca."
+        },
+        {
+          "t": "Shuttle para metrô, praia e shopping",
+          "d": "Transporte exclusivo para moradores, sem depender do carro no dia a dia."
+        },
+        {
+          "t": "Coberturas duplex com piscina",
+          "d": "Até 168 m² com terraço para receber a família e os amigos."
+        }
+      ],
+      "escassez": "Último edifício do condomínio: o Ed. Life é a última chance de comprar no Like na planta.",
+      "urgencia": "A entrega é em abril de 2027. Quem fecha agora ainda paga sinal e parcela única antes das chaves.",
+      "fomo": "Os três primeiros edifícios já estão prontos e habitados. Quando o Ed. Life for entregue, o Like estará 100% vendido.",
+      "local": "Na Estrada Cel. Pedro Corrêa, 140, na Barra Olímpica, perto do Shopping Metropolitano, do Riocentro, do Colégio Marista São José, da Perinatal e do BRT Transcarioca e Transolímpica."
+    },
+    "capa": "img/e/rjz-cyrela-like/capa.jpg",
+    "localFoto": "img/e/rjz-cyrela-like/local.jpg",
+    "plantas": [
+      {
+        "src": "img/e/rjz-cyrela-like/planta-0.jpg",
+        "tipo": "2 quartos"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/planta-1.jpg",
+        "tipo": "3 quartos"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/planta-2.jpg",
+        "tipo": "Garden 2 e 3 quartos · 100% vendido"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/planta-3.jpg",
+        "tipo": "Cobertura duplex 2 ou 3 quartos"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/planta-4.jpg",
+        "tipo": "Cobertura duplex 3 quartos"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/rjz-cyrela-like/00.jpg",
+        "legenda": "Fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/01.jpg",
+        "legenda": "Edifício e piscina",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/02.jpg",
+        "legenda": "Fachada ao anoitecer",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/03.jpg",
+        "legenda": "Acesso",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/04.jpg",
+        "legenda": "Lazer visto de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/05.jpg",
+        "legenda": "Piscina com raia de 25 m",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/06.jpg",
+        "legenda": "Piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/07.jpg",
+        "legenda": "Deck e piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/08.jpg",
+        "legenda": "Solarium",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/09.jpg",
+        "legenda": "Churrasqueira",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/10.jpg",
+        "legenda": "Alameda ao anoitecer",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/11.jpg",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/12.jpg",
+        "legenda": "Fitness",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/13.jpg",
+        "legenda": "Playground",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/14.jpg",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/15.jpg",
+        "legenda": "Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/16.jpg",
+        "legenda": "Sala",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/17.jpg",
+        "legenda": "Sala integrada",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/18.jpg",
+        "legenda": "Quarto",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/19.jpg",
+        "legenda": "Varanda",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/20.jpg",
+        "legenda": "Living",
+        "cat": "apto"
+      },
+      {
+        "src": "img/e/rjz-cyrela-like/21.jpg",
+        "legenda": "Garden",
+        "cat": "apto"
+      }
+    ],
+    "destaques": [
+      "Mais de 6 mil m² de lazer",
+      "Shuttle para metrô e praia",
+      "3 edifícios prontos",
+      "714 unidades"
+    ],
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 quartos",
+        "area": "64 m²",
+        "preco": 604465
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 quartos",
+        "area": "77 m²",
+        "preco": 731430
+      },
+      {
+        "tipo": "garden",
+        "nome": "Garden 2 e 3 quartos",
+        "area": "96 a 122 m²",
+        "preco": null,
+        "vendido": true
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex",
+        "area": "162 a 168 m²",
+        "preco": 1256453
+      }
+    ],
+    "lazer": [
+      "Piscina com raia de 25 m",
+      "Piscina infantil",
+      "Deck molhado",
+      "Solarium",
+      "Spa",
+      "Churrasqueiras e forno de pizza",
+      "Salão de festas",
+      "Espaço gourmet",
+      "Fitness",
+      "Brinquedoteca",
+      "Play aventura",
+      "Playground",
+      "Quadra de areia",
+      "Quadra recreativa",
+      "Alamedas e jardins",
+      "Espelho d'água",
+      "Bicicletário"
+    ],
+    "proximidades": [
+      "Shopping Metropolitano Barra",
+      "Riocentro",
+      "Colégio Marista São José",
+      "Perinatal e Hospital Sarah",
+      "BRT Transcarioca e Transolímpica",
+      "Jeunesse Arena e Parque Olímpico"
+    ]
   }
 ];
