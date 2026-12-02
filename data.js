@@ -2082,7 +2082,7 @@ window.EMPREENDIMENTOS = [
       }
     ],
     "bairro": "Barra Olímpica · Ilha Pura",
-    "endereco": "Av. Salvador Allende, 3200 – Ilha Pura, Barra Olímpica, Rio de Janeiro"
+    "endereco": "Rua Escritor Rodrigo Melo Franco, 580 – Ilha Pura, Barra Olímpica, Rio de Janeiro – CEP 22783-124"
   },
   {
     "slug": "saint-michel",
@@ -2841,6 +2841,6 @@ window.EMPREENDIMENTOS = [
       "Praia da Barra – 15 min"
     ],
     "bairro": "Barra Olímpica · Ilha Pura",
-    "endereco": "Av. Salvador Allende, 3200 – Ilha Pura, Barra Olímpica, Rio de Janeiro"
+    "endereco": "Av. Abraham Medina, 655 – Ilha Pura, Barra Olímpica, Rio de Janeiro – CEP 22783-123"
   }
 ];
