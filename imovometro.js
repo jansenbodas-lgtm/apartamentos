@@ -76,7 +76,7 @@
   let FG = false, items = [], tab = "todos", ctxResumo = "";
 
   function areaRange(us) { const a = us.map((u) => u.a); const lo = Math.min(...a), hi = Math.max(...a); return lo === hi ? fa(lo) + " m²" : fa(lo) + " a " + fa(hi) + " m²"; }
-  function typos(us) { return [...new Set(us.map((u) => u.k === "apto" ? (u.q ? u.q + " quartos" : "Apartamento") : (KIND[u.k] + (u.q && u.k !== "studio" && u.k !== "double" ? " " + u.q + "Q" : ""))))]; }
+  function typos(us) { return [...new Set(us.map((u) => u.k === "apto" ? (u.q ? u.q + (u.q === 1 ? " quarto" : " quartos") : "Apartamento") : (KIND[u.k] + (u.q && u.k !== "studio" && u.k !== "double" ? " " + u.q + "Q" : ""))))]; }
 
   function card(it, idx) {
     const p = it.p, us = it.us, m = us.reduce((x, y) => y.pr < x.pr ? y : x), pg = PAGINA[p.id];
@@ -175,7 +175,7 @@
       const k = +b.dataset.imo;
       if (k < 0) return window.openLead("geral", "", { busca: ctxResumo });
       const it = items[k], u = it.cheap, pg = PAGINA[it.p.id];
-      const tipo = (u.k === "apto" ? (u.q ? u.q + " quartos" : "Apartamento") : KIND[u.k]) + " · " + fa(u.a) + " m²";
+      const tipo = (u.k === "apto" ? (u.q ? u.q + (u.q === 1 ? " quarto" : " quartos") : "Apartamento") : KIND[u.k]) + " · " + fa(u.a) + " m²";
       window.openLead(pg || "imo", tipo, { nome: it.p.n, slug: pg || "imo-" + it.p.id, busca: `${ctxResumo} · ${u.tw}, unidade ${u.un} (${brl(u.pr)})` });
     });
     q("#fImo").addEventListener("submit", (e) => { e.preventDefault(); calc(); });
