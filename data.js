@@ -9252,5 +9252,498 @@ window.EMPREENDIMENTOS = [
       "Hospital Sarah e Barra D'Or",
       "Transolímpica e Linha Amarela"
     ]
+  },
+  {
+    "slug": "arte-botanica",
+    "status": "obras",
+    "entrega": "Maio de 2028",
+    "nome": "Arte Botânica",
+    "assinatura": "Cidade Arte",
+    "incorporadora": "Calper",
+    "bairro": "Barra Olímpica · Cidade Arte",
+    "endereco": "Avenida Antônio Gallotti, 2.4 SE – Cidade Arte, Barra Olímpica, Rio de Janeiro",
+    "cor": "#4E6B3A",
+    "tema": {
+      "escuro": "#1F2A17",
+      "acento": "#D6E4B8"
+    },
+    "chamada": "2 e 3 quartos com suíte, townhouses de 2 e 4 quartos e coberturas duplex de 60 a 163 m², com parque aquático e mais de 8 mil m² de verde e lazer.",
+    "descricao": "Quatro edifícios na 2ª quadra do Cidade Arte, o bairro planejado da Calper na Barra Olímpica, com jardineiras na fachada e o paisagismo da Mata Atlântica como protagonista. Apartamentos de 2 e 3 quartos com suíte e varanda, townhouses com pé-direito duplo e terraço, up gardens, coberturas duplex e lojas na esquina do projeto. Parque aquático com piscina com raia de 25 m, piscina infantil com toboágua, spa, academia, home cinema, espaço gamer e coworking. Obra pelo regime de Gestão Compartilhada da Calper (preço de custo).",
+    "pitch": {
+      "titulo": "A natureza da Mata Atlântica para dentro da sua vida.",
+      "desejos": [
+        {
+          "t": "Parque aquático",
+          "d": "Piscina adulto, raia de 25 m, deck molhado, biribol e piscina infantil com toboágua, com vista para a Pedra da Gávea."
+        },
+        {
+          "t": "Fachada verde",
+          "d": "Jardineiras em todos os andares, grandes vãos de vidro e mais de 8 mil m² de verde e lazer."
+        },
+        {
+          "t": "Bairro planejado Cidade Arte",
+          "d": "Segurança integrada, comércio em todas as quadras e transporte até o metrô Jardim Oceânico."
+        }
+      ],
+      "escassez": "Restam 30 unidades nos quatro blocos na tabela de dezembro de 2026.",
+      "urgencia": "Tabela de dezembro de 2026, direto com a construtora: 10% de sinal, 35% em 17 mensais, 30% em 3 intermediárias e 25% em parcela única em maio de 2028, com reajuste pelo INCC.",
+      "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
+      "local": "Na Avenida Antônio Gallotti, dentro do Cidade Arte, a 6 minutos do Parque Olímpico e do Centro Internacional Sarah, a 5 minutos da Av. Ayrton Senna e a 10 minutos da Transolímpica."
+    },
+    "capa": "img/e/arte-botanica/capa.webp",
+    "localFoto": "img/e/arte-botanica/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/arte-botanica/planta-0.webp",
+        "tipo": "Masterplan do PUC e do térreo"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/arte-botanica/00.webp",
+        "legenda": "Fachada do Arte Botânica",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-botanica/01.webp",
+        "legenda": "Jardineiras na fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-botanica/02.webp",
+        "legenda": "Pórtico do Cidade Arte",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-botanica/03.webp",
+        "legenda": "Comércio no térreo",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-botanica/04.webp",
+        "legenda": "Alameda do Cidade Arte",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-botanica/05.webp",
+        "legenda": "Cidade Arte",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-botanica/06.webp",
+        "legenda": "Vista da varanda para o parque aquático",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-botanica/07.webp",
+        "legenda": "Parque aquático",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/08.webp",
+        "legenda": "Piscina infantil com toboágua",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/09.webp",
+        "legenda": "Piscina com raia de 25 m",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/10.webp",
+        "legenda": "Piscina adulto",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/11.webp",
+        "legenda": "Quadra de areia e beach tennis",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/12.webp",
+        "legenda": "Churrasqueira",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/13.webp",
+        "legenda": "Play kids",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/14.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/15.webp",
+        "legenda": "Spa com sauna e espaço massagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/16.webp",
+        "legenda": "Salão de festas com lounge externo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/17.webp",
+        "legenda": "Espaço gamer",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/18.webp",
+        "legenda": "Salão de jogos adulto",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/19.webp",
+        "legenda": "Home cinema",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/20.webp",
+        "legenda": "Coworking",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-botanica/21.webp",
+        "legenda": "Townhouse com terraço",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/arte-botanica/22.webp",
+        "legenda": "Terraço da cobertura duplex",
+        "cat": "apartamento"
+      }
+    ],
+    "destaques": [
+      "Parque aquático com raia de 25 m",
+      "Fachada com jardineiras",
+      "Preço de custo (Gestão Compartilhada)",
+      "Calper"
+    ],
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 quartos com suíte",
+        "area": "60 a 61 m²",
+        "preco": 514920
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 quartos com suíte",
+        "area": "74 m²",
+        "preco": 717260
+      },
+      {
+        "tipo": "casa",
+        "nome": "Townhouse 2 quartos",
+        "area": "103 a 122 m²",
+        "preco": 904953,
+        "tipos": [
+          "2q"
+        ],
+        "grupo": "Townhouses"
+      },
+      {
+        "tipo": "casa",
+        "nome": "Townhouse 2 quartos com subsolo",
+        "area": "163 m²",
+        "preco": 1508770,
+        "tipos": [
+          "2q"
+        ],
+        "grupo": "Townhouses"
+      },
+      {
+        "tipo": "casa",
+        "nome": "Townhouse 4 quartos com jirau",
+        "area": "126 a 144 m²",
+        "preco": 998296,
+        "tipos": [
+          "4q"
+        ],
+        "grupo": "Townhouses"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex 2 quartos",
+        "area": "120 m²",
+        "preco": 1207660,
+        "tipos": [
+          "2q"
+        ],
+        "grupo": "Coberturas duplex"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex 3 quartos",
+        "area": "145 m²",
+        "preco": 1396790,
+        "tipos": [
+          "3q"
+        ],
+        "grupo": "Coberturas duplex"
+      },
+      {
+        "tipo": "loja",
+        "nome": "Lojas",
+        "area": "76 a 98 m²",
+        "preco": 870704
+      }
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Bloco 1",
+        "unidade": "107",
+        "tipologia": "Townhouse 2 quartos com subsolo",
+        "area": "163,06 m²",
+        "preco": 1508770
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1210",
+        "tipologia": "Cobertura duplex 2 quartos",
+        "area": "119,70 m²",
+        "preco": 1252790
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "102",
+        "tipologia": "Townhouse 4 quartos com jirau",
+        "area": "130,07 m²",
+        "preco": 1043075
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "103",
+        "tipologia": "Townhouse 4 quartos com jirau",
+        "area": "143,45 m²",
+        "preco": 1143390
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "104",
+        "tipologia": "Townhouse 4 quartos com jirau",
+        "area": "129,96 m²",
+        "preco": 1042282
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "106",
+        "tipologia": "Townhouse 4 quartos com jirau",
+        "area": "125,85 m²",
+        "preco": 998296
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "108",
+        "tipologia": "Townhouse 2 quartos",
+        "area": "121,94 m²",
+        "preco": 956215
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "301",
+        "tipologia": "3 quartos",
+        "area": "73,60 m²",
+        "preco": 868920
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "412",
+        "tipologia": "2 quartos",
+        "area": "59,76 m²",
+        "preco": 549792
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "501",
+        "tipologia": "3 quartos",
+        "area": "73,60 m²",
+        "preco": 873340
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "607",
+        "tipologia": "3 quartos",
+        "area": "73,60 m²",
+        "preco": 867840
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "1210",
+        "tipologia": "Cobertura duplex 2 quartos",
+        "area": "119,70 m²",
+        "preco": 1207660
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "102",
+        "tipologia": "Townhouse 4 quartos com jirau",
+        "area": "130,40 m²",
+        "preco": 1041121
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "103",
+        "tipologia": "Townhouse 4 quartos com jirau",
+        "area": "143,67 m²",
+        "preco": 1128511
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "104",
+        "tipologia": "Townhouse 4 quartos com jirau",
+        "area": "130,13 m²",
+        "preco": 1039310
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "107",
+        "tipologia": "Townhouse 4 quartos com jirau",
+        "area": "137,65 m²",
+        "preco": 1084633
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "108",
+        "tipologia": "Townhouse 4 quartos com jirau",
+        "area": "136,96 m²",
+        "preco": 1102378
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "109",
+        "tipologia": "Townhouse 2 quartos",
+        "area": "103,27 m²",
+        "preco": 904953
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "110",
+        "tipologia": "Townhouse 2 quartos",
+        "area": "103,27 m²",
+        "preco": 911819
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "111",
+        "tipologia": "Townhouse 4 quartos com jirau",
+        "area": "137,82 m²",
+        "preco": 1100916
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "301",
+        "tipologia": "3 quartos",
+        "area": "73,60 m²",
+        "preco": 738840
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "405",
+        "tipologia": "2 quartos",
+        "area": "61,30 m²",
+        "preco": 514920
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "407",
+        "tipologia": "3 quartos",
+        "area": "73,60 m²",
+        "preco": 717260
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "508",
+        "tipologia": "3 quartos",
+        "area": "73,60 m²",
+        "preco": 778820
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "807",
+        "tipologia": "3 quartos",
+        "area": "73,60 m²",
+        "preco": 794895
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1201",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "145,37 m²",
+        "preco": 1396790
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "C",
+        "tipologia": "Loja",
+        "area": "97,90 m²",
+        "preco": 1163990
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "D",
+        "tipologia": "Loja",
+        "area": "76,49 m²",
+        "preco": 879429
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "E",
+        "tipologia": "Loja",
+        "area": "75,71 m²",
+        "preco": 870704
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "F",
+        "tipologia": "Loja",
+        "area": "77,27 m²",
+        "preco": 887142
+      }
+    ],
+    "lazer": [
+      "Piscina adulto",
+      "Solarium",
+      "Piscina com raia de 25 m",
+      "Deck molhado",
+      "Biribol",
+      "Piscina infantil com toboágua",
+      "Bar da piscina*",
+      "Play teen",
+      "Play kids",
+      "Quadra de areia recreativa",
+      "Quadra poliesportiva recreativa",
+      "Churrasqueiras",
+      "Lounge externo",
+      "Pet place",
+      "Pet care",
+      "Coworking",
+      "Academia",
+      "Fitness externo",
+      "Salão de festas com lounge externo",
+      "Brinquedoteca",
+      "Espaço redes sociais",
+      "Salão de jogos adulto",
+      "Home cinema",
+      "Sala multiuso",
+      "Espaço gamer",
+      "Sauna",
+      "Espaço massagem",
+      "Spa com espaço repouso",
+      "Lavanderia compartilhada*",
+      "Espaço ferramentas compartilhadas",
+      "Take it*",
+      "Guarda-entregas"
+    ],
+    "proximidades": [
+      "Parque Olímpico – 6 min",
+      "Centro Internacional Sarah – 6 min",
+      "Av. Ayrton Senna – 5 min",
+      "Via Parque Shopping – 7 min",
+      "Transolímpica – 10 min",
+      "Riocentro e Farmasi Arena"
+    ]
   }
 ];
