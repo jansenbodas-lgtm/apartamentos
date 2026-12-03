@@ -37,8 +37,11 @@ window.TIPOLOGIAS = [
   { id: "2q",        label: "2 quartos" },
   { id: "3q",        label: "3 quartos" },
   { id: "4q",        label: "4 quartos" },
+  { id: "5q",        label: "5 quartos" },
+  { id: "6q",        label: "6 quartos" },
   { id: "garden",    label: "Garden" },
-  { id: "cobertura", label: "Cobertura" }
+  { id: "cobertura", label: "Cobertura" },
+  { id: "casa",      label: "Casa" }
 ];
 
 /* =========================================================================
@@ -3160,7 +3163,7 @@ window.EMPREENDIMENTOS = [
         "preco": 10500000
       },
       {
-        "tipo": "4q",
+        "tipo": "6q",
         "nome": "6 suítes (Ed. Mare)",
         "area": "871 m²",
         "preco": 42000000
@@ -3643,16 +3646,22 @@ window.EMPREENDIMENTOS = [
     ],
     "unidades": [
       {
-        "tipo": "3q",
+        "tipo": "casa",
         "nome": "Casa de 3 suítes",
         "area": "324 a 435 m²",
-        "preco": 4975460
+        "preco": 4975460,
+        "tipos": [
+          "3q"
+        ]
       },
       {
-        "tipo": "4q",
+        "tipo": "casa",
         "nome": "Casa de 4 suítes",
         "area": "365 a 580 m²",
-        "preco": 5666150
+        "preco": 5666150,
+        "tipos": [
+          "4q"
+        ]
       }
     ],
     "lazer": [
@@ -4363,70 +4372,95 @@ window.EMPREENDIMENTOS = [
         "tipo": "4q",
         "nome": "4 suítes · Ed. Acqua e Luce",
         "area": "262 m² · 3 vagas",
-        "preco": 7800000
+        "preco": 7800000,
+        "grupo": "4 suítes"
       },
       {
         "tipo": "4q",
         "nome": "4 suítes · Ed. Acqua e Alba",
         "area": "305 m² · 4 vagas",
         "preco": 11300000,
-        "precoLabel": "valor médio"
+        "precoLabel": "valor médio",
+        "grupo": "4 suítes"
       },
       {
         "tipo": "4q",
         "nome": "4 suítes · Ed. Freschezza, Acqua e Alba",
         "area": "319 m² · 4 vagas",
         "preco": 13000000,
-        "precoLabel": "valor médio"
+        "precoLabel": "valor médio",
+        "grupo": "4 suítes"
       },
       {
         "tipo": "4q",
         "nome": "4 suítes · Ed. Brezza, Aria e Orlo",
         "area": "411 m² · 4 vagas",
         "preco": 15900000,
-        "precoLabel": "valor médio"
+        "precoLabel": "valor médio",
+        "grupo": "4 suítes"
       },
       {
-        "tipo": "4q",
+        "tipo": "5q",
         "nome": "5 suítes · Ed. Sole e Mare",
         "area": "507 m² · 5 vagas",
         "preco": 27800000,
-        "precoLabel": "valor médio"
+        "precoLabel": "valor médio",
+        "grupo": "5 suítes"
       },
       {
         "tipo": "cobertura",
         "nome": "Penthouse 5 suítes · Ed. Luce",
         "area": "524 m² · 5 vagas",
         "preco": 17500000,
-        "precoLabel": "valor"
+        "precoLabel": "valor",
+        "grupo": "Coberturas",
+        "tipos": [
+          "5q"
+        ]
       },
       {
         "tipo": "cobertura",
         "nome": "Penthouse 5 suítes · Ed. Alba",
         "area": "635 m² · 5 vagas",
         "preco": 25000000,
-        "precoLabel": "valor médio"
+        "precoLabel": "valor médio",
+        "grupo": "Coberturas",
+        "tipos": [
+          "5q"
+        ]
       },
       {
         "tipo": "cobertura",
         "nome": "Penthouse 5 suítes · Ed. Freschezza",
         "area": "660 m² · 5 vagas",
         "preco": 27000000,
-        "precoLabel": "valor"
+        "precoLabel": "valor",
+        "grupo": "Coberturas",
+        "tipos": [
+          "5q"
+        ]
       },
       {
         "tipo": "cobertura",
         "nome": "Penthouse 5 suítes · Ed. Brezza, Aria e Orlo",
         "area": "830 m² · 5 vagas",
         "preco": 32000000,
-        "precoLabel": "valor médio"
+        "precoLabel": "valor médio",
+        "grupo": "Coberturas",
+        "tipos": [
+          "5q"
+        ]
       },
       {
         "tipo": "cobertura",
         "nome": "Penthouse 6 suítes · Ed. Sole ou Mare",
         "area": "1.042 m² · 6 vagas",
         "preco": 59800000,
-        "precoLabel": "valor"
+        "precoLabel": "valor",
+        "grupo": "Coberturas",
+        "tipos": [
+          "6q"
+        ]
       }
     ],
     "lazer": [
