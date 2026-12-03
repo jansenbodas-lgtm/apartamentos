@@ -8633,5 +8633,341 @@ window.EMPREENDIMENTOS = [
       "Aeroporto de Jacarepaguá",
       "Praia da Barra"
     ]
+  },
+  {
+    "slug": "murano",
+    "status": "obras",
+    "entrega": "Julho de 2027",
+    "nome": "Murano",
+    "assinatura": "Residencial",
+    "incorporadora": "Calper",
+    "bairro": "Barra Olímpica · Parque Frans Krajcberg",
+    "endereco": "Av. Salvador Allende – Barra Olímpica, Rio de Janeiro",
+    "cor": "#3E5560",
+    "tema": {
+      "escuro": "#1B262C",
+      "acento": "#C9DCE3"
+    },
+    "chamada": "2 e 3 quartos com suíte, de 54 a 119 m², com varanda com fechamento de vidro e rooftop com piscina de borda infinita, ao lado do Parque Frans Krajcberg.",
+    "descricao": "Três blocos da Calper na Barra Olímpica, ao lado do Parque Frans Krajcberg, com mais de 72 mil m², lagos e ciclovia. Apartamentos de 2 e 3 quartos com suíte e varanda entregue com fechamento de vidro, todos com vaga. Rooftop com piscina de borda infinita e deck molhado, piscina infantil, bar da piscina, sauna, churrasqueira e salão de festas gourmet, e no térreo academia, coworking, salão de jogos, quadra recreativa, brinquedoteca, play kids, pet place e minimercado. Projeto de Casé Lima, com obra por Gestão Compartilhada (preço de custo).",
+    "pitch": {
+      "titulo": "A excelência em evolução.",
+      "desejos": [
+        {
+          "t": "Ao lado do Parque Frans Krajcberg",
+          "d": "Mais de 72 mil m² de lazer com lagos, ciclovia e paisagismo, na porta de casa."
+        },
+        {
+          "t": "Rooftop com borda infinita",
+          "d": "Piscina com deck molhado, bar da piscina, sauna e churrasqueira com vista para a Barra Olímpica."
+        },
+        {
+          "t": "Facilities completas",
+          "d": "Coworking, minimercado, lavanderia compartilhada, ônibus privativo até o metrô Jardim Oceânico e carrinho de golfe."
+        }
+      ],
+      "escassez": "Restam 14 unidades nos três blocos na tabela de dezembro de 2026.",
+      "urgencia": "Tabela de dezembro de 2026, direto com a construtora. Bloco 1: 10% de sinal, 32,5% em 6 mensais, 32,5% em intermediária em março de 2027 e 25% em julho de 2027. Bloco 3: 75% de sinal e 25% em parcela única.",
+      "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
+      "local": "Na Barra Olímpica, com acesso pela Av. Salvador Allende e pela Estrada dos Bandeirantes, perto do Parque Olímpico, do Riocentro, do Shopping Metropolitano, da Transolímpica e da Linha Amarela."
+    },
+    "capa": "img/e/murano/capa.webp",
+    "localFoto": "img/e/murano/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/murano/planta-0.webp",
+        "tipo": "Planta-tipo das colunas 1 e 2"
+      },
+      {
+        "src": "img/e/murano/planta-1.webp",
+        "tipo": "Planta-tipo das colunas 3 e 4"
+      },
+      {
+        "src": "img/e/murano/planta-2.webp",
+        "tipo": "Planta-tipo da coluna 5"
+      },
+      {
+        "src": "img/e/murano/planta-3.webp",
+        "tipo": "Planta-tipo das colunas 6 e 7"
+      },
+      {
+        "src": "img/e/murano/planta-4.webp",
+        "tipo": "Planta-tipo da coluna 8"
+      },
+      {
+        "src": "img/e/murano/planta-5.webp",
+        "tipo": "Planta-tipo das colunas 9 e 10"
+      },
+      {
+        "src": "img/e/murano/planta-6.webp",
+        "tipo": "Masterplan do térreo"
+      },
+      {
+        "src": "img/e/murano/planta-7.webp",
+        "tipo": "Masterplan do rooftop"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/murano/00.webp",
+        "legenda": "Fachada do Murano",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/murano/01.webp",
+        "legenda": "Edifícios ao anoitecer",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/murano/02.webp",
+        "legenda": "Fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/murano/03.webp",
+        "legenda": "Controle de acesso",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/murano/04.webp",
+        "legenda": "Lobby",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/murano/05.webp",
+        "legenda": "Parque Frans Krajcberg, ao lado",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/murano/06.webp",
+        "legenda": "Piscina com borda infinita no rooftop",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/07.webp",
+        "legenda": "Rooftop à noite",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/08.webp",
+        "legenda": "Espaço take it",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/09.webp",
+        "legenda": "Churrasqueira",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/10.webp",
+        "legenda": "Salão de festas gourmet com lounge externo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/11.webp",
+        "legenda": "Salão de festas gourmet e coworking no térreo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/12.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/13.webp",
+        "legenda": "Quadra recreativa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/14.webp",
+        "legenda": "Salão de jogos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/15.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/16.webp",
+        "legenda": "Play kids",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/17.webp",
+        "legenda": "Pet place",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/18.webp",
+        "legenda": "Coworking",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/19.webp",
+        "legenda": "Ônibus privativo até o metrô Jardim Oceânico",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/murano/20.webp",
+        "legenda": "Espaço ferramentas compartilhadas",
+        "cat": "lazer"
+      }
+    ],
+    "destaques": [
+      "Ao lado do Parque Frans Krajcberg",
+      "Rooftop com borda infinita",
+      "Preço de custo (Gestão Compartilhada)",
+      "Calper"
+    ],
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 quartos com suíte",
+        "area": "54 a 56 m²",
+        "preco": 429760
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 quartos com suíte",
+        "area": "61 a 119 m²",
+        "preco": 471725
+      }
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Bloco 1",
+        "unidade": "407",
+        "tipologia": "3 quartos",
+        "area": "66,15 m²",
+        "preco": 555038
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "502",
+        "tipologia": "3 quartos",
+        "area": "60,75 m²",
+        "preco": 526695
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1607",
+        "tipologia": "3 quartos",
+        "area": "66,15 m²",
+        "preco": 631349
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "210",
+        "tipologia": "2 quartos",
+        "area": "55,83 m²",
+        "preco": 457830
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "708",
+        "tipologia": "2 quartos",
+        "area": "53,58 m²",
+        "preco": 429760
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "1003",
+        "tipologia": "2 quartos",
+        "area": "55,65 m²",
+        "preco": 440975
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "1110",
+        "tipologia": "2 quartos",
+        "area": "55,83 m²",
+        "preco": 568305
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "1302",
+        "tipologia": "3 quartos",
+        "area": "60,75 m²",
+        "preco": 592086
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "106",
+        "tipologia": "3 quartos",
+        "area": "66,30 m²",
+        "preco": 471725
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "201",
+        "tipologia": "3 quartos",
+        "area": "60,75 m²",
+        "preco": 518722
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "507",
+        "tipologia": "3 quartos",
+        "area": "66,15 m²",
+        "preco": 538980
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1102",
+        "tipologia": "3 quartos",
+        "area": "60,75 m²",
+        "preco": 566556
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1202",
+        "tipologia": "3 quartos",
+        "area": "60,75 m²",
+        "preco": 589579
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1701",
+        "tipologia": "3 quartos",
+        "area": "119,22 m²",
+        "preco": 812060
+      }
+    ],
+    "lazer": [
+      "Piscina com borda infinita no rooftop",
+      "Deck molhado",
+      "Piscina infantil",
+      "Bar da piscina*",
+      "Sauna a vapor e espaço relax",
+      "Churrasqueira",
+      "Churrasqueira com forno de pizza",
+      "Salão de festas gourmet com lounge externo",
+      "Academia",
+      "Coworking",
+      "Salão de jogos",
+      "Quadra recreativa",
+      "Brinquedoteca",
+      "Play kids",
+      "Pet place",
+      "Área de convivência",
+      "Minimercado*",
+      "Lavanderia compartilhada*",
+      "Espaço take it",
+      "Espaço ferramentas compartilhadas",
+      "Guarda-entregas",
+      "Bicicletário com tomadas para recarga",
+      "Vagas com tomadas para carros elétricos",
+      "Ônibus privativo até o metrô Jardim Oceânico",
+      "Carrinho de golfe para locomoção"
+    ],
+    "proximidades": [
+      "Parque Frans Krajcberg – ao lado",
+      "Parque Olímpico e Farmasi Arena",
+      "Riocentro",
+      "Shopping Metropolitano",
+      "Transolímpica e Linha Amarela",
+      "Praia da Barra"
+    ]
   }
 ];
