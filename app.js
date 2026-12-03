@@ -33,7 +33,7 @@
   };
 
   /* ---------- origem do lead (UTM) ---------- */
-  const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid"];
+  const UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "gbraid", "wbraid", "fbclid"];
   const utm = (() => {
     let saved = {};
     try { saved = JSON.parse(sessionStorage.getItem("utm") || "{}"); } catch (_) {}
@@ -44,6 +44,35 @@
     } catch (_) {}
     return saved;
   })();
+  /* ---------- Anúncios: conversão de lead no Google Ads e na Meta ----------
+     O mesmo event_id vai para o CRM, que envia o Lead também pelo servidor
+     (API de Conversões); a Meta conta uma vez só. */
+  const GADS_ID = "AW-10894823435", GADS_LEAD_LABEL = "V25mCNft5-EcEIugh8so";
+  const cookie = (n) => { const m = document.cookie.match(new RegExp("(?:^|; )" + n + "=([^;]*)")); return m ? decodeURIComponent(m[1]) : ""; };
+  function metaIds() {
+    let fbc = cookie("_fbc"); const fbclid = new URLSearchParams(location.search).get("fbclid") || utm.fbclid;
+    if (!fbc && fbclid) fbc = "fb.1." + Date.now() + "." + fbclid;
+    return { fbp: cookie("_fbp"), fbc, event_id: "lead_" + Date.now() + "_" + Math.random().toString(36).slice(2, 10) };
+  }
+  function anunciosLead(lead) {
+    try {
+      if (typeof window.fbq === "function") window.fbq("track", "Lead", { content_name: lead.empreendimento, content_category: "Imóvel" }, { eventID: lead.event_id });
+    } catch (_) {}
+    try {
+      if (typeof window.gtag !== "function") return;
+      let tel = String(lead.telefone || "").replace(/\D/g, ""); if (tel.length === 10 || tel.length === 11) tel = "55" + tel;
+      const partes = String(lead.nome || "").trim().split(/\s+/);
+      const ud = { address: { country: "BR" } };
+      if (lead.email) ud.email = lead.email.trim().toLowerCase();
+      if (tel) ud.phone_number = "+" + tel;
+      if (partes[0]) ud.address.first_name = partes[0];
+      if (partes.length > 1) ud.address.last_name = partes[partes.length - 1];
+      window.gtag("set", "user_data", ud);
+      window.gtag("event", "generate_lead", { send_to: GADS_ID, empreendimento: lead.empreendimentoSlug });
+      window.gtag("event", "conversion", { send_to: GADS_ID + "/" + GADS_LEAD_LABEL, transaction_id: lead.event_id });
+    } catch (_) {}
+  }
+
   let ultimaBusca = ""; // ex.: "Busca por preço: Até R$ 600 mil"
 
   /* =====================================================================
@@ -523,11 +552,14 @@
       busca: (ex && ex.busca) || ultimaBusca,
       origem: utm.utm_source ? [utm.utm_source, utm.utm_medium, utm.utm_campaign].filter(Boolean).join(" / ") : "Site",
       utm,
+      pagina: location.href, referrer: document.referrer || "",
+      ...metaIds(),
       aceiteContato: $("#f-ok").checked,
       status: "Novo"
     };
     ls.set("leadDraft", { nome, telefone: lead.telefone, email });
     const btn = $("#leadSubmit"); btn.disabled = true; btn.textContent = "Enviando…";
+    anunciosLead(lead);
     try { await Store.add(lead); } catch (err) { console.warn(err); }
 
     const linhas = [
