@@ -9505,6 +9505,192 @@ window.EMPREENDIMENTOS = [
     "localFoto": "img/e/arte-botanica/local.webp",
     "plantas": [
       {
+        "src": "img/e/arte-botanica/planta-1.webp",
+        "tipo": "Townhouse 104 · Bloco 1 · 2 quartos com espaço inteligente",
+        "unid": [
+          "Bloco 1|104"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-2.webp",
+        "tipo": "Townhouse 107 · Bloco 1 · 2 quartos com espaço inteligente",
+        "unid": [
+          "Bloco 1|107"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-3.webp",
+        "tipo": "Townhouse 102 · Bloco 2 · 4 quartos",
+        "unid": [
+          "Bloco 2|102"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-4.webp",
+        "tipo": "Townhouse 103 · Bloco 2 · 4 quartos",
+        "unid": [
+          "Bloco 2|103"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-5.webp",
+        "tipo": "Townhouse 104 · Bloco 2 · 4 quartos",
+        "unid": [
+          "Bloco 2|104"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-6.webp",
+        "tipo": "Townhouse 105 · Bloco 2 · 3 quartos",
+        "unid": [
+          "Bloco 2|105"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-7.webp",
+        "tipo": "Townhouse 106 · Bloco 2 · 4 quartos",
+        "unid": [
+          "Bloco 2|106"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-8.webp",
+        "tipo": "Townhouse 108 · Bloco 2 · 2 quartos",
+        "unid": [
+          "Bloco 2|108"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-9.webp",
+        "tipo": "Townhouse 102 · Bloco 3 · 4 quartos",
+        "unid": [
+          "Bloco 3|102"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-10.webp",
+        "tipo": "Townhouse 103 · Bloco 3 · 4 quartos",
+        "unid": [
+          "Bloco 3|103"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-11.webp",
+        "tipo": "Townhouse 104 · Bloco 3 · 4 quartos",
+        "unid": [
+          "Bloco 3|104"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-12.webp",
+        "tipo": "Townhouse 105 · Bloco 3 · 6 quartos",
+        "unid": [
+          "Bloco 3|105"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-13.webp",
+        "tipo": "Townhouse 107 · Bloco 3 · 4 quartos",
+        "unid": [
+          "Bloco 3|107"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-14.webp",
+        "tipo": "Townhouse 108 · Bloco 3 · 4 quartos",
+        "unid": [
+          "Bloco 3|108"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-15.webp",
+        "tipo": "Townhouse 109 · Bloco 3 · 2 quartos",
+        "unid": [
+          "Bloco 3|109"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-16.webp",
+        "tipo": "Townhouse 110 · Bloco 3 · 2 quartos",
+        "unid": [
+          "Bloco 3|110"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-17.webp",
+        "tipo": "Townhouse 111 · Bloco 3 · 4 quartos",
+        "unid": [
+          "Bloco 3|111"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-18.webp",
+        "tipo": "Apartamento 3 quartos (Bloco 2: 301, 501 e 607 · Bloco 3: 301, 407, 508 e 807)",
+        "unid": [
+          "Bloco 2|301",
+          "Bloco 2|501",
+          "Bloco 2|607",
+          "Bloco 3|301",
+          "Bloco 3|407",
+          "Bloco 3|508",
+          "Bloco 3|807"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-19.webp",
+        "tipo": "Apartamento 2 quartos (plantas das unidades 503 do Bloco 2 e 411 do Bloco 3)",
+        "disp": "2 quartos"
+      },
+      {
+        "src": "img/e/arte-botanica/planta-20.webp",
+        "tipo": "Cobertura duplex 1210 · Bloco 1 · 2 quartos",
+        "unid": [
+          "Bloco 1|1210"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-21.webp",
+        "tipo": "Cobertura duplex 1210 · Bloco 2 · 2 quartos",
+        "unid": [
+          "Bloco 2|1210"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-22.webp",
+        "tipo": "Cobertura duplex 1201 · Bloco 3 · 3 quartos",
+        "unid": [
+          "Bloco 3|1201"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-23.webp",
+        "tipo": "Loja C · Bloco 4",
+        "unid": [
+          "Bloco 4|C"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-24.webp",
+        "tipo": "Loja D · Bloco 4",
+        "unid": [
+          "Bloco 4|D"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-25.webp",
+        "tipo": "Loja E · Bloco 4",
+        "unid": [
+          "Bloco 4|E"
+        ]
+      },
+      {
+        "src": "img/e/arte-botanica/planta-26.webp",
+        "tipo": "Loja F · Bloco 4",
+        "unid": [
+          "Bloco 4|F"
+        ]
+      },
+      {
         "src": "img/e/arte-botanica/planta-0.webp",
         "tipo": "Masterplan do PUC e do térreo"
       }
