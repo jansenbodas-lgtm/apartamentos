@@ -188,7 +188,7 @@
           <p>A JBI Imóveis é especializada em lançamentos e imóveis prontos na Barra da Tijuca e arredores. Trabalhamos com os empreendimentos das principais incorporadoras da região e acompanhamos cada etapa da compra: escolha da unidade, leitura da tabela e do fluxo de pagamento, simulação de financiamento, proposta e assinatura.</p>
           <p>Boa parte dos nossos clientes compra à distância, inclusive do exterior, com todo o atendimento feito por vídeo, WhatsApp e assinatura digital.</p>
           <ul class="depo-marcas" aria-label="Incorporadoras com que trabalhamos">${marcas.map((m) => `<li>${m}</li>`).join("")}</ul>
-          <div class="depo-nota"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>Avaliações de clientes no Google</span></div>
+          <div class="depo-nota"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>Avaliações de clientes no Google</span><a class="depo-link" href="https://share.google/mfOxdQmQNzk2mNMoI" target="_blank" rel="noopener">Ver todas no Google →</a></div>
         </div>
         <div class="depo-lista">${DEPOIMENTOS.map((d) => `
           <figure class="depo-card">
