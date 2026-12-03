@@ -4775,14 +4775,14 @@ window.EMPREENDIMENTOS = [
     "nome": "Oceana Golf",
     "assinatura": "Absolute Design",
     "incorporadora": "Patrimar",
-    "bairro": "Barra da Tijuca · Campo de Golfe Olímpico",
-    "endereco": "Campo de Golfe Olímpico – Barra da Tijuca, Rio de Janeiro",
+    "bairro": "Barra da Tijuca · Av. Ermanno Dallari",
+    "endereco": "Av. Ermanno Dallari – Barra da Tijuca, Rio de Janeiro",
     "cor": "#A88A3A",
     "tema": {
       "escuro": "#4A3C18",
       "acento": "#E8D9A8"
     },
-    "chamada": "Apartamentos de 4 suítes de 194 a 268 m² e coberturas lineares de 396 a 547 m², ao lado do campo de golfe olímpico, com vista para o mar.",
+    "chamada": "Apartamentos de 4 suítes de 194 a 268 m², com dois por andar, ao lado do campo de golfe olímpico e com vista para o mar. Últimas unidades.",
     "descricao": "Seis torres (Oceana 1.000 a 6.000) com dois apartamentos por andar, ao lado do Campo de Golfe Olímpico. Espelho-d'água de cerca de 120 m, piscina coberta climatizada com raia, spa, quadra de tênis de saibro, balsa para a Praia da Reserva e certificação sustentável EDGE. Arquitetura Feu Arquitetura, paisagismo Benedito Abbud e interiores Debora Aguiar. Realização Patrimar.",
     "pitch": {
       "titulo": "Uma nova arte de viver, entre o golfe e o mar.",
@@ -4800,10 +4800,10 @@ window.EMPREENDIMENTOS = [
           "d": "Balsa pela Lagoa de Marapendi até a Praia da Reserva, com beach car e beach point no condomínio."
         }
       ],
-      "escassez": "Apenas dois apartamentos por andar, em seis torres, e poucas coberturas lineares de até 547 m².",
-      "urgencia": "Fale com um consultor para receber a tabela atualizada e a disponibilidade por torre.",
+      "escassez": "Restam apenas 15 apartamentos na tabela de dezembro, e as coberturas lineares já estão 100% vendidas.",
+      "urgencia": "Tabela de dezembro de 2026: cerca de 42% de entrada e 58% financiados direto com a Patrimar, corrigidos pelo IPCA mais 1% ao mês (Tabela Price).",
       "fomo": "O primeiro empreendimento da Patrimar no Rio foi um dos maiores sucessos de vendas da Barra nos últimos anos.",
-      "local": "Ao lado do Campo de Golfe Olímpico, perto da Av. das Américas, com o BRT em frente, o Vogue Square e a Escola Americana a 3 minutos e balsa pela Lagoa de Marapendi até a Praia da Reserva."
+      "local": "Na Av. Ermanno Dallari, ao lado do Campo de Golfe Olímpico e perto da Av. das Américas, com o BRT em frente, o Vogue Square e a Escola Americana a 3 minutos e balsa pela Lagoa de Marapendi até a Praia da Reserva."
     },
     "capa": "img/e/oceana/capa.webp",
     "localFoto": "img/e/oceana/local.webp",
@@ -4943,25 +4943,26 @@ window.EMPREENDIMENTOS = [
         "tipo": "4q",
         "nome": "4 suítes (Oceana 1.000 e 6.000)",
         "area": "194 m²",
-        "preco": null
+        "preco": 5033557
       },
       {
         "tipo": "4q",
         "nome": "4 suítes (Oceana 2.000 e 5.000)",
         "area": "232 m²",
-        "preco": null
+        "preco": 5159786
       },
       {
         "tipo": "4q",
         "nome": "4 suítes (Oceana 3.000 e 4.000)",
         "area": "268 m²",
-        "preco": null
+        "preco": 6320316
       },
       {
         "tipo": "cobertura",
         "nome": "Cobertura linear 4 suítes",
         "area": "396 a 547 m²",
-        "preco": null
+        "preco": null,
+        "vendido": true
       }
     ],
     "lazer": [
@@ -5009,6 +5010,113 @@ window.EMPREENDIMENTOS = [
       "The British School – 7 min",
       "BarraShopping – 7 min",
       "Village Mall – 8 min"
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Oceana 1.000",
+        "unidade": "1602",
+        "tipologia": "4 suítes",
+        "area": "194,32 m²",
+        "preco": 5033557
+      },
+      {
+        "edificio": "Oceana 2.000",
+        "unidade": "101",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 5159786
+      },
+      {
+        "edificio": "Oceana 2.000",
+        "unidade": "102",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 5338529
+      },
+      {
+        "edificio": "Oceana 2.000",
+        "unidade": "201",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 5268979
+      },
+      {
+        "edificio": "Oceana 2.000",
+        "unidade": "202",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 5457976
+      },
+      {
+        "edificio": "Oceana 2.000",
+        "unidade": "301",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 5363891
+      },
+      {
+        "edificio": "Oceana 2.000",
+        "unidade": "401",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 5460524
+      },
+      {
+        "edificio": "Oceana 2.000",
+        "unidade": "1901",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 6326314
+      },
+      {
+        "edificio": "Oceana 2.000",
+        "unidade": "2001",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 6388811
+      },
+      {
+        "edificio": "Oceana 4.000",
+        "unidade": "101",
+        "tipologia": "4 suítes",
+        "area": "268,40 m²",
+        "preco": 6320316
+      },
+      {
+        "edificio": "Oceana 5.000",
+        "unidade": "102",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 5294588
+      },
+      {
+        "edificio": "Oceana 5.000",
+        "unidade": "302",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 5540491
+      },
+      {
+        "edificio": "Oceana 5.000",
+        "unidade": "1402",
+        "tipologia": "4 suítes",
+        "area": "231,62 m²",
+        "preco": 6077232
+      },
+      {
+        "edificio": "Oceana 6.000",
+        "unidade": "1801",
+        "tipologia": "4 suítes",
+        "area": "194,32 m²",
+        "preco": 5232328
+      },
+      {
+        "edificio": "Oceana 6.000",
+        "unidade": "1902",
+        "tipologia": "4 suítes",
+        "area": "194,32 m²",
+        "preco": 5187635
+      }
     ]
   },
   {
@@ -5018,14 +5126,14 @@ window.EMPREENDIMENTOS = [
     "nome": "Atlântico Golf",
     "assinatura": "Absolute Design",
     "incorporadora": "Patrimar",
-    "bairro": "Barra da Tijuca · Campo de Golfe Olímpico",
-    "endereco": "Campo de Golfe Olímpico – Barra da Tijuca, Rio de Janeiro",
+    "bairro": "Barra da Tijuca · Av. Ermanno Dallari",
+    "endereco": "Av. Ermanno Dallari – Barra da Tijuca, Rio de Janeiro",
     "cor": "#2F8C8A",
     "tema": {
       "escuro": "#0F2A2C",
       "acento": "#9FE0DA"
     },
-    "chamada": "Apartamentos de 2, 3 e 4 suítes de 117 a 220 m² e coberturas lineares de 276 a 424 m², em frente ao campo de golfe olímpico.",
+    "chamada": "Apartamentos de 2, 3 e 4 suítes de 120 a 220 m² e coberturas lineares de até 377 m², em frente ao campo de golfe olímpico.",
     "descricao": "Três torres (Atlântico 1.000, 2.000 e 3.000) em frente ao Campo de Golfe Olímpico, com vista para o golfe, a Reserva de Marapendi, a Pedra da Gávea e o mar. Lazer com piscina de borda infinita, piscina com raia de cerca de 50 m, espelho-d'água de cerca de 180 m e cerca de 9.000 m² de área verde. Arquitetura Feu Arquitetura, paisagismo Benedito Abbud e interiores Fernanda Marques. Realização Patrimar.",
     "pitch": {
       "titulo": "O upgrade do upgrade.",
@@ -5043,10 +5151,10 @@ window.EMPREENDIMENTOS = [
           "d": "Balsa pela Lagoa de Marapendi até a Praia da Reserva, com beach car e beach point."
         }
       ],
-      "escassez": "São apenas três torres, e as coberturas lineares de até 424 m² são poucas.",
-      "urgencia": "Fale com um consultor para receber a tabela atualizada e a disponibilidade por torre.",
+      "escassez": "Restam 24 unidades na tabela de dezembro, com apenas 3 coberturas lineares disponíveis.",
+      "urgencia": "Tabela de dezembro de 2026: 40% de entrada e 60% financiados direto com a Patrimar, corrigidos pelo IPCA mais 1% ao mês (Tabela Price).",
       "fomo": "Depois do sucesso do Oceana Golf, o Atlântico Golf é o novo empreendimento da Patrimar na mesma região.",
-      "local": "Em frente ao Campo de Golfe Olímpico, perto da Av. das Américas, com o BRT em frente, o Vogue Square e a Escola Americana a 3 minutos e balsa pela Lagoa de Marapendi até a Praia da Reserva."
+      "local": "Na Av. Ermanno Dallari, em frente ao Campo de Golfe Olímpico e perto da Av. das Américas, com o BRT em frente, o Vogue Square e a Escola Americana a 3 minutos e balsa pela Lagoa de Marapendi até a Praia da Reserva."
     },
     "capa": "img/e/atlantico/capa.webp",
     "localFoto": "img/e/atlantico/local.webp",
@@ -5163,12 +5271,23 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "2q",
         "tipos": [
-          "3q",
-          "4q"
+          "3q"
         ],
-        "nome": "Apartamentos de 2, 3 e 4 suítes",
-        "area": "117 a 220 m²",
-        "preco": null
+        "nome": "2 e 3 suítes (Atlântico 1.000)",
+        "area": "120 a 154 m²",
+        "preco": 2765390
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes (Atlântico 2.000)",
+        "area": "176 a 185 m²",
+        "preco": 4259836
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes (Atlântico 3.000)",
+        "area": "197 a 220 m²",
+        "preco": 4839642
       },
       {
         "tipo": "cobertura",
@@ -5176,8 +5295,8 @@ window.EMPREENDIMENTOS = [
           "4q"
         ],
         "nome": "Cobertura linear 4 suítes",
-        "area": "276 a 424 m²",
-        "preco": null
+        "area": "290 a 377 m²",
+        "preco": 9544397
       }
     ],
     "lazer": [
@@ -5229,6 +5348,176 @@ window.EMPREENDIMENTOS = [
       "The British School – 7 min",
       "BarraShopping – 7 min",
       "Village Mall – 8 min"
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Atlântico 1.000",
+        "unidade": "1501",
+        "tipologia": "2 e 3 suítes",
+        "area": "119,85 m²",
+        "preco": 2765390
+      },
+      {
+        "edificio": "Atlântico 1.000",
+        "unidade": "1802",
+        "tipologia": "2 e 3 suítes",
+        "area": "154,46 m²",
+        "preco": 4285549
+      },
+      {
+        "edificio": "Atlântico 1.000",
+        "unidade": "2102",
+        "tipologia": "Cobertura linear",
+        "area": "290,36 m²",
+        "preco": 9827021
+      },
+      {
+        "edificio": "Atlântico 1.000",
+        "unidade": "2103",
+        "tipologia": "Cobertura linear",
+        "area": "290,36 m²",
+        "preco": 9544397
+      },
+      {
+        "edificio": "Atlântico 2.000",
+        "unidade": "101",
+        "tipologia": "4 suítes",
+        "area": "181,57 m²",
+        "preco": 4259836
+      },
+      {
+        "edificio": "Atlântico 2.000",
+        "unidade": "201",
+        "tipologia": "4 suítes",
+        "area": "181,57 m²",
+        "preco": 4395557
+      },
+      {
+        "edificio": "Atlântico 2.000",
+        "unidade": "204",
+        "tipologia": "4 suítes",
+        "area": "181,57 m²",
+        "preco": 4270989
+      },
+      {
+        "edificio": "Atlântico 2.000",
+        "unidade": "1304",
+        "tipologia": "4 suítes",
+        "area": "181,57 m²",
+        "preco": 4597143
+      },
+      {
+        "edificio": "Atlântico 2.000",
+        "unidade": "1403",
+        "tipologia": "4 suítes",
+        "area": "175,87 m²",
+        "preco": 4381877
+      },
+      {
+        "edificio": "Atlântico 2.000",
+        "unidade": "1404",
+        "tipologia": "4 suítes",
+        "area": "181,57 m²",
+        "preco": 4641236
+      },
+      {
+        "edificio": "Atlântico 2.000",
+        "unidade": "2002",
+        "tipologia": "4 suítes",
+        "area": "184,77 m²",
+        "preco": 5103119
+      },
+      {
+        "edificio": "Atlântico 2.000",
+        "unidade": "2003",
+        "tipologia": "4 suítes",
+        "area": "184,77 m²",
+        "preco": 4834877
+      },
+      {
+        "edificio": "Atlântico 2.000",
+        "unidade": "2102",
+        "tipologia": "Cobertura linear",
+        "area": "376,50 m²",
+        "preco": 13230621
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "101",
+        "tipologia": "4 suítes",
+        "area": "220,13 m²",
+        "preco": 5278776
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "102",
+        "tipologia": "4 suítes",
+        "area": "199,46 m²",
+        "preco": 4839642
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "103",
+        "tipologia": "4 suítes",
+        "area": "199,46 m²",
+        "preco": 4839642
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "104",
+        "tipologia": "4 suítes",
+        "area": "220,13 m²",
+        "preco": 5597202
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "203",
+        "tipologia": "4 suítes",
+        "area": "199,46 m²",
+        "preco": 4988851
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "204",
+        "tipologia": "4 suítes",
+        "area": "220,13 m²",
+        "preco": 5772313
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "301",
+        "tipologia": "4 suítes",
+        "area": "220,13 m²",
+        "preco": 5496139
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "401",
+        "tipologia": "4 suítes",
+        "area": "216,38 m²",
+        "preco": 5655306
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "404",
+        "tipologia": "4 suítes",
+        "area": "216,38 m²",
+        "preco": 5887233
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "1003",
+        "tipologia": "4 suítes",
+        "area": "197,06 m²",
+        "preco": 5430586
+      },
+      {
+        "edificio": "Atlântico 3.000",
+        "unidade": "1104",
+        "tipologia": "4 suítes",
+        "area": "216,38 m²",
+        "preco": 6246584
+      }
     ]
   }
 ];
