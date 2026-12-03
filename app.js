@@ -364,14 +364,15 @@
     return "lazer";
   }
 
-  function plantasRot(pls) {
-    const n = {}, tot = {};
-    pls.forEach((p) => tot[p.tipo] = (tot[p.tipo] || 0) + 1);
-    return pls.map((p) => { n[p.tipo] = (n[p.tipo] || 0) + 1; return tot[p.tipo] > 1 ? p.tipo + " · opção " + "ABCDEFGHIJ"[n[p.tipo] - 1] : p.tipo; });
-  }
-
   function renderEmp(e) {
     document.title = e.nome + " " + e.assinatura;
+    if (e.soDisp && e.plantas) {
+      const D = e.disponiveis || [];
+      const tem = (pl) => (!pl.disp && !pl.unid) || (pl.unid ? D.some((d) => pl.unid.includes(d.edificio + "|" + d.unidade)) : D.some((d) => [].concat(pl.disp).includes(d.tipologia)));
+      e = Object.assign({}, e, { plantas: e.plantas.filter(tem) });
+    }
+    const grupoDe = (pl) => pl.grupo || pl.tipo;
+    const plGrupos = [...new Set((e.plantas || []).map(grupoDe))];
     const disp = e.disponiveis || [];
     const dispOpts = [...new Set(disp.map((d) => d.tipologia).concat((e.plantas || []).flatMap((pl) => [].concat(pl.disp || []))))]
       .map((t) => ({ t, n: disp.filter((d) => d.tipologia === t).length }));
@@ -478,8 +479,9 @@
         <div class="wrap e-section">
           <div class="e-head e-head-row">
             <div><span class="e-kicker">Plantas</span><h2>Escolha a planta ideal para você</h2></div>
-            <div class="e-chips e-chips-dark" id="plTabs">${plantasRot(e.plantas).map((t, k) => `<button type="button" class="e-chip" data-pl="${k}" aria-pressed="${k === 0}">${esc(t)}</button>`).join("")}</div>
+            ${plGrupos.length > 1 ? `<div class="e-chips e-chips-dark" id="plGrupos" role="group" aria-label="Tipos de planta">${plGrupos.map((g, k) => `<button type="button" class="e-chip" data-plg="${k}" aria-pressed="${k === 0}">${esc(g)} <small>${e.plantas.filter((pl) => grupoDe(pl) === g).length}</small></button>`).join("")}</div>` : ""}
           </div>
+          <div class="e-chips e-chips-dark pl-opts" id="plTabs" role="group" aria-label="Opções de planta"></div>
           <a class="e-plan-view" id="plView" href="${esc(e.plantas[0].src)}" target="_blank" rel="noopener" title="Abrir planta em tamanho real">
             <img id="plImg" src="${esc(e.plantas[0].src)}" alt="Planta ilustrativa: ${esc(e.plantas[0].tipo)}" loading="lazy">
             <span class="e-zoom">Ampliar</span>
@@ -541,7 +543,7 @@
       const n = us.length, rot = pl.unid ? (pl.unid.length === 1 ? "unidade " + pl.unid[0].split("|").reverse().join(" · ") : pl.unid.length + " unidades desta planta") : ds.join(" e ");
       const k = dispOpts.findIndex((o) => (pl.unid ? us.some((d) => d.tipologia === o.t) : ds.includes(o.t)) && o.n);
       box.hidden = false;
-      box.innerHTML = n ? `<span class="pl-disp-n"><b>${n}</b> ${n === 1 ? "unidade disponível" : "unidades disponíveis"}${pl.unid && pl.unid.length === 1 ? "" : " · " + esc(rot)}</span>
+      box.innerHTML = n ? `<span class="pl-disp-n"><b>${n}</b> ${n === 1 ? "unidade disponível" : "unidades disponíveis"}${pl.unid ? " nesta planta" : " · " + esc(rot)}</span>
         <span class="pl-disp-u">${us.slice(0, 4).map((d) => `${esc(d.edificio)} · ${esc(d.unidade)} · ${brl(d.preco)}`).join("<br>")}${n > 4 ? `<br>e mais ${n - 4}` : ""}</span>
         <button class="btn e-btn-dark" type="button" data-ver-disp="${k}">Ver disponibilidade</button>`
         : `<span class="pl-disp-n is-sold"><b>100% vendido</b> · ${esc(rot)}</span><button class="btn btn-ghost" type="button" data-lead="${e.slug}" data-tipo="${esc(rot)} (lista de espera)">Avisar se surgir unidade</button>`;
@@ -549,13 +551,29 @@
       const v = box.querySelector("[data-ver-disp]");
       if (v) v.onclick = () => { if (sel) { sel.value = v.dataset.verDisp; showDisp(+sel.value); } $(".e-avail").scrollIntoView({ behavior: "smooth", block: "start" }); };
     };
-    if ((e.plantas || []).length) plDisp(e.plantas[0]);
-    document.querySelectorAll("[data-pl]").forEach((b) => b.onclick = () => {
-      const pl = e.plantas[+b.dataset.pl];
+    const verPl = (i) => {
+      const pl = e.plantas[i];
       $("#plImg").src = pl.src; $("#plImg").alt = "Planta ilustrativa: " + pl.tipo; $("#plView").href = pl.src;
-      document.querySelectorAll("[data-pl]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+      document.querySelectorAll("[data-pl]").forEach((x) => x.setAttribute("aria-pressed", +x.dataset.pl === i));
       plDisp(pl);
-    });
+    };
+    const rotDisp = (pl) => {
+      if (!pl.unid || !e.soDisp) return "";
+      const us = disp.filter((d) => pl.unid.includes(d.edificio + "|" + d.unidade)).map((d) => d.unidade + " · " + d.edificio.replace("Bloco ", "B"));
+      return us.length ? us.slice(0, 2).join(", ") + (us.length > 2 ? " +" + (us.length - 2) : "") : "";
+    };
+    const abrirGrupo = (gi) => {
+      const g = plGrupos[gi], idx = e.plantas.map((pl, i) => i).filter((i) => grupoDe(e.plantas[i]) === g), box = $("#plTabs");
+      document.querySelectorAll("[data-plg]").forEach((x) => x.setAttribute("aria-pressed", +x.dataset.plg === gi));
+      box.innerHTML = idx.length > 1 ? idx.map((i, n) => `<button type="button" class="e-chip" data-pl="${i}">${esc(e.plantas[i].rot || rotDisp(e.plantas[i]) || "Opção " + (n + 1))}</button>`).join("") : "";
+      box.hidden = idx.length < 2;
+      box.querySelectorAll("[data-pl]").forEach((b) => b.onclick = () => verPl(+b.dataset.pl));
+      verPl(idx[0]);
+    };
+    if ((e.plantas || []).length) {
+      document.querySelectorAll("[data-plg]").forEach((b) => b.onclick = () => abrirGrupo(+b.dataset.plg));
+      abrirGrupo(0);
+    }
   }
 
   function setupCarousel(all) {
