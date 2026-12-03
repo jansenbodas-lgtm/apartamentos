@@ -189,7 +189,7 @@
           <p>Boa parte dos nossos clientes compra à distância, inclusive do exterior, com todo o atendimento feito por vídeo, WhatsApp e assinatura digital.</p>
           <div class="depo-creci"><span><b>Rafael Bodas</b><small>Corretor · CRECI 46697 · mais de 20 anos de mercado</small></span><span><b>Carla Jansen</b><small>Corretora · CRECI 94190</small></span></div>
           <ul class="depo-marcas" aria-label="Incorporadoras com que trabalhamos">${marcas.map((m) => `<li>${m}</li>`).join("")}</ul>
-          <div class="depo-nota"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>Avaliações de clientes no Google</span><a class="depo-link" href="https://share.google/mfOxdQmQNzk2mNMoI" target="_blank" rel="noopener">Ver todas no Google →</a></div>
+          <div class="depo-nota"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>Avaliações de clientes no Google</span><a class="depo-link" href="https://www.google.com/maps/place/JBI+Imobili%C3%A1ria/@-22.9718228,-43.3695816,17z/data=!4m8!3m7!1s0x9bdb6ae2b4f2f7:0x4214700623ecabca!8m2!3d-22.9718228!4d-43.3695816!9m1!1b1!16s%2Fg%2F11t2cpnvy3" target="_blank" rel="noopener">Ver todas no Google →</a></div>
         </div>
         <div class="depo-lista">${DEPOIMENTOS.map((d) => `
           <figure class="depo-card">
