@@ -201,7 +201,7 @@
           </div>
           <div class="mosaic" aria-label="Destaques">${mosaic.map((m, i) => {
             const e = empBySlug(m.slug) || {};
-            return `<a class="frame f${i + 1}" href="#${esc(m.slug)}" style="--r:${m.r || 0}deg;--d:${7 + (i % 3) * 1.5}s;--delay:${-i * 1.3}s"><img src="${esc(m.src)}" alt="${esc((e.nome || "") + " " + (e.assinatura || ""))}" ${i > 2 ? 'loading="lazy"' : ""}><span>${esc(e.nome || "")}</span></a>`;
+            return `<a class="frame f${i + 1}" href="#${esc(m.slug)}" style="--r:${m.r || 0}deg;--d:${7 + (i % 3) * 1.5}s;--delay:${-i * 1.3}s"><img src="${esc(mini(m.src))}" onerror="this.onerror=null;this.src='${esc(m.src)}'" alt="${esc((e.nome || "") + " " + (e.assinatura || ""))}" ${i > 2 ? 'loading="lazy"' : ""}><span>${esc(e.nome || "")}</span></a>`;
           }).join("")}</div>
         </div>
       </section>
@@ -279,6 +279,9 @@
 
 
 
+  // miniaturas de 900 px (img/t/...), geradas por scripts/miniaturas.py; se faltar, cai na foto original
+  const mini = (src) => String(src || "").replace(/^img\/e\//, "img/t/e/");
+  const imgMini = (src, extra = "") => `<img src="${esc(mini(src))}" onerror="this.onerror=null;this.src='${esc(src)}'" ${extra}>`;
   function thumbsDe(e) {
     const g = e.galeria || [];
     const apto = g.find((x) => /apart|sala|quarto|varanda|suíte|decorad|studio/i.test(x.legenda));
@@ -292,10 +295,10 @@
     return `
       <article class="card">
         <a class="card-media" href="#${e.slug}" tabindex="-1" aria-hidden="true">
-          <span class="media-clip"><img class="card-img" src="${esc(e.capa)}" alt="" loading="lazy"></span>
+          <span class="media-clip">${imgMini(e.capa, 'class="card-img" alt="" loading="lazy" decoding="async"')}</span>
           <span class="price-pill">${de != null ? `${temFiltro() ? "Na sua busca, a partir de" : "A partir de"} <b>${brl(de)}</b>` : "Valores sob consulta"}</span>
           <div class="card-over"><h3>${esc(e.nome)}</h3><span>${esc(e.assinatura)}</span></div>
-          <div class="thumbs">${thumbsDe(e).map((g) => `<div class="thumb"><img src="${esc(g.src)}" alt="" loading="lazy"></div>`).join("")}</div>
+          <div class="thumbs">${thumbsDe(e).map((g) => `<div class="thumb">${imgMini(g.src, 'alt="" loading="lazy" decoding="async"')}</div>`).join("")}</div>
         </a>
         <div class="card-body">
           <div class="loc">${ICON.pin}<span>${esc(e.bairro)}</span></div>
@@ -490,7 +493,7 @@
     const track = $("#cTrack"), thumbs = $("#cThumbs");
     const draw = () => {
       track.innerHTML = list.map((f, k) => `<figure class="c-slide${k === 0 ? " on" : ""}"><img src="${esc(f.src)}" alt="${esc(f.legenda)}" ${k > 1 ? 'loading="lazy"' : ""}></figure>`).join("");
-      thumbs.innerHTML = list.map((f, k) => `<button type="button" class="c-thumb" data-k="${k}" aria-label="${esc(f.legenda)}"><img src="${esc(f.src)}" alt="" loading="lazy"></button>`).join("");
+      thumbs.innerHTML = list.map((f, k) => `<button type="button" class="c-thumb" data-k="${k}" aria-label="${esc(f.legenda)}">${imgMini(f.src, 'alt="" loading="lazy" decoding="async"')}</button>`).join("");
       thumbs.querySelectorAll(".c-thumb").forEach((b) => b.onclick = () => { go(+b.dataset.k); stop(); });
       go(0);
     };

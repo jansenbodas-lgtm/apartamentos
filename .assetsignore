@@ -9,3 +9,4 @@ package-lock.json
 worker.js
 .gitignore
 .wrangler
+scripts
