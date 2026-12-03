@@ -187,7 +187,7 @@
           <h2 id="depoTit">Mais de 20 anos de mercado na Barra, do lançamento às chaves.</h2>
           <p>À frente da JBI Imóveis, o corretor Rafael Bodas atua no mercado imobiliário há mais de 20 anos, com foco em lançamentos e imóveis prontos na Barra da Tijuca e arredores. Trabalhamos com os empreendimentos das principais incorporadoras da região e acompanhamos cada etapa da compra: escolha da unidade, leitura da tabela e do fluxo de pagamento, simulação de financiamento, proposta e assinatura.</p>
           <p>Boa parte dos nossos clientes compra à distância, inclusive do exterior, com todo o atendimento feito por vídeo, WhatsApp e assinatura digital.</p>
-          <div class="depo-creci"><span><b>Rafael Bodas</b><small>Corretor · CRECI 46697 · mais de 20 anos de mercado</small></span><span><b>Carla</b><small>Corretora · CRECI 94190</small></span></div>
+          <div class="depo-creci"><span><b>Rafael Bodas</b><small>Corretor · CRECI 46697 · mais de 20 anos de mercado</small></span><span><b>Carla Jansen</b><small>Corretora · CRECI 94190</small></span></div>
           <ul class="depo-marcas" aria-label="Incorporadoras com que trabalhamos">${marcas.map((m) => `<li>${m}</li>`).join("")}</ul>
           <div class="depo-nota"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>Avaliações de clientes no Google</span><a class="depo-link" href="https://share.google/mfOxdQmQNzk2mNMoI" target="_blank" rel="noopener">Ver todas no Google →</a></div>
         </div>
