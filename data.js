@@ -6587,50 +6587,111 @@ window.EMPREENDIMENTOS = [
     "plantas": [
       {
         "src": "img/e/arte-wood/planta-0.webp",
-        "tipo": "Studio"
+        "tipo": "Studio",
+        "disp": "Studio"
       },
       {
         "src": "img/e/arte-wood/planta-1.webp",
-        "tipo": "Double suítes"
+        "tipo": "Double suítes",
+        "disp": "Double suítes"
       },
       {
         "src": "img/e/arte-wood/planta-2.webp",
-        "tipo": "2 quartos"
+        "tipo": "2 quartos",
+        "disp": "2 quartos"
       },
       {
         "src": "img/e/arte-wood/planta-3.webp",
-        "tipo": "3 quartos"
+        "tipo": "3 quartos",
+        "disp": "3 quartos"
       },
       {
         "src": "img/e/arte-wood/planta-4.webp",
-        "tipo": "Up garden studio"
+        "tipo": "Up garden studio",
+        "disp": "Up garden studio"
       },
       {
         "src": "img/e/arte-wood/planta-5.webp",
-        "tipo": "Up garden double suítes"
+        "tipo": "Up garden double suítes",
+        "disp": "Up garden double suítes"
       },
       {
         "src": "img/e/arte-wood/planta-6.webp",
-        "tipo": "Up garden 3 quartos"
+        "tipo": "Up garden 2 quartos",
+        "disp": "Up garden 2 quartos"
       },
       {
         "src": "img/e/arte-wood/planta-7.webp",
-        "tipo": "Townhouse 1 quarto"
+        "tipo": "Up garden 3 quartos",
+        "disp": "Up garden 3 quartos"
       },
       {
         "src": "img/e/arte-wood/planta-8.webp",
-        "tipo": "Cobertura duplex studio"
+        "tipo": "Townhouse 1 quarto",
+        "disp": "Townhouse studio"
       },
       {
         "src": "img/e/arte-wood/planta-9.webp",
-        "tipo": "Cobertura duplex 2 quartos"
+        "tipo": "Townhouse 2 quartos",
+        "disp": "Townhouse 2 quartos"
       },
       {
         "src": "img/e/arte-wood/planta-10.webp",
-        "tipo": "Lojas"
+        "tipo": "Townhouse 3 quartos",
+        "disp": "Townhouse 3 quartos"
       },
       {
         "src": "img/e/arte-wood/planta-11.webp",
+        "tipo": "Cobertura duplex studio (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex studio"
+      },
+      {
+        "src": "img/e/arte-wood/planta-12.webp",
+        "tipo": "Cobertura duplex studio (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex studio"
+      },
+      {
+        "src": "img/e/arte-wood/planta-13.webp",
+        "tipo": "Cobertura duplex studio (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex studio"
+      },
+      {
+        "src": "img/e/arte-wood/planta-14.webp",
+        "tipo": "Cobertura duplex studio (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex studio"
+      },
+      {
+        "src": "img/e/arte-wood/planta-15.webp",
+        "tipo": "Cobertura duplex 2 quartos (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 2 quartos"
+      },
+      {
+        "src": "img/e/arte-wood/planta-16.webp",
+        "tipo": "Cobertura duplex 2 quartos (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 2 quartos"
+      },
+      {
+        "src": "img/e/arte-wood/planta-17.webp",
+        "tipo": "Cobertura duplex 2 quartos (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 2 quartos"
+      },
+      {
+        "src": "img/e/arte-wood/planta-18.webp",
+        "tipo": "Cobertura duplex 2 quartos (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 2 quartos"
+      },
+      {
+        "src": "img/e/arte-wood/planta-19.webp",
+        "tipo": "Cobertura duplex 3 quartos (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 3 quartos"
+      },
+      {
+        "src": "img/e/arte-wood/planta-20.webp",
+        "tipo": "Lojas",
+        "disp": "Loja"
+      },
+      {
+        "src": "img/e/arte-wood/planta-21.webp",
         "tipo": "Masterplan do térreo e do PUC"
       }
     ],
@@ -7657,34 +7718,65 @@ window.EMPREENDIMENTOS = [
     "plantas": [
       {
         "src": "img/e/arte-wave/planta-0.webp",
-        "tipo": "Townhouse 1 quarto"
+        "tipo": "Studio",
+        "disp": "Studio"
       },
       {
         "src": "img/e/arte-wave/planta-1.webp",
-        "tipo": "Up garden"
+        "tipo": "Double suítes",
+        "disp": "Double suítes"
       },
       {
         "src": "img/e/arte-wave/planta-2.webp",
-        "tipo": "Studio"
+        "tipo": "Townhouse 1 quarto",
+        "disp": "Townhouse 1 quarto"
       },
       {
         "src": "img/e/arte-wave/planta-3.webp",
-        "tipo": "Double suítes"
+        "tipo": "Up garden",
+        "disp": "Up garden"
       },
       {
         "src": "img/e/arte-wave/planta-4.webp",
-        "tipo": "Cobertura duplex 1 quarto"
+        "tipo": "Cobertura duplex 1 quarto (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 1 quarto"
       },
       {
         "src": "img/e/arte-wave/planta-5.webp",
-        "tipo": "Lojas"
+        "tipo": "Cobertura duplex 1 quarto (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 1 quarto"
       },
       {
         "src": "img/e/arte-wave/planta-6.webp",
-        "tipo": "Térreo e jirau"
+        "tipo": "Cobertura duplex 1 quarto (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 1 quarto"
       },
       {
         "src": "img/e/arte-wave/planta-7.webp",
+        "tipo": "Cobertura duplex 1 quarto (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 1 quarto"
+      },
+      {
+        "src": "img/e/arte-wave/planta-8.webp",
+        "tipo": "Cobertura duplex 1 quarto (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 1 quarto"
+      },
+      {
+        "src": "img/e/arte-wave/planta-9.webp",
+        "tipo": "Cobertura duplex 1 quarto (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex 1 quarto"
+      },
+      {
+        "src": "img/e/arte-wave/planta-10.webp",
+        "tipo": "Lojas",
+        "disp": "Loja"
+      },
+      {
+        "src": "img/e/arte-wave/planta-11.webp",
+        "tipo": "Térreo e jirau"
+      },
+      {
+        "src": "img/e/arte-wave/planta-12.webp",
         "tipo": "PUC e rooftop"
       }
     ],

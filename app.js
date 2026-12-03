@@ -367,11 +367,23 @@
   function plantasRot(pls) {
     const n = {}, tot = {};
     pls.forEach((p) => tot[p.tipo] = (tot[p.tipo] || 0) + 1);
-    return pls.map((p) => { n[p.tipo] = (n[p.tipo] || 0) + 1; return tot[p.tipo] > 1 ? p.tipo + " · opção " + "ABCD"[n[p.tipo] - 1] : p.tipo; });
+    return pls.map((p) => { n[p.tipo] = (n[p.tipo] || 0) + 1; return tot[p.tipo] > 1 ? p.tipo + " · opção " + "ABCDEFGHIJ"[n[p.tipo] - 1] : p.tipo; });
   }
 
   function renderEmp(e) {
     document.title = e.nome + " " + e.assinatura;
+    const disp = e.disponiveis || [];
+    const dispOpts = [...new Set(disp.map((d) => d.tipologia).concat((e.plantas || []).map((pl) => pl.disp).filter(Boolean)))]
+      .map((t) => ({ t, n: disp.filter((d) => d.tipologia === t).length }));
+    const dispHTML = (t) => {
+      const us = disp.filter((d) => d.tipologia === t);
+      if (!us.length) return `<div class="disp-sold"><b>100% vendido</b><span>Esta planta não tem mais unidades disponíveis.</span><button class="btn btn-ghost" type="button" data-lead="${e.slug}" data-tipo="${esc(t)} (lista de espera)">Avisar se surgir unidade</button></div>`;
+      return `<div class="table-scroll disp-scroll"><table>
+        <thead><tr><th>Edifício</th><th>Unidade</th><th>Área</th><th>Valor</th><th></th></tr></thead>
+        <tbody>${us.map((d) => `<tr><td>${esc(d.edificio)}</td><td><b>${esc(d.unidade)}</b></td><td class="num">${esc(d.area)}</td><td class="num">${brl(d.preco)}</td>
+          <td style="text-align:right"><button class="linkish" type="button" data-lead="${e.slug}" data-tipo="${esc(d.edificio + " · unidade " + d.unidade)}">Tenho interesse</button></td></tr>`).join("")}</tbody>
+      </table></div>`;
+    };
     const t = e.tema || { escuro: "#0D2A30", acento: "#E9A23B" };
     const p = e.pitch || {};
     const maps = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.endereco);
@@ -448,12 +460,13 @@
         </div>
         ${(e.disponiveis || []).length ? `
         <div class="e-avail">
-          <h3>Unidades disponíveis</h3>
-          <div class="table-scroll"><table>
-            <thead><tr><th>Edifício</th><th>Unidade</th><th>Tipologia</th><th>Área</th><th>Valor</th><th></th></tr></thead>
-            <tbody>${e.disponiveis.map((d) => `<tr><td>${esc(d.edificio)}</td><td><b>${esc(d.unidade)}</b></td><td>${esc(d.tipologia)}</td><td class="num">${esc(d.area)}</td><td class="num">${brl(d.preco)}</td>
-              <td style="text-align:right"><button class="linkish" type="button" data-lead="${e.slug}" data-tipo="${esc(d.edificio + " · unidade " + d.unidade)}">Tenho interesse</button></td></tr>`).join("")}</tbody>
-          </table></div>
+          <div class="e-avail-head">
+            <h3>Unidades disponíveis</h3>
+            <label class="e-avail-sel"><span>Escolha a planta</span>
+              <select id="dispSel">${dispOpts.map((o, k) => `<option value="${k}">${esc(o.t)} · ${o.n ? o.n + (o.n === 1 ? " disponível" : " disponíveis") : "100% vendido"}</option>`).join("")}</select>
+            </label>
+          </div>
+          <div id="dispBox"></div>
         </div>` : ""}
         ${p.urgencia ? `<div class="e-urgency"><div><b>Atenção</b><p>${esc(p.urgencia)}</p></div><button class="btn e-btn-dark" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Garantir condição atual</button></div>` : ""}
         <p class="note">Valores de referência, sujeitos a disponibilidade e alteração sem aviso.</p>
@@ -471,6 +484,7 @@
             <img id="plImg" src="${esc(e.plantas[0].src)}" alt="Planta ilustrativa: ${esc(e.plantas[0].tipo)}" loading="lazy">
             <span class="e-zoom">Ampliar</span>
           </a>
+          <div class="pl-disp" id="plDisp" aria-live="polite"></div>
           <div class="e-plan-foot">
             <p class="note">Plantas ilustrativas do book oficial, com sugestão de decoração. Medidas e opções podem variar por unidade.</p>
             <button class="btn e-btn-dark" type="button" data-lead="${e.slug}" data-tipo="Plantas completas">Receber todas as plantas</button>
@@ -518,10 +532,27 @@
     document.body.classList.add("has-mobile-cta");
     bindLeadButtons();
     setupCarousel(fotos);
+    const showDisp = (k) => { const b = $("#dispBox"); if (!b || !dispOpts[k]) return; b.innerHTML = dispHTML(dispOpts[k].t); bindLeadButtons(b); };
+    const sel = $("#dispSel"); if (sel) { sel.onchange = () => showDisp(+sel.value); showDisp(0); }
+    const plDisp = (pl) => {
+      const box = $("#plDisp"); if (!box) return;
+      if (!pl.disp) { box.innerHTML = ""; box.hidden = true; return; }
+      const n = disp.filter((d) => d.tipologia === pl.disp).length, k = dispOpts.findIndex((o) => o.t === pl.disp);
+      box.hidden = false;
+      box.innerHTML = n ? `<span class="pl-disp-n"><b>${n}</b> ${n === 1 ? "unidade disponível" : "unidades disponíveis"} · ${esc(pl.disp)}</span>
+        <span class="pl-disp-u">${disp.filter((d) => d.tipologia === pl.disp).slice(0, 4).map((d) => `${esc(d.edificio)} · ${esc(d.unidade)} · ${brl(d.preco)}`).join("<br>")}${n > 4 ? `<br>e mais ${n - 4}` : ""}</span>
+        <button class="btn e-btn-dark" type="button" data-ver-disp="${k}">Ver disponibilidade</button>`
+        : `<span class="pl-disp-n is-sold"><b>100% vendido</b> · ${esc(pl.disp)}</span><button class="btn btn-ghost" type="button" data-lead="${e.slug}" data-tipo="${esc(pl.disp)} (lista de espera)">Avisar se surgir unidade</button>`;
+      bindLeadButtons(box);
+      const v = box.querySelector("[data-ver-disp]");
+      if (v) v.onclick = () => { if (sel) { sel.value = v.dataset.verDisp; showDisp(+sel.value); } $(".e-avail").scrollIntoView({ behavior: "smooth", block: "start" }); };
+    };
+    if ((e.plantas || []).length) plDisp(e.plantas[0]);
     document.querySelectorAll("[data-pl]").forEach((b) => b.onclick = () => {
       const pl = e.plantas[+b.dataset.pl];
       $("#plImg").src = pl.src; $("#plImg").alt = "Planta ilustrativa: " + pl.tipo; $("#plView").href = pl.src;
       document.querySelectorAll("[data-pl]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+      plDisp(pl);
     });
   }
 
