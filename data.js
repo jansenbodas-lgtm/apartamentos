@@ -3215,7 +3215,7 @@ window.EMPREENDIMENTOS = [
     "nome": "Gaea",
     "assinatura": "Home Resort",
     "incorporadora": "Tegra",
-    "bairro": "Barra da Tijuca · Av. Evandro Lins e Silva",
+    "bairro": "Barra da Tijuca · Entre a praia e a Av. das Américas",
     "endereco": "Av. Evandro Lins e Silva, 335 – Barra da Tijuca, Rio de Janeiro",
     "cor": "#3E6B5A",
     "tema": {
@@ -3243,21 +3243,161 @@ window.EMPREENDIMENTOS = [
       "escassez": "Os gardens e as coberturas são poucos: restam apenas 16 gardens e 2 coberturas na tabela de dezembro.",
       "urgencia": "Entrega prevista para agosto de 2027: a entrada ainda pode ser parcelada até as chaves, nas condições da tabela de dezembro.",
       "fomo": "Condomínios com 10 mil m² de lazer são raros na Barra. Quem garante agora escolhe andar, bloco e posição antes dos outros.",
-      "local": "Na Av. Evandro Lins e Silva, na Barra da Tijuca, com acesso às principais vias do bairro."
+      "local": "Na Av. Evandro Lins e Silva, 335 (com acesso de pedestres pela Av. Afonso Arinos de Melo Franco, 300), entre a Praia da Barra e a Av. das Américas, com o Colégio pH a 1 minuto e o Shopping Downtown a 3 minutos."
     },
     "capa": "img/e/gaea/capa.webp",
     "localFoto": "img/e/gaea/local.webp",
     "plantas": [
       {
         "src": "img/e/gaea/planta-0.webp",
-        "tipo": "Implantação · pavimento tipo"
+        "tipo": "3 suítes · 123 m²"
       },
       {
         "src": "img/e/gaea/planta-1.webp",
-        "tipo": "Implantação · coberturas"
+        "tipo": "4 suítes · 170 m²"
+      },
+      {
+        "src": "img/e/gaea/planta-2.webp",
+        "tipo": "Garden 3 suítes · 226 m²"
+      },
+      {
+        "src": "img/e/gaea/planta-3.webp",
+        "tipo": "Garden 4 suítes · 287 m²"
+      },
+      {
+        "src": "img/e/gaea/planta-4.webp",
+        "tipo": "Cobertura linear · 279 m²"
+      },
+      {
+        "src": "img/e/gaea/planta-5.webp",
+        "tipo": "Cobertura linear · 301 m²"
+      },
+      {
+        "src": "img/e/gaea/planta-6.webp",
+        "tipo": "Cobertura linear · 365 m²"
+      },
+      {
+        "src": "img/e/gaea/planta-7.webp",
+        "tipo": "Implantação"
       }
     ],
-    "galeria": [],
+    "galeria": [
+      {
+        "src": "img/e/gaea/00.webp",
+        "legenda": "Acesso de pedestres",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/gaea/01.webp",
+        "legenda": "Fachada do edifício Ischia",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/gaea/02.webp",
+        "legenda": "Praça de chegada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/gaea/03.webp",
+        "legenda": "Vista aérea do lazer",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/gaea/04.webp",
+        "legenda": "Piscina vista de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/gaea/05.webp",
+        "legenda": "Piscina de raia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/06.webp",
+        "legenda": "Pool houses",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/07.webp",
+        "legenda": "Deck panorâmico",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/08.webp",
+        "legenda": "Pool Party House",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/09.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/10.webp",
+        "legenda": "Salão gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/11.webp",
+        "legenda": "GAEA Bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/12.webp",
+        "legenda": "GAEA Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/13.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/14.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/15.webp",
+        "legenda": "Piscina infantil",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/16.webp",
+        "legenda": "Quadras de areia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/17.webp",
+        "legenda": "Pet place",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gaea/18.webp",
+        "legenda": "Sala e terraço da cobertura linear",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/gaea/19.webp",
+        "legenda": "Suíte master da cobertura",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/gaea/20.webp",
+        "legenda": "Terraço do garden",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/gaea/21.webp",
+        "legenda": "Sala ampliada · 4 suítes",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/gaea/22.webp",
+        "legenda": "Varanda · 3 suítes",
+        "cat": "apartamento"
+      }
+    ],
     "destaques": [
       "10.200 m² de lazer",
       "Gardens até 321 m²",
@@ -3296,8 +3436,40 @@ window.EMPREENDIMENTOS = [
         "preco": 5337140
       }
     ],
-    "lazer": [],
-    "proximidades": []
+    "lazer": [
+      "Piscina com raia de 25 m",
+      "Deck molhado e solário",
+      "Pool houses",
+      "Pool Party House (420 m²)",
+      "Deck panorâmico",
+      "Hidromassagem outdoor",
+      "GAEA Bar",
+      "GAEA Spa",
+      "Academia",
+      "Funcional outdoor",
+      "Sala multiúso",
+      "Salão de festas",
+      "Salão gourmet",
+      "Churrasqueira",
+      "Coworking",
+      "Sala de reunião",
+      "Brinquedoteca",
+      "Playground",
+      "Piscina infantil",
+      "Quadras de areia",
+      "Quadra recreativa",
+      "Praça juvenil com tênis de mesa e teqball",
+      "Pet place",
+      "Praça de chegada com espelhos d'água"
+    ],
+    "proximidades": [
+      "Colégio pH – 1 min",
+      "Shopping Downtown – 3 min",
+      "Praia da Barra – 4 min",
+      "Metrô Jardim Oceânico – 4 min",
+      "Mercado Zona Sul – 4 min",
+      "Village Mall – 8 min"
+    ]
   },
   {
     "slug": "claris",
@@ -3306,15 +3478,15 @@ window.EMPREENDIMENTOS = [
     "nome": "Claris",
     "assinatura": "Casa & Clube",
     "incorporadora": "Tegra e Carvalho Hosken",
-    "bairro": "Barra da Tijuca · Casas em condomínio",
-    "endereco": "Barra da Tijuca, Rio de Janeiro",
+    "bairro": "Barra da Tijuca · Parque das Rosas",
+    "endereco": "Av. Prefeito Dulcídio Cardoso, 2.900 – Parque das Rosas, Barra da Tijuca, Rio de Janeiro",
     "cor": "#B98A6E",
     "tema": {
       "escuro": "#4A3428",
       "acento": "#F1D5C2"
     },
-    "chamada": "Casas de 3 e 4 suítes de 318 a 580 m², com garden privativo, em condomínio fechado com clube.",
-    "descricao": "Condomínio de casas com 99 unidades: 45 casas de 3 suítes (318 a 434 m²) e 54 casas de 4 suítes (355 a 580 m²), distribuídas em subsolo, térreo, 2º pavimento e cobertura, com garden privativo e garagem para até 3 carros. Área de lazer de 2.800 m². Arquitetura e paisagismo Sá & Almeida, decoração das áreas sociais Debora Aguiar. Realização Tegra e Carvalho Hosken.",
+    "chamada": "Casas de 3 e 4 suítes de 318 a 580 m², com garden privativo e garagem para 3 carros, em condomínio com clube no Parque das Rosas.",
+    "descricao": "Condomínio de casas com 99 unidades: 45 casas de 3 suítes (318 a 434 m²) e 54 casas de 4 suítes (355 a 580 m²), distribuídas em subsolo, térreo, 2º pavimento e cobertura, com garden privativo e garagem para até 3 carros. Clube com 3.800 m² de lazer. Arquitetura e paisagismo Sá & Almeida, decoração das áreas sociais Debora Aguiar. Realização Tegra e Carvalho Hosken.",
     "pitch": {
       "titulo": "A casa que você sempre quis, com a segurança de um condomínio.",
       "desejos": [
@@ -3324,7 +3496,7 @@ window.EMPREENDIMENTOS = [
         },
         {
           "t": "Clube no condomínio",
-          "d": "2.800 m² de lazer para a família, sem sair de casa."
+          "d": "3.800 m² de lazer com piscina de 25 m, bar, fitness e quadras, sem sair de casa."
         },
         {
           "t": "Até 3 vagas",
@@ -3334,22 +3506,140 @@ window.EMPREENDIMENTOS = [
       "escassez": "São apenas 99 casas em todo o condomínio.",
       "urgencia": "Entrega prevista para março de 2027 (Ed. Violeta em outubro de 2027): na tabela de dezembro, 45% de entrada e 55% no financiamento.",
       "fomo": "Casas novas em condomínio na Barra quase não são lançadas. Quando estas forem vendidas, não haverá outras iguais.",
-      "local": "Na Barra da Tijuca, em condomínio fechado de casas da Carvalho Hosken e Tegra. Consulte o endereço com nossos consultores."
+      "local": "Na Av. Prefeito Dulcídio Cardoso, 2.900, no Parque das Rosas: Colégio Saint John e as balsas para a praia a poucos minutos a pé, com Village Mall, Barra Square e BarraShopping por perto."
     },
     "capa": "img/e/claris/capa.webp",
     "localFoto": "img/e/claris/local.webp",
     "plantas": [
       {
         "src": "img/e/claris/planta-0.webp",
-        "tipo": "Masterplan"
+        "tipo": "Casa 3 suítes · Hibisco · 466 m²"
+      },
+      {
+        "src": "img/e/claris/planta-1.webp",
+        "tipo": "Casa 4 suítes · Azaleia · 417 m²"
+      },
+      {
+        "src": "img/e/claris/planta-2.webp",
+        "tipo": "Casa 3 suítes · Magnólia · 342 m²"
+      },
+      {
+        "src": "img/e/claris/planta-3.webp",
+        "tipo": "Implantação do clube"
       }
     ],
-    "galeria": [],
+    "galeria": [
+      {
+        "src": "img/e/claris/00.webp",
+        "legenda": "Acesso ao condomínio",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/claris/01.webp",
+        "legenda": "Condomínio de casas",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/claris/02.webp",
+        "legenda": "Garden da casa Hibisco",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/claris/03.webp",
+        "legenda": "Garden da casa Lavanda",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/claris/05.webp",
+        "legenda": "Piscina adulto de 25 m",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/06.webp",
+        "legenda": "Piscinas vistas de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/claris/07.webp",
+        "legenda": "Hidromassagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/08.webp",
+        "legenda": "Lounge Claris",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/09.webp",
+        "legenda": "Claris Bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/10.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/12.webp",
+        "legenda": "Churrasqueira e fornos de pizza",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/13.webp",
+        "legenda": "Sala de jogos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/14.webp",
+        "legenda": "Fitness",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/15.webp",
+        "legenda": "Quadra de areia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/16.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/17.webp",
+        "legenda": "Playground",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/18.webp",
+        "legenda": "Praça zen",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/claris/19.webp",
+        "legenda": "Terraço da cobertura",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/claris/20.webp",
+        "legenda": "Sala integrada",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/claris/21.webp",
+        "legenda": "Suíte master",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/claris/22.webp",
+        "legenda": "Garden privativo",
+        "cat": "apartamento"
+      }
+    ],
     "destaques": [
       "Casas de 318 a 580 m²",
       "Garden privativo",
-      "2.800 m² de lazer",
-      "Até 3 vagas"
+      "Clube de 3.800 m²",
+      "3 vagas por casa"
     ],
     "unidades": [
       {
@@ -3365,8 +3655,37 @@ window.EMPREENDIMENTOS = [
         "preco": 5666150
       }
     ],
-    "lazer": [],
-    "proximidades": []
+    "lazer": [
+      "Piscina de 25 m",
+      "Deck molhado",
+      "Solarium",
+      "Lounge piscina",
+      "Hidromassagem",
+      "Piscina infantil com jatos d'água",
+      "Claris Bar",
+      "Lounge Claris",
+      "Salão de festas",
+      "Terraço festas",
+      "Churrasqueira e fornos de pizza",
+      "Sala de jogos",
+      "Varanda de jogos",
+      "Fitness",
+      "Sauna e duchas",
+      "Quadra de areia",
+      "Quadra recreativa",
+      "Brinquedoteca",
+      "Playground",
+      "Praça zen",
+      "Praça teen"
+    ],
+    "proximidades": [
+      "Balsas para a praia – 3 min a pé",
+      "Paço das Rosas – 5 min a pé",
+      "Colégio Saint John – 6 min a pé",
+      "Supermercado Zona Sul – 13 min a pé",
+      "Barra Square Shopping – 16 min a pé",
+      "BarraShopping – 16 min a pé"
+    ]
   },
   {
     "slug": "gran-thai",
@@ -3382,14 +3701,14 @@ window.EMPREENDIMENTOS = [
       "escuro": "#1E3330",
       "acento": "#D8C7A0"
     },
-    "chamada": "3 e 4 suítes de 125 a 211 m², upgardens e coberturas lineares e duplex na Península, da Península Collection by Tegra.",
+    "chamada": "3 e 4 suítes de 125 a 211 m², upgardens e coberturas de até 405 m², com 6 mil m² de lazer e acesso direto ao Green Park, na Península.",
     "descricao": "Três torres (Shanti, Sawasdee e Siam) com 14 pavimentos tipo e coberturas, somando 245 unidades: 3 suítes de 127 a 145 m², 4 suítes de 172 a 203 m², upgardens de 3 e 4 suítes e coberturas lineares e duplex de 4 suítes de até 405 m². Arquitetura FEU, interiores Studio RO+CA, paisagismo Benedito Abbud. Realização Tegra e Carvalho Hosken.",
     "pitch": {
       "titulo": "O lazer de um resort tailandês na Península.",
       "desejos": [
         {
-          "t": "Península Collection",
-          "d": "Faz parte da coleção da Tegra no bairro mais verde da Barra."
+          "t": "Lazer de resort",
+          "d": "6 mil m² de lazer com piscina de 50 m, palapa, Lótus Bar e spa."
         },
         {
           "t": "Plantas de 3 e 4 suítes",
@@ -3409,27 +3728,159 @@ window.EMPREENDIMENTOS = [
     "plantas": [
       {
         "src": "img/e/gran-thai/planta-0.webp",
-        "tipo": "Posição das unidades · upgarden"
+        "tipo": "3 suítes · 128 m²"
       },
       {
         "src": "img/e/gran-thai/planta-1.webp",
-        "tipo": "Posição das unidades · 2º ao 13º"
+        "tipo": "4 suítes · 174 m²"
       },
       {
         "src": "img/e/gran-thai/planta-2.webp",
-        "tipo": "Posição das unidades · 14º"
+        "tipo": "Upgarden 3 suítes · 165 m²"
       },
       {
         "src": "img/e/gran-thai/planta-3.webp",
-        "tipo": "Posição das unidades · 15º (coberturas)"
+        "tipo": "Upgarden 4 suítes · 223 m²"
+      },
+      {
+        "src": "img/e/gran-thai/planta-4.webp",
+        "tipo": "Cobertura duplex · 303 m²"
+      },
+      {
+        "src": "img/e/gran-thai/planta-5.webp",
+        "tipo": "Cobertura linear · 321 m²"
+      },
+      {
+        "src": "img/e/gran-thai/planta-6.webp",
+        "tipo": "Cobertura linear · 405 m²"
+      },
+      {
+        "src": "img/e/gran-thai/planta-7.webp",
+        "tipo": "Implantação"
       }
     ],
-    "galeria": [],
+    "galeria": [
+      {
+        "src": "img/e/gran-thai/00.webp",
+        "legenda": "Acesso ao Ed. Sawasdee",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/gran-thai/02.webp",
+        "legenda": "Piscinas vistas de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/gran-thai/03.webp",
+        "legenda": "Vista para o Green Park",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/gran-thai/04.webp",
+        "legenda": "Piscina com raia de 50 m",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/05.webp",
+        "legenda": "Aquaplay",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/07.webp",
+        "legenda": "Lótus Bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/08.webp",
+        "legenda": "Lounge com sinuca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/09.webp",
+        "legenda": "Pool house",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/10.webp",
+        "legenda": "Churrasqueira",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/11.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/12.webp",
+        "legenda": "Salão gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/13.webp",
+        "legenda": "Espaço teen",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/14.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/15.webp",
+        "legenda": "Playground",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/16.webp",
+        "legenda": "Praça do pergolado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/17.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/18.webp",
+        "legenda": "Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/gran-thai/19.webp",
+        "legenda": "Sala · 3 suítes (Ed. Sawasdee)",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/gran-thai/20.webp",
+        "legenda": "Varanda · 3 suítes",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/gran-thai/21.webp",
+        "legenda": "Suíte master",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/gran-thai/22.webp",
+        "legenda": "Sala · 4 suítes (Ed. Siam)",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/gran-thai/23.webp",
+        "legenda": "Sala da cobertura duplex",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/gran-thai/24.webp",
+        "legenda": "Terraço da cobertura linear",
+        "cat": "apartamento"
+      }
+    ],
     "destaques": [
-      "Península Collection",
-      "3 e 4 suítes",
-      "Coberturas até 405 m²",
-      "Entrega out/2028"
+      "Piscina de 50 m",
+      "6 mil m² de lazer",
+      "Acesso ao Green Park",
+      "Coberturas até 405 m²"
     ],
     "unidades": [
       {
@@ -3470,13 +3921,35 @@ window.EMPREENDIMENTOS = [
         "preco": 4805370
       }
     ],
-    "lazer": [],
+    "lazer": [
+      "Piscina com raia de 50 m",
+      "Deck molhado com gazebo",
+      "Solário",
+      "Palapa",
+      "Aquaplay e piscina infantil",
+      "Lótus Bar",
+      "Lounge com sinuca",
+      "Pool house com churrasqueira",
+      "Churrasqueira",
+      "Salão de festas",
+      "Espaço gourmet",
+      "Salão teen",
+      "Coworking e reuniões",
+      "Brinquedoteca",
+      "Playground",
+      "Praça do pergolado",
+      "Spa com hidromassagens, sauna e massagem",
+      "Academia",
+      "Empório",
+      "Acesso direto ao Green Park"
+    ],
     "proximidades": [
-      "Lagoa da Tijuca – vizinha",
+      "Green Park – acesso direto",
+      "Península Open Mall – a pé",
       "BarraShopping e New York City Center – ao lado",
-      "Av. das Américas – acesso rápido",
-      "Praia da Barra – próxima"
-    ]
+      "Lagoa da Tijuca – vizinha"
+    ],
+    "localFoto": "img/e/gran-thai/local.webp"
   },
   {
     "slug": "singular",
@@ -3493,7 +3966,7 @@ window.EMPREENDIMENTOS = [
       "acento": "#E6CFAE"
     },
     "chamada": "4 suítes de 221 a 229 m² com 3 vagas, em torre única com apenas 4 unidades por andar e paisagismo do Escritório Burle Marx.",
-    "descricao": "Torre única com 15 pavimentos tipo e cobertura linear, somando 62 unidades: 60 apartamentos de 4 suítes de 222 a 229 m², com 3 vagas, e 2 coberturas lineares com 4 vagas. Apenas 4 apartamentos por andar. Arquitetura A+Arquitetura, interiores Carol Miluzzi, paisagismo Escritório Burle Marx. Realização Tegra e Carvalho Hosken.",
+    "descricao": "Torre única com 15 pavimentos tipo e cobertura linear, somando 62 unidades: 60 apartamentos de 4 suítes de 222 a 229 m², com 3 vagas, e 2 coberturas lineares de 452 m² com 4 vagas. Apenas 4 apartamentos por andar. Arquitetura A+Arquitetura, interiores Carol Miluzzi, paisagismo Escritório Burle Marx. Realização Tegra e Carvalho Hosken.",
     "pitch": {
       "titulo": "Exclusivo como o nome diz.",
       "desejos": [
@@ -3519,18 +3992,145 @@ window.EMPREENDIMENTOS = [
     "plantas": [
       {
         "src": "img/e/singular/planta-0.webp",
-        "tipo": "Posição das unidades · tipo (1º, 2º, 4º...)"
+        "tipo": "4 suítes · 221 m²"
       },
       {
         "src": "img/e/singular/planta-1.webp",
-        "tipo": "Posição das unidades · tipo (3º, 5º, 8º...)"
+        "tipo": "4 suítes · 224 m²"
       },
       {
         "src": "img/e/singular/planta-2.webp",
-        "tipo": "Posição das unidades · cobertura"
+        "tipo": "4 suítes · 227 m²"
+      },
+      {
+        "src": "img/e/singular/planta-3.webp",
+        "tipo": "4 suítes · 229 m²"
+      },
+      {
+        "src": "img/e/singular/planta-4.webp",
+        "tipo": "Cobertura 1601 · 452 m²"
+      },
+      {
+        "src": "img/e/singular/planta-5.webp",
+        "tipo": "Cobertura 1602 · 452 m²"
+      },
+      {
+        "src": "img/e/singular/planta-6.webp",
+        "tipo": "Implantação"
       }
     ],
-    "galeria": [],
+    "galeria": [
+      {
+        "src": "img/e/singular/00.webp",
+        "legenda": "Guarita com escultura do Escritório Burle Marx",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/singular/01.webp",
+        "legenda": "Acesso ao lobby",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/singular/02.webp",
+        "legenda": "Lobby by Carol Miluzzi",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/singular/03.webp",
+        "legenda": "Península vista do alto",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/singular/04.webp",
+        "legenda": "Península ao entardecer",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/singular/05.webp",
+        "legenda": "Piscina de 25 m",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/06.webp",
+        "legenda": "Piscina com paisagismo Burle Marx",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/07.webp",
+        "legenda": "Hidromassagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/08.webp",
+        "legenda": "Sauna",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/09.webp",
+        "legenda": "Biblioteca e coworking",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/10.webp",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/11.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/12.webp",
+        "legenda": "Terraço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/13.webp",
+        "legenda": "Churrasqueira",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/14.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/15.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/16.webp",
+        "legenda": "Playground",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/singular/17.webp",
+        "legenda": "Sala ampliada decorada",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/singular/18.webp",
+        "legenda": "Varanda com vista da lagoa",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/singular/19.webp",
+        "legenda": "Varanda da suíte master",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/singular/20.webp",
+        "legenda": "Terraço da cobertura",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/singular/21.webp",
+        "legenda": "Sala da cobertura",
+        "cat": "apartamento"
+      }
+    ],
     "destaques": [
       "Apenas 4 por andar",
       "4 suítes e 3 vagas",
@@ -3547,18 +4147,33 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "cobertura",
         "nome": "Cobertura linear",
-        "area": "16º andar",
+        "area": "452 m²",
         "preco": null,
         "vendido": true
       }
     ],
-    "lazer": [],
+    "lazer": [
+      "Piscina de 25 m com paisagismo Burle Marx",
+      "Hidromassagem",
+      "Sauna",
+      "Academia Technogym",
+      "Biblioteca e coworking",
+      "Espaço gourmet",
+      "Salão de festas",
+      "Terraço gourmet",
+      "Churrasqueira",
+      "Brinquedoteca em dois níveis",
+      "Playground",
+      "Lobby by Carol Miluzzi",
+      "Guarita com escultura do Escritório Burle Marx"
+    ],
     "proximidades": [
-      "Lagoa da Tijuca – vizinha",
+      "Green Park – acesso direto",
+      "Península Open Mall – a pé",
       "BarraShopping e New York City Center – ao lado",
-      "Av. das Américas – acesso rápido",
-      "Praia da Barra – próxima"
-    ]
+      "Lagoa da Tijuca – vizinha"
+    ],
+    "localFoto": "img/e/singular/local.webp"
   },
   {
     "slug": "riio",
@@ -3574,8 +4189,8 @@ window.EMPREENDIMENTOS = [
       "escuro": "#13303D",
       "acento": "#CDE3EA"
     },
-    "chamada": "De frente para a Praia da Barra, com arquitetura, interiores e paisagismo de Piero Lissoni. Valores sob consulta.",
-    "descricao": "Nove edifícios em um terreno de 30 mil m² na Av. Lúcio Costa, de frente para o mar, com 132 unidades e coberturas lineares. Arquitetura, interiores e paisagismo de Lissoni & Partners, projeto legal Arq & Urb. Realização Tegra.",
+    "chamada": "Apartamentos de 4 e 5 suítes de 262 a 507 m² e penthouses de até 1.042 m², de frente para o mar, com projeto de Piero Lissoni. Valores sob consulta.",
+    "descricao": "Nove edifícios baixos (Sole, Mare, Brezza, Freschezza, Aria, Orlo, Luce, Alba e Acqua) em um terreno de 30 mil m² na Av. Lúcio Costa, 4.900, entre os Postos 6 e 7. São 132 unidades: apartamentos de 4 e 5 suítes de 262 a 507 m² e penthouses de 5 e 6 suítes de 524 a 1.042 m². Arquitetura, interiores e design Lissoni & Partners, paisagismo Benedito Abbud e academia operada pela Cia Athletica. Realização Tegra.",
     "pitch": {
       "titulo": "O mar da Barra pelo olhar de Piero Lissoni.",
       "desejos": [
@@ -3588,42 +4203,466 @@ window.EMPREENDIMENTOS = [
           "d": "Arquitetura, interiores e paisagismo de Lissoni & Partners, de Milão."
         },
         {
-          "t": "30 mil m² de terreno",
-          "d": "Apenas 132 unidades em nove edifícios baixos."
+          "t": "Piscina de 50 m e cabanas",
+          "d": "Lazer de resort com piscina de 50 m, cabanas privativas com piscina, spa, piano bar e quadra de tênis de saibro."
         }
       ],
       "escassez": "Apenas 132 unidades em um terreno de 30 mil m² na orla.",
       "urgencia": "Valores sob consulta: fale com um consultor para receber a tabela e a disponibilidade.",
       "fomo": "Terrenos deste tamanho de frente para o mar da Barra não existem mais. É uma oportunidade única.",
-      "local": "Na Av. Lúcio Costa, 4.900, de frente para a Praia da Barra da Tijuca, entre a Av. Lúcio Costa e a Av. Peregrino Júnior."
+      "local": "Na Av. Lúcio Costa, 4.900, entre os Postos 6 e 7, de frente para a Praia da Barra da Tijuca, em um dos trechos mais nobres da orla."
     },
     "capa": "img/e/riio/capa.webp",
     "plantas": [
       {
-        "src": "img/e/riio/local.webp",
+        "src": "img/e/riio/planta-0.webp",
+        "tipo": "4 suítes · 263 m²"
+      },
+      {
+        "src": "img/e/riio/planta-1.webp",
+        "tipo": "4 suítes · 319 m²"
+      },
+      {
+        "src": "img/e/riio/planta-2.webp",
+        "tipo": "4 suítes · 411 m²"
+      },
+      {
+        "src": "img/e/riio/planta-3.webp",
+        "tipo": "5 suítes · 507 m²"
+      },
+      {
+        "src": "img/e/riio/planta-4.webp",
         "tipo": "Implantação"
       }
     ],
-    "galeria": [],
+    "galeria": [
+      {
+        "src": "img/e/riio/00.webp",
+        "legenda": "Fachada lateral",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/riio/01.webp",
+        "legenda": "Acessos",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/riio/02.webp",
+        "legenda": "Lobby do Ed. Sole",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/riio/03.webp",
+        "legenda": "Piscinas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/04.webp",
+        "legenda": "Piscina recreativa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/05.webp",
+        "legenda": "Bar da piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/06.webp",
+        "legenda": "Piscina de 50 m",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/07.webp",
+        "legenda": "Piscina infantil",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/08.webp",
+        "legenda": "Cabana privativa com piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/09.webp",
+        "legenda": "Quadras e playground vistos de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/riio/10.webp",
+        "legenda": "Quadra de tênis de saibro",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/11.webp",
+        "legenda": "Academia Cia Athletica",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/12.webp",
+        "legenda": "Piscina indoor",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/13.webp",
+        "legenda": "Hidromassagem outdoor",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/14.webp",
+        "legenda": "Piano bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/15.webp",
+        "legenda": "Whisky bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/16.webp",
+        "legenda": "Wine bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/17.webp",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/18.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/riio/19.webp",
+        "legenda": "Varanda frente mar",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/riio/20.webp",
+        "legenda": "Sala · unidade 501 do Ed. Mare",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/riio/21.webp",
+        "legenda": "Sala de jantar",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/riio/22.webp",
+        "legenda": "Suíte",
+        "cat": "apartamento"
+      }
+    ],
     "destaques": [
       "Frente para o mar",
       "Piero Lissoni",
-      "132 unidades",
+      "Penthouses até 1.042 m²",
       "Valores sob consulta"
     ],
     "unidades": [
       {
-        "tipo": "consulta",
-        "nome": "Apartamentos e coberturas",
-        "area": "Sob consulta",
+        "tipo": "4q",
+        "nome": "4 suítes",
+        "area": "262 a 411 m²",
+        "preco": null
+      },
+      {
+        "tipo": "4q",
+        "nome": "5 suítes",
+        "area": "507 m²",
+        "preco": null
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Penthouses de 5 e 6 suítes",
+        "area": "524 a 1.042 m²",
         "preco": null
       }
     ],
-    "lazer": [],
+    "lazer": [
+      "Piscina de 50 m",
+      "Piscina recreativa com deck molhado",
+      "Piscina infantil",
+      "Bar da piscina",
+      "Gazebos",
+      "3 cabanas privativas com piscina",
+      "Piscina indoor",
+      "Saunas seca e úmida",
+      "SPA com hidromassagem e 2 salas de massagem",
+      "Hidromassagem outdoor",
+      "Academia Cia Athletica",
+      "Pilates, crosstraining e sala multiuso",
+      "Quadra de tênis de saibro",
+      "Quadra recreativa",
+      "Quadra de areia",
+      "Piano bar",
+      "Whisky bar",
+      "Wine bar",
+      "Espaço gourmet com churrasqueira",
+      "Salão de festas",
+      "Brinquedoteca",
+      "Salão de jogos teen",
+      "Playground",
+      "Beauty care",
+      "Pet care e lava-pets",
+      "Empório"
+    ],
     "proximidades": [
       "Praia da Barra – em frente",
-      "Av. Lúcio Costa",
-      "Av. Peregrino Júnior"
+      "Entre os Postos 6 e 7",
+      "Av. Lúcio Costa"
+    ],
+    "localFoto": "img/e/riio/local.webp"
+  },
+  {
+    "slug": "kronos",
+    "status": "lancamento",
+    "entrega": "A confirmar",
+    "nome": "Kronos",
+    "assinatura": "by Tegra",
+    "incorporadora": "Tegra e Ager",
+    "bairro": "Barra da Tijuca · Posto 5",
+    "endereco": "Av. Afonso Arinos de Melo Franco, 425 – Barra da Tijuca, Rio de Janeiro",
+    "cor": "#B08A62",
+    "tema": {
+      "escuro": "#3E3024",
+      "acento": "#E9D8BF"
+    },
+    "chamada": "2 quartos e 3 e 4 suítes de 77 a 147 m², upgardens e coberturas de até 301 m², a poucos passos da praia no Posto 5. Valores sob consulta.",
+    "descricao": "Torre única com 8 unidades por andar e 194 apartamentos, inspirada na arquitetura grega contemporânea e nas Blue Zones: 2 quartos (1 suíte) de 77 a 81 m², 3 suítes de 120 m², 4 suítes de 147 m², upgardens de 91 a 167 m², coberturas lineares de 174 m² e duplex de 247 a 301 m². Rooftop com vista da Barra, Kronos Spa com piscina coberta e paisagismo conceito EDSA. Arquitetura Sérgio Gattáss, interiores Carol Miluzzi. Realização Tegra e Ager.",
+    "pitch": {
+      "titulo": "Onde o tempo não tem pressa.",
+      "desejos": [
+        {
+          "t": "Inspirado nas Blue Zones",
+          "d": "Arquitetura mediterrânea e bem-estar como rotina, com spa, academia e muito verde."
+        },
+        {
+          "t": "Rooftop com vista",
+          "d": "Terraço no topo com espelho-d'água, lounges e espaço gourmet com vista para a Barra."
+        },
+        {
+          "t": "A poucos passos da praia",
+          "d": "No Posto 5, com acesso ao Bosque Marapendi e ao clube da ABM."
+        }
+      ],
+      "escassez": "Apenas 4 coberturas duplex, 2 lineares e 8 upgardens em todo o empreendimento.",
+      "urgencia": "Lançamento com valores sob consulta: fale com um consultor para receber a tabela e escolher a unidade.",
+      "fomo": "Na fase de lançamento estão as melhores condições e a maior escolha de andar e vista.",
+      "local": "Na Av. Afonso Arinos de Melo Franco, 425, a poucos passos da Praia da Barra (Posto 5), com o Bosque Marapendi, o Colégio pH, os shoppings Città América e Downtown e supermercados por perto."
+    },
+    "capa": "img/e/kronos/capa.webp",
+    "localFoto": "img/e/kronos/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/kronos/planta-0.webp",
+        "tipo": "2 quartos · 77 m²"
+      },
+      {
+        "src": "img/e/kronos/planta-1.webp",
+        "tipo": "3 suítes · 120 m²"
+      },
+      {
+        "src": "img/e/kronos/planta-2.webp",
+        "tipo": "4 suítes · 147 m²"
+      },
+      {
+        "src": "img/e/kronos/planta-3.webp",
+        "tipo": "Implantação"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/kronos/00.webp",
+        "legenda": "Fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/kronos/01.webp",
+        "legenda": "Galeria de acesso",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/kronos/02.webp",
+        "legenda": "Lobby",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/kronos/03.webp",
+        "legenda": "Vista do alto",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/kronos/04.webp",
+        "legenda": "Terraço rooftop",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/05.webp",
+        "legenda": "Rooftop com vista da Barra",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/06.webp",
+        "legenda": "Espaço gourmet do rooftop",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/07.webp",
+        "legenda": "Kronos Spa com piscina coberta",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/08.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/09.webp",
+        "legenda": "Kronos Bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/10.webp",
+        "legenda": "Piscina",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/11.webp",
+        "legenda": "Deck molhado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/12.webp",
+        "legenda": "Pérgola gourmet com churrasqueira",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/13.webp",
+        "legenda": "Playground",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/14.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/15.webp",
+        "legenda": "Academia by Cia Athletica",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/16.webp",
+        "legenda": "Quadra de areia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/17.webp",
+        "legenda": "Pomar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/kronos/18.webp",
+        "legenda": "Sala do apartamento 2102",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/kronos/19.webp",
+        "legenda": "Sala ampliada",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/kronos/20.webp",
+        "legenda": "Varanda",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/kronos/21.webp",
+        "legenda": "Suíte",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/kronos/22.webp",
+        "legenda": "Terraço da cobertura duplex",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/kronos/23.webp",
+        "legenda": "Terraço do upgarden",
+        "cat": "apartamento"
+      }
+    ],
+    "destaques": [
+      "Posto 5",
+      "Rooftop com vista",
+      "Kronos Spa",
+      "Valores sob consulta"
+    ],
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 quartos (1 suíte)",
+        "area": "77 a 81 m²",
+        "preco": null
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 suítes",
+        "area": "120 m²",
+        "preco": null
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes",
+        "area": "147 m²",
+        "preco": null
+      },
+      {
+        "tipo": "garden",
+        "nome": "Upgardens de 2 a 4 quartos",
+        "area": "91 a 167 m²",
+        "preco": null
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Coberturas linear e duplex",
+        "area": "174 a 301 m²",
+        "preco": null
+      }
+    ],
+    "lazer": [
+      "Terraço rooftop com espelho-d'água",
+      "Lounge rooftop",
+      "Espaço gourmet no rooftop",
+      "Kronos Spa com piscina coberta",
+      "Hidromassagem",
+      "Saunas seca e úmida",
+      "Sala de massagem",
+      "Piscina com deck molhado",
+      "Solário e gazebo",
+      "Piscina infantil",
+      "Redário",
+      "Kronos Bar",
+      "Salão de festas",
+      "Lounge externo",
+      "Pérgola gourmet com churrasqueira",
+      "Praça da fonte",
+      "Academia by Cia Athletica",
+      "Sala multiuso",
+      "Brinquedoteca com varanda",
+      "Playground",
+      "Quadra de areia",
+      "Pomar com tênis de mesa e futmesa",
+      "Gramado com equipamentos fitness",
+      "Pet place",
+      "Mini market"
+    ],
+    "proximidades": [
+      "Praia da Barra (Posto 5) – a poucos passos",
+      "Bosque Marapendi – ao lado",
+      "Colégio pH",
+      "Shoppings Città América e Downtown",
+      "Supermercados Assaí e Zona Sul"
     ]
   }
 ];
