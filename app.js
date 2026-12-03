@@ -536,10 +536,12 @@
     const sel = $("#dispSel"); if (sel) { sel.onchange = () => showDisp(+sel.value); showDisp(0); }
     const plDisp = (pl) => {
       const box = $("#plDisp"); if (!box) return;
-      if (!pl.disp) { box.innerHTML = ""; box.hidden = true; return; }
-      const ds = [].concat(pl.disp), us = disp.filter((d) => ds.includes(d.tipologia)), n = us.length, rot = ds.join(" e "), k = dispOpts.findIndex((o) => ds.includes(o.t) && o.n);
+      if (!pl.disp && !pl.unid) { box.innerHTML = ""; box.hidden = true; return; }
+      const ds = [].concat(pl.disp || []), us = pl.unid ? disp.filter((d) => pl.unid.includes(d.edificio + "|" + d.unidade)) : disp.filter((d) => ds.includes(d.tipologia));
+      const n = us.length, rot = pl.unid ? (pl.unid.length === 1 ? "unidade " + pl.unid[0].split("|").reverse().join(" · ") : pl.unid.length + " unidades desta planta") : ds.join(" e ");
+      const k = dispOpts.findIndex((o) => (pl.unid ? us.some((d) => d.tipologia === o.t) : ds.includes(o.t)) && o.n);
       box.hidden = false;
-      box.innerHTML = n ? `<span class="pl-disp-n"><b>${n}</b> ${n === 1 ? "unidade disponível" : "unidades disponíveis"} · ${esc(rot)}</span>
+      box.innerHTML = n ? `<span class="pl-disp-n"><b>${n}</b> ${n === 1 ? "unidade disponível" : "unidades disponíveis"}${pl.unid && pl.unid.length === 1 ? "" : " · " + esc(rot)}</span>
         <span class="pl-disp-u">${us.slice(0, 4).map((d) => `${esc(d.edificio)} · ${esc(d.unidade)} · ${brl(d.preco)}`).join("<br>")}${n > 4 ? `<br>e mais ${n - 4}` : ""}</span>
         <button class="btn e-btn-dark" type="button" data-ver-disp="${k}">Ver disponibilidade</button>`
         : `<span class="pl-disp-n is-sold"><b>100% vendido</b> · ${esc(rot)}</span><button class="btn btn-ghost" type="button" data-lead="${e.slug}" data-tipo="${esc(rot)} (lista de espera)">Avisar se surgir unidade</button>`;
