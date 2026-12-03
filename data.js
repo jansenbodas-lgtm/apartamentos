@@ -2935,6 +2935,16 @@ window.EMPREENDIMENTOS = [
         "cat": "fachada"
       },
       {
+        "src": "img/e/cyano/g00.webp",
+        "legenda": "Acesso Ed. Mare",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/g01.webp",
+        "legenda": "Fachada e lounge externo",
+        "cat": "fachada"
+      },
+      {
         "src": "img/e/cyano/f05.webp",
         "legenda": "Lazer visto de cima",
         "cat": "vista"
@@ -2947,6 +2957,21 @@ window.EMPREENDIMENTOS = [
       {
         "src": "img/e/cyano/f07.webp",
         "legenda": "Piscinas à noite",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/cyano/05.webp",
+        "legenda": "Mar da Barra",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/cyano/06.webp",
+        "legenda": "Praia da Barra",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/cyano/g02.webp",
+        "legenda": "Jardins com vista para a Pedra da Gávea",
         "cat": "vista"
       },
       {
@@ -3005,14 +3030,49 @@ window.EMPREENDIMENTOS = [
         "cat": "lazer"
       },
       {
-        "src": "img/e/cyano/05.webp",
-        "legenda": "Mar da Barra",
-        "cat": "vista"
+        "src": "img/e/cyano/g03.webp",
+        "legenda": "Piscina entre palmeiras",
+        "cat": "lazer"
       },
       {
-        "src": "img/e/cyano/06.webp",
-        "legenda": "Praia da Barra",
-        "cat": "vista"
+        "src": "img/e/cyano/g04.webp",
+        "legenda": "Piscina com cabanas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/g05.webp",
+        "legenda": "Piscina climatizada com raia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/g06.webp",
+        "legenda": "Piscina climatizada",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/g07.webp",
+        "legenda": "Recepção do spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/g08.webp",
+        "legenda": "Sala de massagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/g09.webp",
+        "legenda": "Fitness Technogym",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/g10.webp",
+        "legenda": "Quadra de squash",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/g11.webp",
+        "legenda": "Quadra poliesportiva",
+        "cat": "lazer"
       },
       {
         "src": "img/e/cyano/23.webp",
