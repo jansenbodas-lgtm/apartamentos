@@ -23,6 +23,8 @@
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} }
   };
   const ICON = {
+    crane: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4l12 3M6 7h14M18 7v5M17 12h2v2h-2zM3 21h8"/></svg>',
+    gauge: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 18a9 9 0 1 1 16 0"/><path d="M12 13l4-4"/><circle cx="12" cy="13" r="1.5"/></svg>',
     key: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg>',
     bed: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18V7M3 14h18v4M21 14v-2a3 3 0 0 0-3-3h-7v5"/><circle cx="7" cy="11" r="1.6"/></svg>',
     tag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg>',
@@ -104,12 +106,14 @@
   }
 
   /* ---------- HOME ---------- */
-  const state = { aba: "tipologia", sel: null };
+  const state = { tipos: new Set(), faixas: new Set(), pronto: false, planta: false, aberto: null };
+  const temFiltro = () => state.tipos.size || state.faixas.size || state.pronto || state.planta;
 
   function parseHomeHash(h) {
-    if (h.startsWith("tipo-")) { state.aba = "tipologia"; state.sel = h.slice(5); }
-    else if (h.startsWith("preco-")) { state.aba = "preco"; state.sel = h.slice(6); }
-    else if (h.startsWith("momento-")) { state.aba = "momento"; state.sel = h.slice(8); }
+    if (h.startsWith("tipo-")) { state.tipos = new Set([h.slice(5)]); }
+    else if (h.startsWith("preco-")) { state.faixas = new Set([h.slice(6)]); }
+    else if (h === "momento-pronto") { state.pronto = true; }
+    else if (h === "momento-planta") { state.planta = true; }
   }
 
   const momentoOk = (e, id) => id === "pronto" ? e.status === "pronto" : id === "planta" ? (e.status === "obras" || e.status === "lancamento") : false;
@@ -123,43 +127,45 @@
   window.statusTxt = statusTxt;
   const momLabel = (id) => (MOMS.find((m) => m.id === id) || {}).label || id;
 
-  function filtrar() {
-    return EMPS.map((e) => {
-      const match = (u) => !state.sel ? true
-        : state.aba === "momento" ? momentoOk(e, state.sel)
-        : state.aba === "tipologia" ? u.tipo === state.sel && !u.vendido
-        : (() => { const f = FAIXAS.find((x) => x.id === state.sel); return f && u.preco != null && u.preco >= f.min && u.preco < f.max; })();
-      return { e, hits: e.unidades.filter(match) };
-    }).filter((r) => r.hits.length)
+  const naFaixa = (u, id) => { const f = FAIXAS.find((x) => x.id === id); return f && u.preco != null && u.preco >= f.min && u.preco < f.max; };
+  // unidade atende aos filtros de tipologia e preço (ignora = grupo que não deve ser considerado, para contar opções)
+  const unidadeOk = (u, ignora) => {
+    if (u.vendido) return false;
+    if (ignora !== "tipos" && state.tipos.size && !state.tipos.has(u.tipo)) return false;
+    if (ignora !== "faixas" && state.faixas.size && ![...state.faixas].some((id) => naFaixa(u, id))) return false;
+    return true;
+  };
+  const empOk = (e) => (!state.pronto && !state.planta) || (state.pronto && momentoOk(e, "pronto")) || (state.planta && momentoOk(e, "planta"));
+  function filtrar(ignora) {
+    const filtraUnid = state.tipos.size || state.faixas.size || ignora;
+    return EMPS.filter(empOk).map((e) => ({ e, hits: filtraUnid ? e.unidades.filter((u) => unidadeOk(u, ignora)) : e.unidades }))
+      .filter((r) => r.hits.length)
       .sort((a, b) => (minOf(a.hits) ?? 9e12) - (minOf(b.hits) ?? 9e12));
   }
+  function resumoBusca() {
+    const p = [];
+    if (state.tipos.size) p.push([...state.tipos].map(tipoLabel).join(" ou "));
+    if (state.faixas.size) p.push([...state.faixas].map((id) => (FAIXAS.find((f) => f.id === id) || {}).label).join(" ou "));
+    if (state.pronto || state.planta) p.push([state.pronto && "pronto para morar", state.planta && "na planta"].filter(Boolean).join(" ou "));
+    return p.join(" · ");
+  }
 
-  function renderHome(keepScroll) {
+  function renderHome() {
     document.title = "Imóveis na Barra";
-    const qtd = (n) => n ? n + (n > 1 ? " opções" : " opção") : "em breve";
-    const opts = state.aba === "momento"
-      ? MOMS.map((m) => {
-          const es = EMPS.filter((e) => momentoOk(e, m.id)), n = es.length;
-          const sub = m.id === "pronto" ? "assine e já pode morar" : "entregas de 2027 a 2029";
-          return `<button class="chip" type="button" data-sel="${m.id}" aria-pressed="${state.sel === m.id}" ${n ? "" : "disabled"}><span class="big">${esc(m.label)}</span><small>${qtd(n)} · ${sub}</small></button>`;
-        }).join("")
-      : state.aba === "tipologia"
-      ? TIPOS.map((t) => {
-          const us = EMPS.flatMap((e) => e.unidades.filter((u) => u.tipo === t.id && !u.vendido));
-          const n = EMPS.filter((e) => e.unidades.some((u) => u.tipo === t.id && !u.vendido)).length;
-          return `<button class="chip" type="button" data-sel="${t.id}" aria-pressed="${state.sel === t.id}" ${n ? "" : "disabled"}><span class="big">${esc(t.label)}</span><small>${qtd(n)}${minOf(us) != null ? " · a partir de " + brl(minOf(us)) : ""}</small></button>`;
-        }).join("")
-      : FAIXAS.map((f) => {
-          const n = EMPS.filter((e) => e.unidades.some((u) => u.preco != null && u.preco >= f.min && u.preco < f.max)).length;
-          return `<button class="chip" type="button" data-sel="${f.id}" aria-pressed="${state.sel === f.id}" ${n ? "" : "disabled"}><span class="big">${esc(f.label)}</span><small>${qtd(n)}</small></button>`;
-        }).join("");
-
+    const qtd = (n) => n ? n + (n > 1 ? " opções" : " opção") : "sem opções";
+    const baseT = filtrar("tipos"), baseF = filtrar("faixas");
+    const optsTipo = TIPOS.map((t) => {
+      const n = baseT.filter((r) => r.e.unidades.some((u) => u.tipo === t.id && unidadeOk(u, "tipos"))).length, on = state.tipos.has(t.id);
+      return `<button class="chip" type="button" data-tipo-f="${t.id}" aria-pressed="${on}" ${n || on ? "" : "disabled"}><span class="big">${esc(t.label)}</span><small>${qtd(n)}</small></button>`;
+    }).join("");
+    const optsFaixa = FAIXAS.map((f) => {
+      const n = baseF.filter((r) => r.e.unidades.some((u) => naFaixa(u, f.id) && unidadeOk(u, "faixas"))).length, on = state.faixas.has(f.id);
+      return `<button class="chip" type="button" data-faixa-f="${f.id}" aria-pressed="${on}" ${n || on ? "" : "disabled"}><span class="big">${esc(f.label)}</span><small>${qtd(n)}</small></button>`;
+    }).join("");
     const res = filtrar();
-    const titulo = !state.sel ? "Todos os empreendimentos"
-      : state.aba === "momento" ? (state.sel === "pronto" ? "Prontos para morar" : "Na planta e em obras")
-      : state.aba === "tipologia" ? "Opções com " + tipoLabel(state.sel).toLowerCase()
-      : "Opções " + (FAIXAS.find((f) => f.id === state.sel) || {}).label.replace(/^Até/, "até").replace(/^R\$/, "de R$").replace(/^Acima/, "acima");
-    ultimaBusca = state.sel ? (state.aba === "momento" ? "Busca por momento: " + momLabel(state.sel) : state.aba === "tipologia" ? "Busca por tipologia: " + tipoLabel(state.sel) : "Busca por preço: " + (FAIXAS.find((f) => f.id === state.sel) || {}).label) : "";
+    const titulo = temFiltro() ? "Resultado da sua busca" : "Todos os empreendimentos";
+    ultimaBusca = temFiltro() ? "Busca: " + resumoBusca() : "";
+    const cnt = (set) => set.size ? ` <em class="fcount">${set.size}</em>` : "";
 
     const bairros = [...new Set(EMPS.map((e) => e.bairro.split(" · ")[0]))];
     const mosaic = (window.HERO_MOSAICO || []).filter((m) => empBySlug(m.slug)).slice(0, 6);
@@ -188,15 +194,29 @@
         <div class="search-panel">
           <div class="panel-head">
             <h2>Como você quer buscar?</h2>
-            <div class="tabs" role="tablist" aria-label="Tipo de busca">
-              <button class="tab" role="tab" type="button" data-aba="tipologia" aria-selected="${state.aba === "tipologia"}">${ICON.bed} Tipologia</button>
-              <button class="tab" role="tab" type="button" data-aba="preco" aria-selected="${state.aba === "preco"}">${ICON.tag} Preço</button>
-              <button class="tab" role="tab" type="button" data-aba="momento" aria-selected="${state.aba === "momento"}">${ICON.key} Pronto ou na planta</button>
+            <p class="muted fhint">Combine quantos filtros quiser.</p>
+          </div>
+          <div class="fbar" role="group" aria-label="Filtros">
+            <button class="fbtn${state.aberto === "tipologia" ? " open" : ""}${state.tipos.size ? " on" : ""}" type="button" data-abrir="tipologia" aria-expanded="${state.aberto === "tipologia"}">${ICON.bed}<span>Tipologia</span>${cnt(state.tipos)}<i class="chev" aria-hidden="true"></i></button>
+            <button class="fbtn${state.aberto === "preco" ? " open" : ""}${state.faixas.size ? " on" : ""}" type="button" data-abrir="preco" aria-expanded="${state.aberto === "preco"}">${ICON.tag}<span>Preço</span>${cnt(state.faixas)}<i class="chev" aria-hidden="true"></i></button>
+            <button class="fbtn toggle${state.pronto ? " on" : ""}" type="button" data-mom="pronto" aria-pressed="${state.pronto}">${ICON.key}<span>Pronto para morar</span><i class="tick" aria-hidden="true"></i></button>
+            <button class="fbtn toggle${state.planta ? " on" : ""}" type="button" data-mom="planta" aria-pressed="${state.planta}">${ICON.crane}<span>Na planta</span><i class="tick" aria-hidden="true"></i></button>
+          </div>
+          ${state.aberto === "tipologia" ? `<div class="chips" role="group" aria-label="Tipologias">${optsTipo}</div>` : ""}
+          ${state.aberto === "preco" ? `<div class="chips" role="group" aria-label="Faixas de preço">${optsFaixa}</div>` : ""}
+          <div class="fsum">
+            <span>${temFiltro() ? `<b>${res.length}</b> ${res.length === 1 ? "empreendimento" : "empreendimentos"} · ${esc(resumoBusca())}` : `<b>${res.length}</b> empreendimentos na Barra`}</span>
+            <div class="fsum-act">
+              ${temFiltro() ? `<button class="linkish" type="button" id="limpar">Limpar filtros</button>` : ""}
+              <button class="btn btn-primary" type="button" id="verRes" ${res.length ? "" : "disabled"}>Ver ${res.length} ${res.length === 1 ? "opção" : "opções"} →</button>
             </div>
           </div>
-          <div class="chips" role="group" aria-label="${state.aba === "tipologia" ? "Tipologias" : state.aba === "momento" ? "Pronto ou na planta" : "Faixas de preço"}">${opts}</div>
         </div>
-        <a class="imo-banner" href="#imovometro"><span>Não sabe quanto pode investir? <b>Use o Imovômetro</b> e veja o que cabe no seu bolso.</span><span aria-hidden="true">→</span></a>
+        <a class="imo-hero" href="#imovometro">
+          <span class="imo-badge">${ICON.gauge}</span>
+          <span class="imo-txt"><b>IMOVÔMETRO</b><span>Descubra o melhor imóvel para seu perfil financeiro de acordo com sua capacidade de pagamento.</span></span>
+          <span class="btn imo-go">Simular agora →</span>
+        </a>
         <div class="stats">
           <div class="stat"><b>${EMPS.length}</b><span>lançamentos selecionados</span></div>
           <div class="stat"><b>${TIPOS.filter((t) => EMPS.some((e) => e.unidades.some((u) => u.tipo === t.id))).length} tipologias</b><span>de studio a cobertura</span></div>
@@ -210,7 +230,6 @@
             <span class="eyebrow">${res.length} ${res.length === 1 ? "empreendimento" : "empreendimentos"}</span>
             <h2>${esc(titulo)}</h2>
           </div>
-          ${state.sel ? `<button class="linkish" type="button" id="limpar">Ver todos</button>` : ""}
         </div>
         ${res.length ? `<div class="grid">${res.map(cardHTML).join("")}</div>` : `
           <div class="empty">
@@ -231,16 +250,15 @@
         </div>
       </section>`;
 
-    app.querySelectorAll("[data-aba]").forEach((b) => b.onclick = () => { state.aba = b.dataset.aba; state.sel = null; setHash("inicio"); renderHome(true); });
-    app.querySelectorAll("[data-sel]").forEach((b) => b.onclick = () => {
-      state.sel = state.sel === b.dataset.sel ? null : b.dataset.sel;
-      setHash(state.sel ? ({ tipologia: "tipo-", preco: "preco-", momento: "momento-" })[state.aba] + state.sel : "inicio");
-      renderHome(true);
-    });
-    const l = $("#limpar"); if (l) l.onclick = () => { state.sel = null; setHash("inicio"); renderHome(true); };
+    const rerender = () => { const y = window.scrollY; renderHome(); window.scrollTo(0, y); };
+    app.querySelectorAll("[data-abrir]").forEach((b) => b.onclick = () => { state.aberto = state.aberto === b.dataset.abrir ? null : b.dataset.abrir; rerender(); });
+    app.querySelectorAll("[data-mom]").forEach((b) => b.onclick = () => { state[b.dataset.mom] = !state[b.dataset.mom]; rerender(); });
+    app.querySelectorAll("[data-tipo-f]").forEach((b) => b.onclick = () => { const id = b.dataset.tipoF; state.tipos.has(id) ? state.tipos.delete(id) : state.tipos.add(id); rerender(); });
+    app.querySelectorAll("[data-faixa-f]").forEach((b) => b.onclick = () => { const id = b.dataset.faixaF; state.faixas.has(id) ? state.faixas.delete(id) : state.faixas.add(id); rerender(); });
+    const l = $("#limpar"); if (l) l.onclick = () => { state.tipos.clear(); state.faixas.clear(); state.pronto = state.planta = false; state.aberto = null; rerender(); };
+    const vr = $("#verRes"); if (vr) vr.onclick = () => $("#lista").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
     bindLeadButtons();
     const hv = $("#heroVer"); if (hv) hv.onclick = (ev) => { ev.preventDefault(); $("#lista").scrollIntoView({ behavior: "smooth" }); };
-    if (keepScroll) { const r = $(".results"); if (r && window.scrollY < r.offsetTop - 200) r.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
   }
 
 
@@ -259,7 +277,7 @@
       <article class="card">
         <a class="card-media" href="#${e.slug}" tabindex="-1" aria-hidden="true">
           <span class="media-clip"><img class="card-img" src="${esc(e.capa)}" alt="" loading="lazy"></span>
-          <span class="price-pill">${de != null ? `${state.sel ? "Na sua busca, a partir de" : "A partir de"} <b>${brl(de)}</b>` : "Valores sob consulta"}</span>
+          <span class="price-pill">${de != null ? `${temFiltro() ? "Na sua busca, a partir de" : "A partir de"} <b>${brl(de)}</b>` : "Valores sob consulta"}</span>
           <div class="card-over"><h3>${esc(e.nome)}</h3><span>${esc(e.assinatura)}</span></div>
           <div class="thumbs">${thumbsDe(e).map((g) => `<div class="thumb"><img src="${esc(g.src)}" alt="" loading="lazy"></div>`).join("")}</div>
         </a>
@@ -268,7 +286,7 @@
           <span class="entrega st-${esc(e.status || "nd")}">${ICON.key}${esc(statusTxt(e))}</span>
           <p class="muted" style="font-size:.93rem">${esc(e.chamada)}</p>
           <ul class="units">
-            ${e.unidades.map((u) => `<li class="${u.vendido ? "sold" : state.sel ? (hitSet.has(u) ? "hit" : "off") : ""}"><span>${esc(u.nome)} · ${esc(u.area)}</span><b>${u.vendido ? "100% vendido" : brl(u.preco)}</b></li>`).join("")}
+            ${e.unidades.map((u) => `<li class="${u.vendido ? "sold" : (state.tipos.size || state.faixas.size) ? (hitSet.has(u) ? "hit" : "off") : ""}"><span>${esc(u.nome)} · ${esc(u.area)}</span><b>${u.vendido ? "100% vendido" : brl(u.preco)}</b></li>`).join("")}
           </ul>
           <div class="card-foot">
             <a class="btn btn-primary btn-block" href="#${e.slug}">Conhecer o ${esc(e.nome)} →</a>
