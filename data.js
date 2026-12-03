@@ -3207,5 +3207,423 @@ window.EMPREENDIMENTOS = [
       "Av. das Américas",
       "Restaurantes e serviços da orla da Barra"
     ]
+  },
+  {
+    "slug": "gaea",
+    "status": "obras",
+    "entrega": "Agosto de 2027",
+    "nome": "Gaea",
+    "assinatura": "Home Resort",
+    "incorporadora": "Tegra",
+    "bairro": "Barra da Tijuca · Av. Evandro Lins e Silva",
+    "endereco": "Av. Evandro Lins e Silva, 335 – Barra da Tijuca, Rio de Janeiro",
+    "cor": "#3E6B5A",
+    "tema": {
+      "escuro": "#1F3A31",
+      "acento": "#B9D3A8"
+    },
+    "chamada": "3 e 4 suítes de 123 a 171 m², gardens de até 321 m² e coberturas lineares, em um condomínio-resort com 10.200 m² de lazer.",
+    "descricao": "Seis edifícios (Bali, Capri, Ischia, Lanai, Moorea e Phuket) em um terreno de 24,5 mil m², com 176 unidades: apartamentos de 3 e 4 suítes, gardens de 3 e 4 suítes e coberturas lineares de 4 suítes. São 10.200 m² dedicados ao lazer, com arquitetura ARQ & URB, fachada FEU Arquitetura, decoração Carlos Rossi e paisagismo Benedito Abbud. Realização Tegra.",
+    "pitch": {
+      "titulo": "Viver todos os dias como em um resort.",
+      "desejos": [
+        {
+          "t": "10.200 m² de lazer",
+          "d": "Uma área de lazer do tamanho de um clube, cercada pelo paisagismo de Benedito Abbud."
+        },
+        {
+          "t": "Gardens de até 321 m²",
+          "d": "Gardens de 3 e 4 suítes com área externa privativa, para quem não abre mão de espaço."
+        },
+        {
+          "t": "Todas as unidades com suítes",
+          "d": "Apartamentos de 3 e 4 suítes e coberturas lineares de 4 suítes."
+        }
+      ],
+      "escassez": "Os gardens e as coberturas são poucos: restam apenas 16 gardens e 2 coberturas na tabela de dezembro.",
+      "urgencia": "Entrega prevista para agosto de 2027: a entrada ainda pode ser parcelada até as chaves, nas condições da tabela de dezembro.",
+      "fomo": "Condomínios com 10 mil m² de lazer são raros na Barra. Quem garante agora escolhe andar, bloco e posição antes dos outros.",
+      "local": "Na Av. Evandro Lins e Silva, na Barra da Tijuca, com acesso às principais vias do bairro."
+    },
+    "capa": "img/e/gaea/capa.webp",
+    "localFoto": "img/e/gaea/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/gaea/planta-0.webp",
+        "tipo": "Implantação · pavimento tipo"
+      },
+      {
+        "src": "img/e/gaea/planta-1.webp",
+        "tipo": "Implantação · coberturas"
+      }
+    ],
+    "galeria": [],
+    "destaques": [
+      "10.200 m² de lazer",
+      "Gardens até 321 m²",
+      "3 e 4 suítes",
+      "Paisagismo Benedito Abbud"
+    ],
+    "unidades": [
+      {
+        "tipo": "3q",
+        "nome": "3 suítes",
+        "area": "123 a 126 m²",
+        "preco": 2544600
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes",
+        "area": "170 a 171 m²",
+        "preco": 3517880
+      },
+      {
+        "tipo": "garden",
+        "nome": "Garden 3 suítes",
+        "area": "226 a 267 m²",
+        "preco": 3943320
+      },
+      {
+        "tipo": "garden",
+        "nome": "Garden 4 suítes",
+        "area": "275 a 321 m²",
+        "preco": 4713010
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura linear 4 suítes",
+        "area": "279 a 281 m²",
+        "preco": 5337140
+      }
+    ],
+    "lazer": [],
+    "proximidades": []
+  },
+  {
+    "slug": "claris",
+    "status": "obras",
+    "entrega": "Março de 2027",
+    "nome": "Claris",
+    "assinatura": "Casa & Clube",
+    "incorporadora": "Tegra e Carvalho Hosken",
+    "bairro": "Barra da Tijuca · Casas em condomínio",
+    "endereco": "Barra da Tijuca, Rio de Janeiro",
+    "cor": "#B98A6E",
+    "tema": {
+      "escuro": "#4A3428",
+      "acento": "#F1D5C2"
+    },
+    "chamada": "Casas de 3 e 4 suítes de 318 a 580 m², com garden privativo, em condomínio fechado com clube.",
+    "descricao": "Condomínio de casas com 99 unidades: 45 casas de 3 suítes (318 a 434 m²) e 54 casas de 4 suítes (355 a 580 m²), distribuídas em subsolo, térreo, 2º pavimento e cobertura, com garden privativo e garagem para até 3 carros. Área de lazer de 2.800 m². Arquitetura e paisagismo Sá & Almeida, decoração das áreas sociais Debora Aguiar. Realização Tegra e Carvalho Hosken.",
+    "pitch": {
+      "titulo": "A casa que você sempre quis, com a segurança de um condomínio.",
+      "desejos": [
+        {
+          "t": "Casa com garden",
+          "d": "Casas de 318 a 580 m² com área externa privativa e cobertura."
+        },
+        {
+          "t": "Clube no condomínio",
+          "d": "2.800 m² de lazer para a família, sem sair de casa."
+        },
+        {
+          "t": "Até 3 vagas",
+          "d": "Garagem no subsolo com até 3 vagas por casa."
+        }
+      ],
+      "escassez": "São apenas 99 casas em todo o condomínio.",
+      "urgencia": "Entrega prevista para março de 2027 (Ed. Violeta em outubro de 2027): na tabela de dezembro, 45% de entrada e 55% no financiamento.",
+      "fomo": "Casas novas em condomínio na Barra quase não são lançadas. Quando estas forem vendidas, não haverá outras iguais.",
+      "local": "Na Barra da Tijuca, em condomínio fechado de casas da Carvalho Hosken e Tegra. Consulte o endereço com nossos consultores."
+    },
+    "capa": "img/e/claris/capa.webp",
+    "localFoto": "img/e/claris/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/claris/planta-0.webp",
+        "tipo": "Masterplan"
+      }
+    ],
+    "galeria": [],
+    "destaques": [
+      "Casas de 318 a 580 m²",
+      "Garden privativo",
+      "2.800 m² de lazer",
+      "Até 3 vagas"
+    ],
+    "unidades": [
+      {
+        "tipo": "3q",
+        "nome": "Casa de 3 suítes",
+        "area": "324 a 435 m²",
+        "preco": 4975460
+      },
+      {
+        "tipo": "4q",
+        "nome": "Casa de 4 suítes",
+        "area": "365 a 580 m²",
+        "preco": 5666150
+      }
+    ],
+    "lazer": [],
+    "proximidades": []
+  },
+  {
+    "slug": "gran-thai",
+    "status": "lancamento",
+    "entrega": "Outubro de 2028",
+    "nome": "Gran Thai",
+    "assinatura": "Leisure Residence",
+    "incorporadora": "Tegra e Carvalho Hosken",
+    "bairro": "Barra da Tijuca · Península",
+    "endereco": "Av. Flamboyants da Península, 600 – Barra da Tijuca, Rio de Janeiro",
+    "cor": "#4F7A6A",
+    "tema": {
+      "escuro": "#1E3330",
+      "acento": "#D8C7A0"
+    },
+    "chamada": "3 e 4 suítes de 125 a 211 m², upgardens e coberturas lineares e duplex na Península, da Península Collection by Tegra.",
+    "descricao": "Três torres (Shanti, Sawasdee e Siam) com 14 pavimentos tipo e coberturas, somando 245 unidades: 3 suítes de 127 a 145 m², 4 suítes de 172 a 203 m², upgardens de 3 e 4 suítes e coberturas lineares e duplex de 4 suítes de até 405 m². Arquitetura FEU, interiores Studio RO+CA, paisagismo Benedito Abbud. Realização Tegra e Carvalho Hosken.",
+    "pitch": {
+      "titulo": "O lazer de um resort tailandês na Península.",
+      "desejos": [
+        {
+          "t": "Península Collection",
+          "d": "Faz parte da coleção da Tegra no bairro mais verde da Barra."
+        },
+        {
+          "t": "Plantas de 3 e 4 suítes",
+          "d": "De 125 a 211 m², com opções de upgarden e coberturas de até 405 m²."
+        },
+        {
+          "t": "Entrada parcelada",
+          "d": "Na tabela, 35% até as chaves em ato, mensais, semestrais e parcela única; 65% no financiamento."
+        }
+      ],
+      "escassez": "As upgardens de 3 suítes já estão 100% vendidas, e restam apenas 3 coberturas na tabela de dezembro.",
+      "urgencia": "Lançamento com entrega prevista para outubro de 2028: quem compra agora parcela a entrada em 22 meses até as chaves.",
+      "fomo": "Na fase de lançamento estão as melhores condições e a maior escolha de andar e vista. Depois, sobram as unidades que ninguém escolheu.",
+      "local": "Na Av. Flamboyants da Península, no bairro planejado da Península, com áreas verdes e a Lagoa da Tijuca ao redor, ao lado do BarraShopping."
+    },
+    "capa": "img/e/gran-thai/capa.webp",
+    "plantas": [
+      {
+        "src": "img/e/gran-thai/planta-0.webp",
+        "tipo": "Posição das unidades · upgarden"
+      },
+      {
+        "src": "img/e/gran-thai/planta-1.webp",
+        "tipo": "Posição das unidades · 2º ao 13º"
+      },
+      {
+        "src": "img/e/gran-thai/planta-2.webp",
+        "tipo": "Posição das unidades · 14º"
+      },
+      {
+        "src": "img/e/gran-thai/planta-3.webp",
+        "tipo": "Posição das unidades · 15º (coberturas)"
+      }
+    ],
+    "galeria": [],
+    "destaques": [
+      "Península Collection",
+      "3 e 4 suítes",
+      "Coberturas até 405 m²",
+      "Entrega out/2028"
+    ],
+    "unidades": [
+      {
+        "tipo": "3q",
+        "nome": "3 suítes",
+        "area": "125 a 151 m²",
+        "preco": 2159730
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes",
+        "area": "174 a 211 m²",
+        "preco": 3133900
+      },
+      {
+        "tipo": "garden",
+        "nome": "Upgarden 3 suítes",
+        "area": "162 a 227 m²",
+        "preco": null,
+        "vendido": true
+      },
+      {
+        "tipo": "garden",
+        "nome": "Upgarden 4 suítes",
+        "area": "223 m²",
+        "preco": 3250170
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura linear",
+        "area": "321 m²",
+        "preco": 6487950
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex",
+        "area": "303 a 310 m²",
+        "preco": 4805370
+      }
+    ],
+    "lazer": [],
+    "proximidades": [
+      "Lagoa da Tijuca – vizinha",
+      "BarraShopping e New York City Center – ao lado",
+      "Av. das Américas – acesso rápido",
+      "Praia da Barra – próxima"
+    ]
+  },
+  {
+    "slug": "singular",
+    "status": "lancamento",
+    "entrega": "Outubro de 2028",
+    "nome": "Singular",
+    "assinatura": "Private Residence",
+    "incorporadora": "Tegra e Carvalho Hosken",
+    "bairro": "Barra da Tijuca · Península",
+    "endereco": "Av. das Acácias da Península, 540 – Barra da Tijuca, Rio de Janeiro",
+    "cor": "#9C7A5B",
+    "tema": {
+      "escuro": "#3A2A1F",
+      "acento": "#E6CFAE"
+    },
+    "chamada": "4 suítes de 221 a 229 m² com 3 vagas, em torre única com apenas 4 unidades por andar e paisagismo do Escritório Burle Marx.",
+    "descricao": "Torre única com 15 pavimentos tipo e cobertura linear, somando 62 unidades: 60 apartamentos de 4 suítes de 222 a 229 m², com 3 vagas, e 2 coberturas lineares com 4 vagas. Apenas 4 apartamentos por andar. Arquitetura A+Arquitetura, interiores Carol Miluzzi, paisagismo Escritório Burle Marx. Realização Tegra e Carvalho Hosken.",
+    "pitch": {
+      "titulo": "Exclusivo como o nome diz.",
+      "desejos": [
+        {
+          "t": "4 suítes e 3 vagas",
+          "d": "Apartamentos de 221 a 229 m², todos com 4 suítes e 3 vagas de garagem."
+        },
+        {
+          "t": "Apenas 4 por andar",
+          "d": "Torre única com 62 unidades no total: privacidade de verdade."
+        },
+        {
+          "t": "Paisagismo Burle Marx",
+          "d": "Projeto paisagístico assinado pelo Escritório Burle Marx, na Península."
+        }
+      ],
+      "escassez": "Apenas 62 unidades, e as duas coberturas lineares já estão 100% vendidas.",
+      "urgencia": "Lançamento com entrega prevista para outubro de 2028: entrada parcelada em 22 meses até as chaves.",
+      "fomo": "Torres com só 4 apartamentos por andar quase não existem mais na Península. Quando acabar, não haverá outra igual.",
+      "local": "Na Av. das Acácias da Península, no bairro planejado da Península, com áreas verdes e a Lagoa da Tijuca ao redor, ao lado do BarraShopping."
+    },
+    "capa": "img/e/singular/capa.webp",
+    "plantas": [
+      {
+        "src": "img/e/singular/planta-0.webp",
+        "tipo": "Posição das unidades · tipo (1º, 2º, 4º...)"
+      },
+      {
+        "src": "img/e/singular/planta-1.webp",
+        "tipo": "Posição das unidades · tipo (3º, 5º, 8º...)"
+      },
+      {
+        "src": "img/e/singular/planta-2.webp",
+        "tipo": "Posição das unidades · cobertura"
+      }
+    ],
+    "galeria": [],
+    "destaques": [
+      "Apenas 4 por andar",
+      "4 suítes e 3 vagas",
+      "Paisagismo Burle Marx",
+      "Península Collection"
+    ],
+    "unidades": [
+      {
+        "tipo": "4q",
+        "nome": "4 suítes",
+        "area": "221 a 229 m²",
+        "preco": 3630960
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura linear",
+        "area": "16º andar",
+        "preco": null,
+        "vendido": true
+      }
+    ],
+    "lazer": [],
+    "proximidades": [
+      "Lagoa da Tijuca – vizinha",
+      "BarraShopping e New York City Center – ao lado",
+      "Av. das Américas – acesso rápido",
+      "Praia da Barra – próxima"
+    ]
+  },
+  {
+    "slug": "riio",
+    "status": "lancamento",
+    "entrega": "A confirmar",
+    "nome": "Riio",
+    "assinatura": "by Piero Lissoni",
+    "incorporadora": "Tegra",
+    "bairro": "Barra da Tijuca · Praia da Barra (Av. Lúcio Costa)",
+    "endereco": "Av. Lúcio Costa, 4.900 – Barra da Tijuca, Rio de Janeiro",
+    "cor": "#2F6F8F",
+    "tema": {
+      "escuro": "#13303D",
+      "acento": "#CDE3EA"
+    },
+    "chamada": "De frente para a Praia da Barra, com arquitetura, interiores e paisagismo de Piero Lissoni. Valores sob consulta.",
+    "descricao": "Nove edifícios em um terreno de 30 mil m² na Av. Lúcio Costa, de frente para o mar, com 132 unidades e coberturas lineares. Arquitetura, interiores e paisagismo de Lissoni & Partners, projeto legal Arq & Urb. Realização Tegra.",
+    "pitch": {
+      "titulo": "O mar da Barra pelo olhar de Piero Lissoni.",
+      "desejos": [
+        {
+          "t": "Frente para o mar",
+          "d": "Na Av. Lúcio Costa, 4.900, de frente para a Praia da Barra."
+        },
+        {
+          "t": "Assinatura Lissoni",
+          "d": "Arquitetura, interiores e paisagismo de Lissoni & Partners, de Milão."
+        },
+        {
+          "t": "30 mil m² de terreno",
+          "d": "Apenas 132 unidades em nove edifícios baixos."
+        }
+      ],
+      "escassez": "Apenas 132 unidades em um terreno de 30 mil m² na orla.",
+      "urgencia": "Valores sob consulta: fale com um consultor para receber a tabela e a disponibilidade.",
+      "fomo": "Terrenos deste tamanho de frente para o mar da Barra não existem mais. É uma oportunidade única.",
+      "local": "Na Av. Lúcio Costa, 4.900, de frente para a Praia da Barra da Tijuca, entre a Av. Lúcio Costa e a Av. Peregrino Júnior."
+    },
+    "capa": "img/e/riio/capa.webp",
+    "plantas": [
+      {
+        "src": "img/e/riio/local.webp",
+        "tipo": "Implantação"
+      }
+    ],
+    "galeria": [],
+    "destaques": [
+      "Frente para o mar",
+      "Piero Lissoni",
+      "132 unidades",
+      "Valores sob consulta"
+    ],
+    "unidades": [
+      {
+        "tipo": "consulta",
+        "nome": "Apartamentos e coberturas",
+        "area": "Sob consulta",
+        "preco": null
+      }
+    ],
+    "lazer": [],
+    "proximidades": [
+      "Praia da Barra – em frente",
+      "Av. Lúcio Costa",
+      "Av. Peregrino Júnior"
+    ]
   }
 ];
