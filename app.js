@@ -11,7 +11,7 @@
   const brl = (n) => (n == null || !isFinite(n)) ? "Sob consulta" : n >= 1000000
     ? "R$ " + (n / 1000000).toLocaleString("pt-BR", { maximumFractionDigits: 2 }) + " mi"
     : "R$ " + Math.round(n / 1000).toLocaleString("pt-BR") + " mil";
-  const tipoLabel = (id) => (TIPOS.find((t) => t.id === id) || {}).label || id;
+  const tipoLabel = (id) => (TIPOS.find((t) => t.id === id) || {}).label || (id === "consulta" ? "Tipologias sob consulta" : id);
   const faixaDe = (preco) => FAIXAS.find((f) => preco >= f.min && preco < f.max);
   const precos = (us) => us.map((u) => u.preco).filter((x) => x != null);
   const minOf = (us) => { const p = precos(us); return p.length ? Math.min(...p) : null; };
@@ -420,13 +420,13 @@
           </div>
         </div>
       </section>` : ""}
-      <section class="wrap e-section">
+      ${(e.lazer || []).length ? `<section class="wrap e-section">
         <div class="e-head">
           <span class="e-kicker">Lazer</span>
           <h2>${e.lazer.length} espaços para viver o condomínio</h2>
         </div>
         <ul class="e-lazer">${e.lazer.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
-      </section>
+      </section>` : ""}
 
       <section class="wrap e-section">
         ${e.localFoto ? `<figure class="e-loc-photo"><img src="${esc(e.localFoto)}" alt="Região do ${esc(e.nome)}" loading="lazy"><figcaption>${esc(e.bairro)}</figcaption></figure>` : ""}
@@ -438,7 +438,7 @@
             <p class="e-addr">${ICON.pin}<span>${esc(e.endereco)}</span></p>
             <a class="btn btn-ghost" href="${maps}" target="_blank" rel="noopener">Abrir no Google Maps</a>
           </div>
-          <ul class="e-near">${e.proximidades.map((x) => {
+          <ul class="e-near">${(e.proximidades || []).map((x) => {
             const m = x.match(/^(.*?)\s+[–-]\s+(\d+\s*min)$/);
             return m ? `<li><span>${esc(m[1])}</span><b>${esc(m[2])}</b></li>` : `<li><span>${esc(x)}</span></li>`;
           }).join("")}</ul>
