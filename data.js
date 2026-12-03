@@ -778,8 +778,8 @@ window.EMPREENDIMENTOS = [
     nome: "Latitud",
     assinatura: "Riserva Golf",
     incorporadora: "RJZ Cyrela",
-    bairro: "Barra da Tijuca · Riserva Golf",
-    endereco: "Riserva Golf – Barra da Tijuca, Rio de Janeiro",
+    bairro: "Barra da Tijuca · Av. Rosauro Estellita",
+    endereco: "Av. Rosauro Estellita, 155 – Barra da Tijuca, Rio de Janeiro",
     chamada: "3 e 4 quartos e coberturas lineares ao lado do campo de golfe, com balsa até a Praia da Barra.",
     descricao: "Quatro edifícios (North, South, East e West) com 204 unidades num terreno de 17.080 m². Os moradores atravessam a Lagoa de Marapendi de balsa até a praia e têm shuttle exclusivo até o metrô Jardim Oceânico. Lazer com piscina recreativa de 25 m, aqua play, pool house com sauna e quadras.",
     cor: "#7A5A66",
@@ -803,7 +803,7 @@ window.EMPREENDIMENTOS = [
           "escassez": "Apenas 204 unidades em quatro edifícios, com poucas coberturas lineares.",
           "urgencia": "As coberturas e as plantas de 4 quartos com vista para o golfe concentram a procura.",
           "fomo": "Morar entre o golfe e a praia é um privilégio de poucos endereços. Quem fica de fora vê pela janela dos outros.",
-          "local": "No Riserva Golf, Barra da Tijuca, com balsa para a Praia da Barra pela Lagoa de Marapendi e shuttle até o metrô Jardim Oceânico."
+          "local": "Na Av. Rosauro Estellita, 155, Barra da Tijuca, ao lado do Riserva Golf, com balsa para a Praia da Barra pela Lagoa de Marapendi e shuttle até o metrô Jardim Oceânico."
     },
     capa: "img/e/latitud/capa.webp",
     localFoto: "img/e/latitud/local.webp",
@@ -4178,7 +4178,7 @@ window.EMPREENDIMENTOS = [
   {
     "slug": "riio",
     "status": "lancamento",
-    "entrega": "A confirmar",
+    "entrega": "Outubro de 2029",
     "nome": "Riio",
     "assinatura": "by Piero Lissoni",
     "incorporadora": "Tegra",
@@ -4189,7 +4189,7 @@ window.EMPREENDIMENTOS = [
       "escuro": "#13303D",
       "acento": "#CDE3EA"
     },
-    "chamada": "Apartamentos de 4 e 5 suítes de 262 a 507 m² e penthouses de até 1.042 m², de frente para o mar, com projeto de Piero Lissoni. Valores sob consulta.",
+    "chamada": "Apartamentos de 4 e 5 suítes de 262 a 507 m² e penthouses de até 1.042 m², de frente para o mar, com projeto de Piero Lissoni. A partir de R$ 7,8 milhões.",
     "descricao": "Nove edifícios baixos (Sole, Mare, Brezza, Freschezza, Aria, Orlo, Luce, Alba e Acqua) em um terreno de 30 mil m² na Av. Lúcio Costa, 4.900, entre os Postos 6 e 7. São 132 unidades: apartamentos de 4 e 5 suítes de 262 a 507 m² e penthouses de 5 e 6 suítes de 524 a 1.042 m². Arquitetura, interiores e design Lissoni & Partners, paisagismo Benedito Abbud e academia operada pela Cia Athletica. Realização Tegra.",
     "pitch": {
       "titulo": "O mar da Barra pelo olhar de Piero Lissoni.",
@@ -4207,8 +4207,8 @@ window.EMPREENDIMENTOS = [
           "d": "Lazer de resort com piscina de 50 m, cabanas privativas com piscina, spa, piano bar e quadra de tênis de saibro."
         }
       ],
-      "escassez": "Apenas 132 unidades em um terreno de 30 mil m² na orla.",
-      "urgencia": "Valores sob consulta: fale com um consultor para receber a tabela e a disponibilidade.",
+      "escassez": "Das 132 unidades, restam 80 apartamentos e 8 penthouses na tabela atual, e a penthouse de 1.042 m² é a única de 6 suítes disponível.",
+      "urgencia": "Tabela de outubro de 2026: 10% de ato, 22% em 33 mensais, parcela única e 2 anuais até as chaves e 65% no financiamento, em outubro de 2029.",
       "fomo": "Terrenos deste tamanho de frente para o mar da Barra não existem mais. É uma oportunidade única.",
       "local": "Na Av. Lúcio Costa, 4.900, entre os Postos 6 e 7, de frente para a Praia da Barra da Tijuca, em um dos trechos mais nobres da orla."
     },
@@ -4356,26 +4356,77 @@ window.EMPREENDIMENTOS = [
       "Frente para o mar",
       "Piero Lissoni",
       "Penthouses até 1.042 m²",
-      "Valores sob consulta"
+      "Entrega out/2029"
     ],
     "unidades": [
       {
         "tipo": "4q",
-        "nome": "4 suítes",
-        "area": "262 a 411 m²",
-        "preco": null
+        "nome": "4 suítes · Ed. Acqua e Luce",
+        "area": "262 m² · 3 vagas",
+        "preco": 7800000
       },
       {
         "tipo": "4q",
-        "nome": "5 suítes",
-        "area": "507 m²",
-        "preco": null
+        "nome": "4 suítes · Ed. Acqua e Alba",
+        "area": "305 m² · 4 vagas",
+        "preco": 11300000,
+        "precoLabel": "valor médio"
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes · Ed. Freschezza, Acqua e Alba",
+        "area": "319 m² · 4 vagas",
+        "preco": 13000000,
+        "precoLabel": "valor médio"
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes · Ed. Brezza, Aria e Orlo",
+        "area": "411 m² · 4 vagas",
+        "preco": 15900000,
+        "precoLabel": "valor médio"
+      },
+      {
+        "tipo": "4q",
+        "nome": "5 suítes · Ed. Sole e Mare",
+        "area": "507 m² · 5 vagas",
+        "preco": 27800000,
+        "precoLabel": "valor médio"
       },
       {
         "tipo": "cobertura",
-        "nome": "Penthouses de 5 e 6 suítes",
-        "area": "524 a 1.042 m²",
-        "preco": null
+        "nome": "Penthouse 5 suítes · Ed. Luce",
+        "area": "524 m² · 5 vagas",
+        "preco": 17500000,
+        "precoLabel": "valor"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Penthouse 5 suítes · Ed. Alba",
+        "area": "635 m² · 5 vagas",
+        "preco": 25000000,
+        "precoLabel": "valor médio"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Penthouse 5 suítes · Ed. Freschezza",
+        "area": "660 m² · 5 vagas",
+        "preco": 27000000,
+        "precoLabel": "valor"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Penthouse 5 suítes · Ed. Brezza, Aria e Orlo",
+        "area": "830 m² · 5 vagas",
+        "preco": 32000000,
+        "precoLabel": "valor médio"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Penthouse 6 suítes · Ed. Sole ou Mare",
+        "area": "1.042 m² · 6 vagas",
+        "preco": 59800000,
+        "precoLabel": "valor"
       }
     ],
     "lazer": [
@@ -4420,14 +4471,14 @@ window.EMPREENDIMENTOS = [
     "nome": "Kronos",
     "assinatura": "by Tegra",
     "incorporadora": "Tegra e Ager",
-    "bairro": "Barra da Tijuca · Posto 5",
+    "bairro": "Barra da Tijuca · Bosque Marapendi",
     "endereco": "Av. Afonso Arinos de Melo Franco, 425 – Barra da Tijuca, Rio de Janeiro",
     "cor": "#B08A62",
     "tema": {
       "escuro": "#3E3024",
       "acento": "#E9D8BF"
     },
-    "chamada": "2 quartos e 3 e 4 suítes de 77 a 147 m², upgardens e coberturas duplex de até 301 m², a poucos passos da Praia da Barra (Posto 5).",
+    "chamada": "2 quartos e 3 e 4 suítes de 77 a 147 m², upgardens e coberturas duplex de até 301 m², ao lado do Bosque Marapendi.",
     "descricao": "Torre única com 8 unidades por andar e 194 apartamentos, inspirada na arquitetura grega contemporânea e nas Blue Zones: 2 quartos (1 suíte) de 77 a 81 m², 3 suítes de 120 m², 4 suítes de 147 m², upgardens de 91 a 167 m², coberturas lineares de 174 m² e duplex de 247 a 301 m². Rooftop com vista da Barra, Kronos Spa com piscina coberta e paisagismo conceito EDSA. Arquitetura Sérgio Gattáss, interiores Carol Miluzzi. Realização Tegra e Ager.",
     "pitch": {
       "titulo": "Onde o tempo não tem pressa.",
@@ -4441,14 +4492,14 @@ window.EMPREENDIMENTOS = [
           "d": "Terraço no topo com espelho-d'água, lounges e espaço gourmet com vista para a Barra."
         },
         {
-          "t": "A poucos passos da praia",
-          "d": "No Posto 5, com acesso ao Bosque Marapendi e ao clube da ABM."
+          "t": "Ao lado do Bosque Marapendi",
+          "d": "Verde preservado na porta de casa, com acesso ao clube da ABM."
         }
       ],
       "escassez": "As coberturas lineares já estão 100% vendidas, e restam apenas 4 coberturas duplex e 7 upgardens na tabela de dezembro.",
       "urgencia": "Lançamento com entrega prevista para dezembro de 2029: entrada de 8% e o restante até as chaves em 30 mensais, anuais e parcela única; 55% no financiamento.",
       "fomo": "Na fase de lançamento estão as melhores condições e a maior escolha de andar e vista.",
-      "local": "Na Av. Afonso Arinos de Melo Franco, 425, a poucos passos da Praia da Barra (Posto 5), com o Bosque Marapendi, o Colégio pH, os shoppings Città América e Downtown e supermercados por perto."
+      "local": "Na Av. Afonso Arinos de Melo Franco, 425, ao lado do Bosque Marapendi, com o Colégio pH, os shoppings Città América e Downtown e supermercados por perto."
     },
     "capa": "img/e/kronos/capa.webp",
     "localFoto": "img/e/kronos/local.webp",
@@ -4593,7 +4644,7 @@ window.EMPREENDIMENTOS = [
       }
     ],
     "destaques": [
-      "Posto 5",
+      "Bosque Marapendi",
       "Rooftop com vista",
       "Kronos Spa",
       "Entrega dez/2029"
@@ -4677,7 +4728,6 @@ window.EMPREENDIMENTOS = [
       "Mini market"
     ],
     "proximidades": [
-      "Praia da Barra (Posto 5) – a poucos passos",
       "Bosque Marapendi – ao lado",
       "Colégio pH",
       "Shoppings Città América e Downtown",
