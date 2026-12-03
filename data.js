@@ -8238,10 +8238,221 @@ window.EMPREENDIMENTOS = [
     "plantas": [
       {
         "src": "img/e/arte-design/planta-0.webp",
-        "tipo": "Térreo e jirau"
+        "tipo": "Townhouse (pavimentos inferior e superior)",
+        "disp": "Townhouse"
       },
       {
         "src": "img/e/arte-design/planta-1.webp",
+        "tipo": "Townhouse (pavimentos inferior e superior)",
+        "disp": "Townhouse"
+      },
+      {
+        "src": "img/e/arte-design/planta-2.webp",
+        "tipo": "Townhouse (pavimentos inferior e superior)",
+        "disp": "Townhouse"
+      },
+      {
+        "src": "img/e/arte-design/planta-3.webp",
+        "tipo": "Townhouse (pavimentos inferior e superior)",
+        "disp": "Townhouse"
+      },
+      {
+        "src": "img/e/arte-design/planta-4.webp",
+        "tipo": "Townhouse (pavimentos inferior e superior)",
+        "disp": "Townhouse"
+      },
+      {
+        "src": "img/e/arte-design/planta-5.webp",
+        "tipo": "Townhouse (pavimentos inferior e superior)",
+        "disp": "Townhouse"
+      },
+      {
+        "src": "img/e/arte-design/planta-6.webp",
+        "tipo": "Townhouse (pavimentos inferior e superior)",
+        "disp": "Townhouse"
+      },
+      {
+        "src": "img/e/arte-design/planta-7.webp",
+        "tipo": "Townhouse (pavimentos inferior e superior)",
+        "disp": "Townhouse"
+      },
+      {
+        "src": "img/e/arte-design/planta-8.webp",
+        "tipo": "Townhouse (pavimentos inferior e superior)",
+        "disp": "Townhouse"
+      },
+      {
+        "src": "img/e/arte-design/planta-9.webp",
+        "tipo": "Up garden",
+        "disp": [
+          "Up garden",
+          "Up garden double suítes"
+        ]
+      },
+      {
+        "src": "img/e/arte-design/planta-10.webp",
+        "tipo": "Up garden",
+        "disp": [
+          "Up garden",
+          "Up garden double suítes"
+        ]
+      },
+      {
+        "src": "img/e/arte-design/planta-11.webp",
+        "tipo": "Up garden",
+        "disp": [
+          "Up garden",
+          "Up garden double suítes"
+        ]
+      },
+      {
+        "src": "img/e/arte-design/planta-12.webp",
+        "tipo": "Up garden",
+        "disp": [
+          "Up garden",
+          "Up garden double suítes"
+        ]
+      },
+      {
+        "src": "img/e/arte-design/planta-13.webp",
+        "tipo": "Up garden",
+        "disp": [
+          "Up garden",
+          "Up garden double suítes"
+        ]
+      },
+      {
+        "src": "img/e/arte-design/planta-14.webp",
+        "tipo": "Up garden",
+        "disp": [
+          "Up garden",
+          "Up garden double suítes"
+        ]
+      },
+      {
+        "src": "img/e/arte-design/planta-15.webp",
+        "tipo": "Up garden",
+        "disp": [
+          "Up garden",
+          "Up garden double suítes"
+        ]
+      },
+      {
+        "src": "img/e/arte-design/planta-16.webp",
+        "tipo": "Studio",
+        "disp": "Studio"
+      },
+      {
+        "src": "img/e/arte-design/planta-17.webp",
+        "tipo": "Studio",
+        "disp": "Studio"
+      },
+      {
+        "src": "img/e/arte-design/planta-18.webp",
+        "tipo": "Studio",
+        "disp": "Studio"
+      },
+      {
+        "src": "img/e/arte-design/planta-19.webp",
+        "tipo": "Studio",
+        "disp": "Studio"
+      },
+      {
+        "src": "img/e/arte-design/planta-20.webp",
+        "tipo": "Studio",
+        "disp": "Studio"
+      },
+      {
+        "src": "img/e/arte-design/planta-21.webp",
+        "tipo": "Double suítes",
+        "disp": "Double suítes"
+      },
+      {
+        "src": "img/e/arte-design/planta-22.webp",
+        "tipo": "Double suítes",
+        "disp": "Double suítes"
+      },
+      {
+        "src": "img/e/arte-design/planta-23.webp",
+        "tipo": "Double suítes",
+        "disp": "Double suítes"
+      },
+      {
+        "src": "img/e/arte-design/planta-24.webp",
+        "tipo": "Cobertura duplex (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex"
+      },
+      {
+        "src": "img/e/arte-design/planta-25.webp",
+        "tipo": "Cobertura duplex (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex"
+      },
+      {
+        "src": "img/e/arte-design/planta-26.webp",
+        "tipo": "Cobertura duplex (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex"
+      },
+      {
+        "src": "img/e/arte-design/planta-27.webp",
+        "tipo": "Cobertura duplex (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex"
+      },
+      {
+        "src": "img/e/arte-design/planta-28.webp",
+        "tipo": "Cobertura duplex (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex"
+      },
+      {
+        "src": "img/e/arte-design/planta-29.webp",
+        "tipo": "Cobertura duplex (1º e 2º pavimentos)",
+        "disp": "Cobertura duplex"
+      },
+      {
+        "src": "img/e/arte-design/planta-30.webp",
+        "tipo": "Lojas",
+        "disp": "Loja"
+      },
+      {
+        "src": "img/e/arte-design/planta-31.webp",
+        "tipo": "Lojas",
+        "disp": "Loja"
+      },
+      {
+        "src": "img/e/arte-design/planta-32.webp",
+        "tipo": "Lojas",
+        "disp": "Loja"
+      },
+      {
+        "src": "img/e/arte-design/planta-33.webp",
+        "tipo": "Lojas",
+        "disp": "Loja"
+      },
+      {
+        "src": "img/e/arte-design/planta-34.webp",
+        "tipo": "Lojas",
+        "disp": "Loja"
+      },
+      {
+        "src": "img/e/arte-design/planta-35.webp",
+        "tipo": "Lojas",
+        "disp": "Loja"
+      },
+      {
+        "src": "img/e/arte-design/planta-36.webp",
+        "tipo": "Lojas",
+        "disp": "Loja"
+      },
+      {
+        "src": "img/e/arte-design/planta-37.webp",
+        "tipo": "Lojas",
+        "disp": "Loja"
+      },
+      {
+        "src": "img/e/arte-design/planta-38.webp",
+        "tipo": "Térreo e jirau"
+      },
+      {
+        "src": "img/e/arte-design/planta-39.webp",
         "tipo": "PUC e rooftop"
       }
     ],
