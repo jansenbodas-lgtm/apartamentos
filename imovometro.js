@@ -13,7 +13,7 @@
     "orygem": "orygem", "concept": "concept", "latitud": "latitud", "we-barra": "we-barra-living",
     "majestic": "majestic", "coupe": "coupe-tower", "in-the-park": "in-the-park", "endless": "endless",
     "wave": "wave-by-yoo", "woods": "woods", "ox": "ox-park", "on-resort": "on-resort",
-    "lpj-jasmim": "living-parque-jardim-lirio", "lpj-orquidea": "living-parque-jardim-lirio", "lpj-lirio": "living-parque-jardim-lirio", "lvp": "living-vista-parque", "like": "rjz-cyrela-like", "pura": "pura", "oro": "oro", "oro-alianza": "oro", "elos": "elos", "saint-michel": "saint-michel", "millenio": "millenio", "viure": "viure", "astra": "astra", "astra-f1": "astra", "cyano": "cyano", "kronos": "kronos", "riio": "riio", "gq-f1": "grand-quartier", "gq-f2": "grand-quartier", "icon": "icon", "epic": "epic", "gaea": "gaea", "claris": "claris", "claris-violeta": "claris", "gran-thai": "gran-thai", "singular": "singular"
+    "lpj-jasmim": "living-parque-jardim-lirio", "lpj-orquidea": "living-parque-jardim-lirio", "lpj-lirio": "living-parque-jardim-lirio", "lvp": "living-vista-parque", "like": "rjz-cyrela-like", "pura": "pura", "oro": "oro", "oro-alianza": "oro", "elos": "elos", "saint-michel": "saint-michel", "millenio": "millenio", "viure": "viure", "astra": "astra", "astra-f1": "astra", "cyano": "cyano", "kronos": "kronos", "riio": "riio", "gq-f1": "grand-quartier", "gq-f2": "grand-quartier", "icon": "icon", "epic": "epic", "oceana": "oceana", "atlantico": "atlantico", "gaea": "gaea", "claris": "claris", "claris-violeta": "claris", "gran-thai": "gran-thai", "singular": "singular"
   };
   const ST = { pronto: "Pronto", obras: "Em obras", lancamento: "Lançamento" };
   const KIND = { apto: "Apartamento", garden: "Garden", cob: "Cobertura", studio: "Studio", double: "Double suíte", townhouse: "Townhouse" };
@@ -78,7 +78,8 @@
   let FG = false, items = [], tab = "todos", ctxResumo = "";
 
   function areaRange(us) { const a = us.map((u) => u.a); const lo = Math.min(...a), hi = Math.max(...a); return lo === hi ? fa(lo) + " m²" : fa(lo) + " a " + fa(hi) + " m²"; }
-  function typos(us) { return [...new Set(us.map((u) => u.k === "apto" ? (u.q ? u.q + (u.q === 1 ? " quarto" : " quartos") : "Apartamento") : (KIND[u.k] + (u.q && u.k !== "studio" && u.k !== "double" ? " " + u.q + "Q" : ""))))]; }
+  const qLbl = (u) => u.q + (u.p.suites ? (u.q === 1 ? " suíte" : " suítes") : (u.q === 1 ? " quarto" : " quartos"));
+  function typos(us) { return [...new Set(us.map((u) => u.k === "apto" ? (u.q ? qLbl(u) : "Apartamento") : (KIND[u.k] + (u.q && u.k !== "studio" && u.k !== "double" ? " " + u.q + "Q" : ""))))]; }
 
   function card(it, idx) {
     const p = it.p, us = it.us, m = us.reduce((x, y) => y.pr < x.pr ? y : x), pg = PAGINA[p.id];
@@ -202,7 +203,7 @@
       const k = +b.dataset.imo;
       if (k < 0) return window.openLead("geral", "", { busca: ctxResumo });
       const it = items[k], u = it.cheap, pg = PAGINA[it.p.id];
-      const tipo = (u.k === "apto" ? (u.q ? u.q + (u.q === 1 ? " quarto" : " quartos") : "Apartamento") : KIND[u.k]) + " · " + fa(u.a) + " m²";
+      const tipo = (u.k === "apto" ? (u.q ? qLbl(u) : "Apartamento") : KIND[u.k]) + " · " + fa(u.a) + " m²";
       window.openLead(pg || "imo", tipo, { nome: it.p.n, slug: pg || "imo-" + it.p.id, busca: `${ctxResumo} · ${u.tw}, unidade ${u.un} (${brl(u.pr)})` });
     });
     q("#fImo").addEventListener("submit", (e) => { e.preventDefault(); calc(); });
