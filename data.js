@@ -4767,5 +4767,468 @@ window.EMPREENDIMENTOS = [
       "Shoppings Città América e Downtown",
       "Supermercados Assaí e Zona Sul"
     ]
+  },
+  {
+    "slug": "oceana",
+    "status": null,
+    "entrega": null,
+    "nome": "Oceana Golf",
+    "assinatura": "Absolute Design",
+    "incorporadora": "Patrimar",
+    "bairro": "Barra da Tijuca · Campo de Golfe Olímpico",
+    "endereco": "Campo de Golfe Olímpico – Barra da Tijuca, Rio de Janeiro",
+    "cor": "#A88A3A",
+    "tema": {
+      "escuro": "#4A3C18",
+      "acento": "#E8D9A8"
+    },
+    "chamada": "Apartamentos de 4 suítes de 194 a 268 m² e coberturas lineares de 396 a 547 m², ao lado do campo de golfe olímpico, com vista para o mar.",
+    "descricao": "Seis torres (Oceana 1.000 a 6.000) com dois apartamentos por andar, ao lado do Campo de Golfe Olímpico. Espelho-d'água de cerca de 120 m, piscina coberta climatizada com raia, spa, quadra de tênis de saibro, balsa para a Praia da Reserva e certificação sustentável EDGE. Arquitetura Feu Arquitetura, paisagismo Benedito Abbud e interiores Debora Aguiar. Realização Patrimar.",
+    "pitch": {
+      "titulo": "Uma nova arte de viver, entre o golfe e o mar.",
+      "desejos": [
+        {
+          "t": "Vista para o mar e o golfe",
+          "d": "Varandas amplas voltadas para o Campo de Golfe Olímpico e o mar da Barra."
+        },
+        {
+          "t": "Espelho-d'água de 120 m",
+          "d": "Paisagismo de Benedito Abbud com ilha do fogo, pool bar e piscina coberta climatizada com raia."
+        },
+        {
+          "t": "Balsa até a praia",
+          "d": "Balsa pela Lagoa de Marapendi até a Praia da Reserva, com beach car e beach point no condomínio."
+        }
+      ],
+      "escassez": "Apenas dois apartamentos por andar, em seis torres, e poucas coberturas lineares de até 547 m².",
+      "urgencia": "Fale com um consultor para receber a tabela atualizada e a disponibilidade por torre.",
+      "fomo": "O primeiro empreendimento da Patrimar no Rio foi um dos maiores sucessos de vendas da Barra nos últimos anos.",
+      "local": "Ao lado do Campo de Golfe Olímpico, perto da Av. das Américas, com o BRT em frente, o Vogue Square e a Escola Americana a 3 minutos e balsa pela Lagoa de Marapendi até a Praia da Reserva."
+    },
+    "capa": "img/e/oceana/capa.webp",
+    "localFoto": "img/e/oceana/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/oceana/planta-0.webp",
+        "tipo": "4 suítes · 194 m² (Oceana 1.000 e 6.000)"
+      },
+      {
+        "src": "img/e/oceana/planta-1.webp",
+        "tipo": "4 suítes · 232 m² (Oceana 2.000 e 5.000)"
+      },
+      {
+        "src": "img/e/oceana/planta-2.webp",
+        "tipo": "4 suítes · 268 m² (Oceana 3.000 e 4.000)"
+      },
+      {
+        "src": "img/e/oceana/planta-3.webp",
+        "tipo": "Implantação"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/oceana/00.webp",
+        "legenda": "Torre do Oceana Golf",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/oceana/01.webp",
+        "legenda": "Vista do campo de golfe",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/oceana/02.webp",
+        "legenda": "Espelho d’água com cerca de 120 m",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/oceana/03.webp",
+        "legenda": "Varanda com vista para o mar e o golfe",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/oceana/04.webp",
+        "legenda": "Pool bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/05.webp",
+        "legenda": "Caminhos com e-bikes e patinetes",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/06.webp",
+        "legenda": "Espelho d’água com ilha do fogo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/07.webp",
+        "legenda": "Academia envolvida pelo espelho d’água",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/08.webp",
+        "legenda": "Piscina coberta climatizada com raia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/09.webp",
+        "legenda": "Salão de festas e gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/10.webp",
+        "legenda": "Adega",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/11.webp",
+        "legenda": "Espaço kids",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/12.webp",
+        "legenda": "Vista aérea do lazer",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/13.webp",
+        "legenda": "Quadra de tênis de saibro",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/14.webp",
+        "legenda": "Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/15.webp",
+        "legenda": "Saunas seca e a vapor",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/oceana/16.webp",
+        "legenda": "Piscina da cobertura",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/oceana/17.webp",
+        "legenda": "Varanda gourmet",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/oceana/18.webp",
+        "legenda": "Sala com vista para o mar",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/oceana/19.webp",
+        "legenda": "Suíte master",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/oceana/20.webp",
+        "legenda": "Sala ampliada com home office",
+        "cat": "apartamento"
+      }
+    ],
+    "destaques": [
+      "Vista mar e golfe",
+      "2 por andar",
+      "Espelho-d'água de 120 m",
+      "Balsa até a praia"
+    ],
+    "unidades": [
+      {
+        "tipo": "4q",
+        "nome": "4 suítes (Oceana 1.000 e 6.000)",
+        "area": "194 m²",
+        "preco": null
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes (Oceana 2.000 e 5.000)",
+        "area": "232 m²",
+        "preco": null
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes (Oceana 3.000 e 4.000)",
+        "area": "268 m²",
+        "preco": null
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura linear 4 suítes",
+        "area": "396 a 547 m²",
+        "preco": null
+      }
+    ],
+    "lazer": [
+      "Espelho-d'água de cerca de 120 m",
+      "Ilha do fogo",
+      "Piscina adulto",
+      "Piscina recreativa",
+      "Acqua play",
+      "Pool bar",
+      "Piscina coberta climatizada com raia",
+      "Deck e prainha",
+      "Solarium",
+      "Academia",
+      "Spinning",
+      "Pilates",
+      "Salão de festas",
+      "Espaço gourmet",
+      "Adega",
+      "Sala multiuso",
+      "Terraço funcional",
+      "Pista de caminhada",
+      "Espaço kids",
+      "Espaço teen",
+      "Playground",
+      "Quadra de tênis de saibro",
+      "Quadra poliesportiva",
+      "Quadra de beach tennis",
+      "Gazebo",
+      "Espaço zen",
+      "Lounge Golf View",
+      "Spa",
+      "Saunas seca e a vapor",
+      "Espaço beauty",
+      "Sala de massagem",
+      "Workplace",
+      "Pet place"
+    ],
+    "proximidades": [
+      "Campo de Golfe Olímpico – em frente",
+      "Estação do BRT – em frente",
+      "Vogue Square – 3 min",
+      "Escola Americana – 3 min",
+      "Supermercado Zona Sul – 3 min",
+      "Rio Design Barra – 4 min",
+      "The British School – 7 min",
+      "BarraShopping – 7 min",
+      "Village Mall – 8 min"
+    ]
+  },
+  {
+    "slug": "atlantico",
+    "status": null,
+    "entrega": null,
+    "nome": "Atlântico Golf",
+    "assinatura": "Absolute Design",
+    "incorporadora": "Patrimar",
+    "bairro": "Barra da Tijuca · Campo de Golfe Olímpico",
+    "endereco": "Campo de Golfe Olímpico – Barra da Tijuca, Rio de Janeiro",
+    "cor": "#2F8C8A",
+    "tema": {
+      "escuro": "#0F2A2C",
+      "acento": "#9FE0DA"
+    },
+    "chamada": "Apartamentos de 2, 3 e 4 suítes de 117 a 220 m² e coberturas lineares de 276 a 424 m², em frente ao campo de golfe olímpico.",
+    "descricao": "Três torres (Atlântico 1.000, 2.000 e 3.000) em frente ao Campo de Golfe Olímpico, com vista para o golfe, a Reserva de Marapendi, a Pedra da Gávea e o mar. Lazer com piscina de borda infinita, piscina com raia de cerca de 50 m, espelho-d'água de cerca de 180 m e cerca de 9.000 m² de área verde. Arquitetura Feu Arquitetura, paisagismo Benedito Abbud e interiores Fernanda Marques. Realização Patrimar.",
+    "pitch": {
+      "titulo": "O upgrade do upgrade.",
+      "desejos": [
+        {
+          "t": "Em frente ao golfe olímpico",
+          "d": "Vista para o campo de golfe, a Reserva de Marapendi, a Pedra da Gávea e o mar da Barra."
+        },
+        {
+          "t": "Piscina de borda infinita",
+          "d": "Integrada ao golfe, com piscina de raia de 50 m, deck molhado e cerca de 9.000 m² de área verde."
+        },
+        {
+          "t": "Balsa até a praia",
+          "d": "Balsa pela Lagoa de Marapendi até a Praia da Reserva, com beach car e beach point."
+        }
+      ],
+      "escassez": "São apenas três torres, e as coberturas lineares de até 424 m² são poucas.",
+      "urgencia": "Fale com um consultor para receber a tabela atualizada e a disponibilidade por torre.",
+      "fomo": "Depois do sucesso do Oceana Golf, o Atlântico Golf é o novo empreendimento da Patrimar na mesma região.",
+      "local": "Em frente ao Campo de Golfe Olímpico, perto da Av. das Américas, com o BRT em frente, o Vogue Square e a Escola Americana a 3 minutos e balsa pela Lagoa de Marapendi até a Praia da Reserva."
+    },
+    "capa": "img/e/atlantico/capa.webp",
+    "localFoto": "img/e/atlantico/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/atlantico/planta-0.webp",
+        "tipo": "Implantação"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/atlantico/00.webp",
+        "legenda": "As três torres do Atlântico Golf",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/atlantico/01.webp",
+        "legenda": "Vista do campo de golfe olímpico",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/atlantico/02.webp",
+        "legenda": "Varanda do final 01 · 4 suítes · Atlântico 3.000",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/atlantico/03.webp",
+        "legenda": "Espaços de convivência",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/04.webp",
+        "legenda": "Piscina com raia de cerca de 50 m",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/05.webp",
+        "legenda": "Deck molhado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/06.webp",
+        "legenda": "Piscina coberta climatizada",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/07.webp",
+        "legenda": "Quadra de tênis de saibro",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/08.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/09.webp",
+        "legenda": "Espaço kids",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/10.webp",
+        "legenda": "Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/11.webp",
+        "legenda": "Espaço beauty",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/12.webp",
+        "legenda": "Sala de massagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/13.webp",
+        "legenda": "Paisagismo com cerca de 9.000 m² de área verde",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/14.webp",
+        "legenda": "Pool bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/15.webp",
+        "legenda": "Workplace com sala de reunião",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/16.webp",
+        "legenda": "Playground com pomar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/atlantico/17.webp",
+        "legenda": "Guarita com vidro balístico",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/atlantico/18.webp",
+        "legenda": "Hall do subsolo",
+        "cat": "fachada"
+      }
+    ],
+    "destaques": [
+      "Em frente ao golfe",
+      "Borda infinita",
+      "9.000 m² de verde",
+      "Balsa até a praia"
+    ],
+    "unidades": [
+      {
+        "tipo": "2q",
+        "tipos": [
+          "3q",
+          "4q"
+        ],
+        "nome": "Apartamentos de 2, 3 e 4 suítes",
+        "area": "117 a 220 m²",
+        "preco": null
+      },
+      {
+        "tipo": "cobertura",
+        "tipos": [
+          "4q"
+        ],
+        "nome": "Cobertura linear 4 suítes",
+        "area": "276 a 424 m²",
+        "preco": null
+      }
+    ],
+    "lazer": [
+      "Piscina com borda infinita",
+      "Piscina com raia de cerca de 50 m",
+      "Espelho-d'água de cerca de 180 m",
+      "Deck molhado",
+      "Prainha",
+      "Solarium",
+      "Piscina infantil com acqua play",
+      "Pool bar",
+      "Piscina coberta climatizada com raia",
+      "Salão de festas",
+      "Espaço gourmet",
+      "Churrasqueira",
+      "Wine bar",
+      "Academia",
+      "Spinning",
+      "Pilates",
+      "Crossfit zone",
+      "Sala multiuso",
+      "Pista de caminhada",
+      "Espaços de convivência",
+      "Ilha do fogo",
+      "Espaço kids",
+      "Espaço jogos",
+      "Playground",
+      "Pista de skate",
+      "Quadra de tênis de saibro",
+      "Quadra poliesportiva",
+      "Quadra de areia",
+      "Espaço zen",
+      "Lounge Golf View",
+      "Spa",
+      "Saunas seca e a vapor",
+      "Espaço beauty",
+      "Sala de massagem",
+      "Workplace",
+      "Horta e pomar",
+      "Pet place"
+    ],
+    "proximidades": [
+      "Campo de Golfe Olímpico – em frente",
+      "Estação do BRT – em frente",
+      "Vogue Square – 3 min",
+      "Escola Americana – 3 min",
+      "Supermercado Zona Sul – 3 min",
+      "Rio Design Barra – 4 min",
+      "The British School – 7 min",
+      "BarraShopping – 7 min",
+      "Village Mall – 8 min"
+    ]
   }
 ];

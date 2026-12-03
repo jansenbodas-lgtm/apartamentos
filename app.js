@@ -341,7 +341,7 @@
     const fotos = [{ src: e.capa, legenda: e.nome + " " + e.assinatura, cat: "lazer" }].concat(e.galeria.filter((g) => g.src !== e.capa))
       .map((g) => ({ ...g, cat: g.cat || catDe(g.legenda) }));
     const catsUsadas = CATS.filter((c) => fotos.some((f) => f.cat === c.id));
-    const tipos = [...new Set(e.unidades.map((u) => tipoLabel(u.tipo)))].join(", ");
+    const tipos = [...new Set(e.unidades.flatMap((u) => [u.tipo, ...(u.tipos || [])]).sort((a, b) => TIPOS.findIndex((t) => t.id === a) - TIPOS.findIndex((t) => t.id === b)).map(tipoLabel))].join(", ");
 
     app.innerHTML = `
       <div class="emp" style="--e-dark:${t.escuro};--e-acc:${t.acento};--e-cor:${e.cor}">
