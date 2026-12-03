@@ -395,6 +395,26 @@ footer a{color:var(--muted)}
 .card-foot .btn-primary:focus-visible{outline-color:#0D2A30}
 
 
+/* ===== Depoimentos ===== */
+.depo{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);margin-block:clamp(40px,6vw,72px);align-items:start}
+.depo-intro{display:grid;gap:14px;position:sticky;top:88px}
+.depo-intro h2{font-family:var(--f-display);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.12;margin:0;text-wrap:balance}
+.depo-intro p{margin:0;color:var(--muted);line-height:1.6}
+.depo-marcas{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.depo-marcas li{font-size:.8rem;font-weight:600;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.depo-nota{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line)}
+.depo-nota b{font-family:var(--f-display);font-size:1.9rem;line-height:1}
+.depo-nota span:last-child{font-size:.85rem;color:var(--muted)}
+.depo .stars{color:var(--sun);letter-spacing:2px}
+.depo-lista{columns:2 260px;column-gap:16px}
+.depo-card{break-inside:avoid;margin:0 0 16px;padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);display:grid;gap:12px}
+.depo-card blockquote{margin:0;display:grid;gap:10px;line-height:1.55}
+.depo-card blockquote p{margin:0}
+.depo-card figcaption{display:flex;align-items:center;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
+.depo-card figcaption span:last-child{display:grid}
+.depo-card small{color:var(--muted);font-size:.78rem}
+.depo-av{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--lagoon);color:var(--lagoon-ink);font-weight:700;font-size:.85rem;flex:none}
+@media (max-width:860px){.depo{grid-template-columns:minmax(0,1fr)}.depo-intro{position:static}}
 /* ===== Logo JBI ===== */
 .jbi{display:inline-flex;align-items:baseline;gap:5px;font-family:var(--f-body);font-weight:800;letter-spacing:.16em;font-size:13px;color:var(--lagoon);border:1.5px solid currentColor;padding:5px 9px 4px;border-radius:3px;white-space:nowrap;line-height:1}
 .jbi span{font-weight:500}
