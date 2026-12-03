@@ -344,7 +344,10 @@
     const fotos = [{ src: e.capa, legenda: e.nome + " " + e.assinatura, cat: "lazer" }].concat(e.galeria.filter((g) => g.src !== e.capa))
       .map((g) => ({ ...g, cat: g.cat || catDe(g.legenda) }));
     const catsUsadas = CATS.filter((c) => fotos.some((f) => f.cat === c.id));
-    const tipos = [...new Set(e.unidades.flatMap((u) => [u.tipo, ...(u.tipos || [])]).sort((a, b) => TIPOS.findIndex((t) => t.id === a) - TIPOS.findIndex((t) => t.id === b)).map(tipoLabel))].join(", ");
+    const tipos = [...new Set(e.unidades.flatMap((u) => [u.tipo, ...(u.tipos || [])]).sort((a, b) => TIPOS.findIndex((t) => t.id === a) - TIPOS.findIndex((t) => t.id === b)).map((id) => {
+      const m = /^(\d)q$/.exec(id), us = e.unidades.filter((u) => u.tipo === id || (u.tipos || []).includes(id));
+      return m && us.length && us.every((u) => /suítes?/i.test(u.nome) && !/quartos?/i.test(u.nome)) ? m[1] + " suítes" : tipoLabel(id);
+    }))].join(", ");
 
     app.innerHTML = `
       <div class="emp" style="--e-dark:${t.escuro};--e-acc:${t.acento};--e-cor:${e.cor}">

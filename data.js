@@ -4770,8 +4770,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     "slug": "oceana",
-    "status": null,
-    "entrega": null,
+    "status": "pronto",
+    "entrega": "Pronto para morar",
     "nome": "Oceana Golf",
     "assinatura": "Absolute Design",
     "incorporadora": "Patrimar",
@@ -5121,8 +5121,8 @@ window.EMPREENDIMENTOS = [
   },
   {
     "slug": "atlantico",
-    "status": null,
-    "entrega": null,
+    "status": "pronto",
+    "entrega": "Pronto para morar",
     "nome": "Atlântico Golf",
     "assinatura": "Absolute Design",
     "incorporadora": "Patrimar",
