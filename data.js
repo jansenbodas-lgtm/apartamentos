@@ -5795,5 +5795,649 @@ window.EMPREENDIMENTOS = [
       "Hospital Sarah e Barra D'Or",
       "Terminal Alvorada"
     ]
+  },
+  {
+    "slug": "icon",
+    "status": "obras",
+    "entrega": "Novembro de 2027",
+    "nome": "Icon Golf",
+    "assinatura": "Residence",
+    "incorporadora": "Patrimar",
+    "bairro": "Barra da Tijuca · Av. Ermanno Dallari",
+    "endereco": "Av. Ermanno Dallari, 98 – Barra da Tijuca, Rio de Janeiro",
+    "cor": "#3D3A9E",
+    "tema": {
+      "escuro": "#1F1D5C",
+      "acento": "#C9C6F5"
+    },
+    "chamada": "2 quartos e 3 suítes de 78 a 128 m², garden houses com piscina e coberturas, ao lado do Golfe Olímpico, com entrega em novembro de 2027.",
+    "descricao": "Duas torres (Icon 1.000 e 2.000) em um terreno de 12.788 m² na Av. Ermanno Dallari, na região do Golfe Olímpico. Apartamentos de 2 quartos e 3 suítes de 78 a 128 m², garden houses de 104 a 194 m² e coberturas de 157 a 205 m², com piscina nos apartamentos do primeiro pavimento e nas coberturas. Lazer com quadra de tênis de saibro, piscina com jet swim, ring box e gestão desportiva da Companhia Athletica. Arquitetura Feu Arquitetura, interiores João Armentano e paisagismo Benedito Abbud. Realização Patrimar.",
+    "pitch": {
+      "titulo": "Ícone de um novo jeito de morar no Golfe Olímpico.",
+      "desejos": [
+        {
+          "t": "Ao lado do Golfe Olímpico",
+          "d": "Vista para o campo de golfe, as lagoas, o mar e as montanhas."
+        },
+        {
+          "t": "Piscina privativa",
+          "d": "Garden houses no primeiro pavimento e coberturas com piscina."
+        },
+        {
+          "t": "Lazer de clube",
+          "d": "Tênis de saibro, piscina com jet swim, ring box, quadra de areia e gestão desportiva da Companhia Athletica."
+        }
+      ],
+      "escassez": "Restam apenas 17 unidades nas duas torres na tabela de dezembro.",
+      "urgencia": "Tabela de dezembro de 2026, com entrega em novembro de 2027: 10% de entrada, 30% até as chaves em 3 mensais, 5 mensais e 1 intermediária, e 60% no financiamento.",
+      "fomo": "Um ano para as chaves: é a fase de comprar na planta com prazo curto e entrar logo.",
+      "local": "Na Av. Ermanno Dallari, 98, ao lado do Campo de Golfe Olímpico, com academia e hortifruti a pé, o Vogue Square a 750 m, o Zona Sul a 1,1 km e o Rio Design Barra a 2 km."
+    },
+    "capa": "img/e/icon/capa.webp",
+    "localFoto": "img/e/icon/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/icon/planta-0.webp",
+        "tipo": "Implantação"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/icon/00.webp",
+        "legenda": "Fachada do Icon",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/icon/01.webp",
+        "legenda": "Icon 1.000",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/icon/02.webp",
+        "legenda": "Icon 2.000",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/icon/03.webp",
+        "legenda": "Piscina infantil com acqua play",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/04.webp",
+        "legenda": "Solarium",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/05.webp",
+        "legenda": "Deck molhado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/06.webp",
+        "legenda": "Pool bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/07.webp",
+        "legenda": "Piscina com jet swim",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/08.webp",
+        "legenda": "Quadra de tênis de saibro",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/09.webp",
+        "legenda": "Quadra de areia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/10.webp",
+        "legenda": "Quadra poliesportiva",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/11.webp",
+        "legenda": "Academia com ringue",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/12.webp",
+        "legenda": "Lazer infantil",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/13.webp",
+        "legenda": "Espaço teen",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/14.webp",
+        "legenda": "Churrasqueira",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/15.webp",
+        "legenda": "Espaço de jogos virtuais",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/16.webp",
+        "legenda": "Piscina coberta climatizada",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/icon/17.webp",
+        "legenda": "Sala com varanda",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/icon/18.webp",
+        "legenda": "Varanda",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/icon/19.webp",
+        "legenda": "Suíte",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/icon/20.webp",
+        "legenda": "Sala integrada",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/icon/21.webp",
+        "legenda": "Terraço da cobertura",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/icon/22.webp",
+        "legenda": "Garden house com piscina",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/icon/23.webp",
+        "legenda": "Vista da varanda",
+        "cat": "vista"
+      }
+    ],
+    "destaques": [
+      "Golfe Olímpico",
+      "Piscina no garden e na cobertura",
+      "Entrega nov/2027",
+      "Patrimar"
+    ],
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 quartos",
+        "area": "78 a 79 m²",
+        "preco": 1868188
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 suítes",
+        "area": "122 a 128 m²",
+        "preco": 2531973
+      },
+      {
+        "tipo": "garden",
+        "nome": "Garden house com piscina",
+        "area": "143 a 194 m²",
+        "preco": 2720906
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura com piscina",
+        "area": "184 m²",
+        "preco": 5953858
+      }
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Icon 1.000",
+        "unidade": "106",
+        "tipologia": "Garden house",
+        "area": "142,72 m²",
+        "preco": 2720906
+      },
+      {
+        "edificio": "Icon 1.000",
+        "unidade": "205",
+        "tipologia": "A confirmar",
+        "area": "87,61 m²",
+        "preco": 1918329
+      },
+      {
+        "edificio": "Icon 1.000",
+        "unidade": "206",
+        "tipologia": "3 suítes",
+        "area": "128,27 m²",
+        "preco": 2698055
+      },
+      {
+        "edificio": "Icon 1.000",
+        "unidade": "506",
+        "tipologia": "3 suítes",
+        "area": "128,27 m²",
+        "preco": 2779808
+      },
+      {
+        "edificio": "Icon 1.000",
+        "unidade": "807",
+        "tipologia": "2 quartos",
+        "area": "78,76 m²",
+        "preco": 1868188
+      },
+      {
+        "edificio": "Icon 1.000",
+        "unidade": "901",
+        "tipologia": "2 quartos",
+        "area": "78,52 m²",
+        "preco": 1996819
+      },
+      {
+        "edificio": "Icon 1.000",
+        "unidade": "1203",
+        "tipologia": "2 quartos",
+        "area": "78,01 m²",
+        "preco": 1936221
+      },
+      {
+        "edificio": "Icon 1.000",
+        "unidade": "1303",
+        "tipologia": "2 quartos",
+        "area": "78,01 m²",
+        "preco": 1969069
+      },
+      {
+        "edificio": "Icon 1.000",
+        "unidade": "1503",
+        "tipologia": "2 quartos",
+        "area": "78,01 m²",
+        "preco": 2008664
+      },
+      {
+        "edificio": "Icon 1.000",
+        "unidade": "1601",
+        "tipologia": "2 quartos",
+        "area": "78,52 m²",
+        "preco": 2204622
+      },
+      {
+        "edificio": "Icon 2.000",
+        "unidade": "102",
+        "tipologia": "Garden house 3 suítes",
+        "area": "193,94 m²",
+        "preco": 3577223
+      },
+      {
+        "edificio": "Icon 2.000",
+        "unidade": "202",
+        "tipologia": "3 suítes",
+        "area": "121,91 m²",
+        "preco": 2531973
+      },
+      {
+        "edificio": "Icon 2.000",
+        "unidade": "206",
+        "tipologia": "3 suítes",
+        "area": "123,28 m²",
+        "preco": 2723023
+      },
+      {
+        "edificio": "Icon 2.000",
+        "unidade": "406",
+        "tipologia": "3 suítes",
+        "area": "123,30 m²",
+        "preco": 2779458
+      },
+      {
+        "edificio": "Icon 2.000",
+        "unidade": "506",
+        "tipologia": "3 suítes",
+        "area": "123,30 m²",
+        "preco": 2804708
+      },
+      {
+        "edificio": "Icon 2.000",
+        "unidade": "606",
+        "tipologia": "3 suítes",
+        "area": "123,30 m²",
+        "preco": 2837441
+      },
+      {
+        "edificio": "Icon 2.000",
+        "unidade": "1803",
+        "tipologia": "Cobertura",
+        "area": "184,10 m²",
+        "preco": 5953858
+      }
+    ],
+    "lazer": [
+      "Piscina adulto com raia de 25 m",
+      "Piscina infantil com acqua play",
+      "Piscina com jet swim",
+      "Piscina coberta climatizada",
+      "Deck molhado",
+      "Solarium",
+      "Pool bar",
+      "Quadra de tênis de saibro",
+      "Quadra de areia",
+      "Quadra poliesportiva",
+      "Academia com ring box",
+      "Espaço teen",
+      "Espaço de jogos virtuais",
+      "Churrasqueira",
+      "Salão de festas",
+      "Playground",
+      "Spa",
+      "Coworking",
+      "Bicicletário",
+      "Pranchário",
+      "Tool share"
+    ],
+    "proximidades": [
+      "Campo de Golfe Olímpico – 600 m",
+      "Academia DNA – 260 m a pé",
+      "Vogue Square – 750 m",
+      "Supermercado Zona Sul – 1,1 km",
+      "Escola Carolina Patrício – 1,5 km",
+      "Rio Design Barra – 2 km",
+      "The British School – 2,1 km",
+      "BarraShopping – 5,5 km"
+    ]
+  },
+  {
+    "slug": "epic",
+    "status": "lancamento",
+    "entrega": "Março de 2029",
+    "nome": "Epic Golf",
+    "assinatura": "Residence",
+    "incorporadora": "Patrimar",
+    "bairro": "Barra da Tijuca · Av. Ermanno Dallari",
+    "endereco": "Av. Ermanno Dallari, 200 – Barra da Tijuca, Rio de Janeiro",
+    "cor": "#D9822B",
+    "tema": {
+      "escuro": "#5A3210",
+      "acento": "#FBE0C2"
+    },
+    "chamada": "2 e 3 suítes de 76 a 116 m², garden houses e coberturas com piscina, ao lado do Golfe Olímpico, com o exclusivo Epic Beach & Play.",
+    "descricao": "Duas torres (Epic 1.000 e 2.000) em um terreno de 12.789 m² na Av. Ermanno Dallari, na região do Golfe Olímpico. Apartamentos de 2 e 3 suítes de 75 a 116 m², garden houses de 101 a 162 m² e coberturas lineares e duplex de 3 suítes de 160 a 208 m². O Epic Beach & Play reúne mais de 1.000 m² de areia com churrasqueira, deck molhado, quadra de areia e pool houses. Arquitetura Feu Arquitetura, interiores Carlos Rossi e paisagismo Benedito Abbud. Realização Patrimar.",
+    "pitch": {
+      "titulo": "Viver além do extraordinário.",
+      "desejos": [
+        {
+          "t": "Epic Beach & Play",
+          "d": "Mais de 1.000 m² de areia com churrasqueira, deck molhado, quadra de areia e pool houses."
+        },
+        {
+          "t": "Lazer de clube",
+          "d": "Piscina com raia de 25 m, piscina coberta com jet swim, tênis de saibro, academia com ring box e spa."
+        },
+        {
+          "t": "Ao lado do Golfe Olímpico",
+          "d": "Na Av. Ermanno Dallari, com vista para a Pedra da Gávea, a Lagoa de Jacarepaguá e o golfe."
+        }
+      ],
+      "escassez": "As garden houses de 3 suítes e as coberturas duplex já estão 100% vendidas, e restam só 2 coberturas lineares.",
+      "urgencia": "Tabela de dezembro de 2026, com entrega em março de 2029: 10% de entrada, 30% até as chaves em 24 mensais e 3 intermediárias, e 60% no financiamento.",
+      "fomo": "No lançamento estão as melhores condições e a maior escolha de andar e vista.",
+      "local": "Na Av. Ermanno Dallari, 200, a 600 m do Campo de Golfe Olímpico, com academia e hortifruti a pé, o Vogue Square a 750 m, o Zona Sul a 1,1 km e o Rio Design Barra a 2 km."
+    },
+    "capa": "img/e/epic/capa.webp",
+    "localFoto": "img/e/epic/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/epic/planta-0.webp",
+        "tipo": "Implantação"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/epic/00.webp",
+        "legenda": "Guarita de acesso",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/epic/01.webp",
+        "legenda": "Fachada do Epic 2.000",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/epic/02.webp",
+        "legenda": "Epic 1.000",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/epic/03.webp",
+        "legenda": "Epic 2.000",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/epic/04.webp",
+        "legenda": "Epic Beach & Play",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/05.webp",
+        "legenda": "Churrasqueira com deck molhado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/06.webp",
+        "legenda": "Pool bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/07.webp",
+        "legenda": "Piscina infantil",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/08.webp",
+        "legenda": "Deck molhado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/09.webp",
+        "legenda": "Pool house",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/10.webp",
+        "legenda": "Academia com ring box",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/11.webp",
+        "legenda": "Quadra de tênis de saibro",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/12.webp",
+        "legenda": "Quadra recreativa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/13.webp",
+        "legenda": "Futmesa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/14.webp",
+        "legenda": "Espaço teen",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/15.webp",
+        "legenda": "Salão de festas infantil",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/16.webp",
+        "legenda": "Sala de massagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/17.webp",
+        "legenda": "Piscina coberta com jet swim",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/18.webp",
+        "legenda": "Coworking",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/epic/19.webp",
+        "legenda": "Terraço da cobertura linear",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/epic/20.webp",
+        "legenda": "Suíte master",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/epic/21.webp",
+        "legenda": "Garden house com piscina",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/epic/22.webp",
+        "legenda": "Salas integradas com varanda",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/epic/23.webp",
+        "legenda": "Varanda com vista",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/epic/24.webp",
+        "legenda": "Cobertura duplex com piscina",
+        "cat": "apartamento"
+      }
+    ],
+    "destaques": [
+      "Epic Beach & Play",
+      "Golfe Olímpico",
+      "Entrega mar/2029",
+      "Patrimar"
+    ],
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 suítes",
+        "area": "76 a 79 m²",
+        "preco": 1682264,
+        "grupo": "2 suítes"
+      },
+      {
+        "tipo": "2q",
+        "nome": "2 suítes com terraço",
+        "area": "80 a 86 m²",
+        "preco": 1703087,
+        "grupo": "2 suítes"
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 suítes",
+        "area": "115 a 116 m²",
+        "preco": 2455683
+      },
+      {
+        "tipo": "garden",
+        "tipos": [
+          "2q"
+        ],
+        "nome": "Garden house 2 suítes",
+        "area": "102 a 109 m²",
+        "preco": 1938275,
+        "grupo": "Garden houses"
+      },
+      {
+        "tipo": "garden",
+        "tipos": [
+          "3q"
+        ],
+        "nome": "Garden house 3 suítes",
+        "area": "até 162 m²",
+        "preco": null,
+        "vendido": true,
+        "grupo": "Garden houses"
+      },
+      {
+        "tipo": "cobertura",
+        "tipos": [
+          "3q"
+        ],
+        "nome": "Cobertura linear 3 suítes",
+        "area": "163 m²",
+        "preco": 4553309,
+        "grupo": "Coberturas"
+      },
+      {
+        "tipo": "cobertura",
+        "tipos": [
+          "3q"
+        ],
+        "nome": "Cobertura duplex 3 suítes",
+        "area": "até 208 m²",
+        "preco": null,
+        "vendido": true,
+        "grupo": "Coberturas"
+      }
+    ],
+    "lazer": [
+      "Epic Beach & Play com mais de 1.000 m²",
+      "Pool houses",
+      "Churrasqueira com deck molhado",
+      "Quadra de areia",
+      "Piscina adulto com raia de 25 m",
+      "Piscina infantil",
+      "Aquaplay",
+      "Deck molhado",
+      "Solário",
+      "Pool bar",
+      "Piscina coberta com jet swim",
+      "Spa",
+      "Saunas seca e a vapor",
+      "Sala de massagem",
+      "Espaço beauty",
+      "Academia com ring box",
+      "Fitness externo",
+      "Quadra de tênis de saibro",
+      "Quadra recreativa",
+      "Pista de cooper",
+      "Playground",
+      "Futmesa",
+      "Espaço kids",
+      "Espaço teen",
+      "Game room",
+      "Sports bar",
+      "Salão de festas",
+      "Salão de festas infantil",
+      "Garden lounge",
+      "Praça com espelho-d'água",
+      "Coworking",
+      "Espaço conteúdo",
+      "Grab and go",
+      "Lavanderia compartilhada",
+      "Pet place e pet care"
+    ],
+    "proximidades": [
+      "Campo de Golfe Olímpico – 600 m",
+      "Academia DNA – 260 m a pé",
+      "Vogue Square – 750 m",
+      "Supermercado Zona Sul – 1,1 km",
+      "Escola Carolina Patrício – 1,5 km",
+      "Rio Design Barra – 2 km",
+      "The British School – 2,1 km",
+      "BarraShopping – 5,5 km"
+    ]
   }
 ];
