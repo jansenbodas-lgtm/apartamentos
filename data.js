@@ -5561,6 +5561,110 @@ window.EMPREENDIMENTOS = [
     "localFoto": "img/e/grand-quartier/local.webp",
     "plantas": [
       {
+        "src": "img/e/grand-quartier/planta-1.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 101 · 69,87 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-2.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 102 · 88,36 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-3.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 103 · 88,73 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-4.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 104 · 74,71 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-5.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 105 · 89,30 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-6.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 106 · 74,49 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-7.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 107 · 74,26 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-8.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 108 · 73,59 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-9.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 109 · 94,49 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-10.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 110 · 66,22 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-11.webp",
+        "tipo": "GQ 1.000 e 4.000 · tipo 111 · 68,49 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-12.webp",
+        "tipo": "GQ 1.000 · cobertura 01 · 154,61 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-13.webp",
+        "tipo": "GQ 1.000 · cobertura 02 · 156,21 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-14.webp",
+        "tipo": "GQ 1.000 · cobertura 03 · 249,32 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-15.webp",
+        "tipo": "GQ 2.000 · finais 01 e 08 · 99,36 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-16.webp",
+        "tipo": "GQ 2.000 · finais 02, 03, 06 e 07 · 131,42 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-17.webp",
+        "tipo": "GQ 2.000 · finais 04 e 05 · 96,90 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-18.webp",
+        "tipo": "GQ 2.000 · coberturas 01 e 04 · 171,60 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-19.webp",
+        "tipo": "GQ 2.000 · coberturas 02 e 03 · 170,86 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-20.webp",
+        "tipo": "GQ 3.000 · finais 01 e 08 · 99,05 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-21.webp",
+        "tipo": "GQ 3.000 · finais 02, 03, 06 e 07 · 145,32 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-22.webp",
+        "tipo": "GQ 3.000 · finais 04 e 05 · 96,56 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-23.webp",
+        "tipo": "GQ 3.000 · coberturas 01 e 04 · 242,13 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-24.webp",
+        "tipo": "GQ 3.000 · coberturas 02 e 03 · 239,86 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-25.webp",
+        "tipo": "GQ 4.000 · cobertura 01 · 240,22 m²"
+      },
+      {
+        "src": "img/e/grand-quartier/planta-26.webp",
+        "tipo": "GQ 4.000 · cobertura 02 · 292,69 m²"
+      },
+      {
         "src": "img/e/grand-quartier/planta-0.webp",
         "tipo": "Masterplan"
       }
