@@ -2945,6 +2945,21 @@ window.EMPREENDIMENTOS = [
         "cat": "fachada"
       },
       {
+        "src": "img/e/cyano/h00.webp",
+        "legenda": "Fachada com a Pedra da Gávea",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/h01.webp",
+        "legenda": "Detalhe da fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/h02.webp",
+        "legenda": "Entrada do Ed. Cielo",
+        "cat": "fachada"
+      },
+      {
         "src": "img/e/cyano/f05.webp",
         "legenda": "Lazer visto de cima",
         "cat": "vista"
@@ -3045,11 +3060,6 @@ window.EMPREENDIMENTOS = [
         "cat": "lazer"
       },
       {
-        "src": "img/e/cyano/g06.webp",
-        "legenda": "Piscina climatizada",
-        "cat": "lazer"
-      },
-      {
         "src": "img/e/cyano/g07.webp",
         "legenda": "Recepção do spa",
         "cat": "lazer"
@@ -3072,6 +3082,26 @@ window.EMPREENDIMENTOS = [
       {
         "src": "img/e/cyano/g11.webp",
         "legenda": "Quadra poliesportiva",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/h03.webp",
+        "legenda": "Lounge do spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/h04.webp",
+        "legenda": "Sauna seca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/h05.webp",
+        "legenda": "Sala de reunião",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/h06.webp",
+        "legenda": "Sala de estudos",
         "cat": "lazer"
       },
       {
