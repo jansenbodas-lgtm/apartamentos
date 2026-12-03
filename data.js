@@ -2910,6 +2910,11 @@ window.EMPREENDIMENTOS = [
     ],
     "galeria": [
       {
+        "src": "img/e/cyano/k00.webp",
+        "legenda": "Fachada na Av. Lúcio Costa, 4.260",
+        "cat": "fachada"
+      },
+      {
         "src": "img/e/cyano/f00.webp",
         "legenda": "Fachada de frente para o mar",
         "cat": "fachada"
@@ -2958,6 +2963,16 @@ window.EMPREENDIMENTOS = [
         "src": "img/e/cyano/h02.webp",
         "legenda": "Entrada do Ed. Cielo",
         "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/k02.webp",
+        "legenda": "Espelho d'água e fachada",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/k01.webp",
+        "legenda": "Na orla da Barra, entre coqueiros",
+        "cat": "vista"
       },
       {
         "src": "img/e/cyano/f05.webp",
@@ -3102,6 +3117,11 @@ window.EMPREENDIMENTOS = [
       {
         "src": "img/e/cyano/h06.webp",
         "legenda": "Sala de estudos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/k03.webp",
+        "legenda": "Piscina, cabana e edifício",
         "cat": "lazer"
       },
       {
