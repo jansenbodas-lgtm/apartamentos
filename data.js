@@ -4416,18 +4416,18 @@ window.EMPREENDIMENTOS = [
   {
     "slug": "kronos",
     "status": "lancamento",
-    "entrega": "A confirmar",
+    "entrega": "Dezembro de 2029",
     "nome": "Kronos",
     "assinatura": "by Tegra",
     "incorporadora": "Tegra e Ager",
     "bairro": "Barra da Tijuca · Posto 5",
-    "endereco": "Av. Afonso Arinos de Melo Franco, 425 – Barra da Tijuca, Rio de Janeiro",
+    "endereco": "Av. Prefeito Dulcídio Cardoso, 1.800 – Barra da Tijuca, Rio de Janeiro",
     "cor": "#B08A62",
     "tema": {
       "escuro": "#3E3024",
       "acento": "#E9D8BF"
     },
-    "chamada": "2 quartos e 3 e 4 suítes de 77 a 147 m², upgardens e coberturas de até 301 m², a poucos passos da praia no Posto 5. Valores sob consulta.",
+    "chamada": "2 quartos e 3 e 4 suítes de 77 a 147 m², upgardens e coberturas duplex de até 301 m², a poucos passos da Praia da Barra (Posto 5).",
     "descricao": "Torre única com 8 unidades por andar e 194 apartamentos, inspirada na arquitetura grega contemporânea e nas Blue Zones: 2 quartos (1 suíte) de 77 a 81 m², 3 suítes de 120 m², 4 suítes de 147 m², upgardens de 91 a 167 m², coberturas lineares de 174 m² e duplex de 247 a 301 m². Rooftop com vista da Barra, Kronos Spa com piscina coberta e paisagismo conceito EDSA. Arquitetura Sérgio Gattáss, interiores Carol Miluzzi. Realização Tegra e Ager.",
     "pitch": {
       "titulo": "Onde o tempo não tem pressa.",
@@ -4445,10 +4445,10 @@ window.EMPREENDIMENTOS = [
           "d": "No Posto 5, com acesso ao Bosque Marapendi e ao clube da ABM."
         }
       ],
-      "escassez": "Apenas 4 coberturas duplex, 2 lineares e 8 upgardens em todo o empreendimento.",
-      "urgencia": "Lançamento com valores sob consulta: fale com um consultor para receber a tabela e escolher a unidade.",
+      "escassez": "As coberturas lineares já estão 100% vendidas, e restam apenas 4 coberturas duplex e 7 upgardens na tabela de dezembro.",
+      "urgencia": "Lançamento com entrega prevista para dezembro de 2029: entrada de 8% e o restante até as chaves em 30 mensais, anuais e parcela única; 55% no financiamento.",
       "fomo": "Na fase de lançamento estão as melhores condições e a maior escolha de andar e vista.",
-      "local": "Na Av. Afonso Arinos de Melo Franco, 425, a poucos passos da Praia da Barra (Posto 5), com o Bosque Marapendi, o Colégio pH, os shoppings Città América e Downtown e supermercados por perto."
+      "local": "Na Av. Prefeito Dulcídio Cardoso, 1.800, com outra frente para a Av. Afonso Arinos de Melo Franco, 425, a poucos passos da Praia da Barra (Posto 5), com o Bosque Marapendi, o Colégio pH, os shoppings Città América e Downtown e supermercados por perto."
     },
     "capa": "img/e/kronos/capa.webp",
     "localFoto": "img/e/kronos/local.webp",
@@ -4596,38 +4596,57 @@ window.EMPREENDIMENTOS = [
       "Posto 5",
       "Rooftop com vista",
       "Kronos Spa",
-      "Valores sob consulta"
+      "Entrega dez/2029"
     ],
     "unidades": [
       {
         "tipo": "2q",
         "nome": "2 quartos (1 suíte)",
-        "area": "77 a 81 m²",
-        "preco": null
+        "preco": 1489460,
+        "area": "77 a 81 m²"
       },
       {
         "tipo": "3q",
         "nome": "3 suítes",
-        "area": "120 m²",
-        "preco": null
+        "preco": 2207360,
+        "area": "120 m²"
       },
       {
         "tipo": "4q",
         "nome": "4 suítes",
-        "area": "147 m²",
-        "preco": null
+        "preco": 2659970,
+        "area": "147 m²"
       },
       {
         "tipo": "garden",
-        "nome": "Upgardens de 2 a 4 quartos",
-        "area": "91 a 167 m²",
-        "preco": null
+        "nome": "Upgarden 2 quartos",
+        "preco": 1656520,
+        "area": "91 a 107 m²"
+      },
+      {
+        "tipo": "garden",
+        "nome": "Upgarden 3 suítes",
+        "preco": 2327840,
+        "area": "132 m²"
+      },
+      {
+        "tipo": "garden",
+        "nome": "Upgarden 4 suítes",
+        "preco": 2806780,
+        "area": "167 m²"
       },
       {
         "tipo": "cobertura",
-        "nome": "Coberturas linear e duplex",
-        "area": "174 a 301 m²",
-        "preco": null
+        "nome": "Cobertura duplex 4 suítes",
+        "preco": 4773140,
+        "area": "247 a 301 m²"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura linear 4 suítes",
+        "area": "174 m²",
+        "preco": null,
+        "vendido": true
       }
     ],
     "lazer": [
