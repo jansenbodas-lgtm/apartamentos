@@ -2876,7 +2876,7 @@ window.EMPREENDIMENTOS = [
         }
       ],
       "escassez": "Apenas 45 unidades em todo o condomínio, todas de frente para o mar.",
-      "urgencia": "Restam apenas 10 unidades disponíveis, prontas para visitar e morar, incluindo opções decorada e mobiliada.",
+      "urgencia": "Restam apenas 10 unidades disponíveis, prontas para visitar e morar.",
       "fomo": "Imóveis novos de frente para o mar na Lúcio Costa praticamente não existem mais. Quando estas unidades forem vendidas, não haverá outras iguais.",
       "local": "Na Av. Lúcio Costa, 4.260, de frente para a Praia da Barra da Tijuca, em um trecho nobre da orla, com comércio, restaurantes e serviços da Barra por perto."
     },
@@ -3151,11 +3151,12 @@ window.EMPREENDIMENTOS = [
       "Coberturas de até 889 m²",
       "Pronto para morar"
     ],
+    "disponiveis": [{"edificio": "Ed. Mare", "unidade": "101", "tipologia": "6 suítes", "area": "870,60 m²", "preco": 42000000}, {"edificio": "Ed. Mare", "unidade": "401", "tipologia": "6 suítes", "area": "870,60 m²", "preco": 55000000}, {"edificio": "Ed. Mare", "unidade": "601", "tipologia": "Cobertura linear", "area": "889,16 m²", "preco": 69000000}, {"edificio": "Ed. Sabbia", "unidade": "401", "tipologia": "4 suítes", "area": "367,22 m²", "preco": 15500000}, {"edificio": "Ed. Sabbia", "unidade": "503", "tipologia": "4 suítes", "area": "368,73 m²", "preco": 15500000}, {"edificio": "Ed. Sabbia", "unidade": "403", "tipologia": "4 suítes", "area": "368,73 m²", "preco": 13900000}, {"edificio": "Ed. Sabbia", "unidade": "602", "tipologia": "Cobertura linear", "area": "601,04 m²", "preco": 26500000}, {"edificio": "Ed. Cielo", "unidade": "502", "tipologia": "4 suítes", "area": "285,70 m²", "preco": 19980000}, {"edificio": "Ed. Cielo", "unidade": "403", "tipologia": "4 suítes", "area": "290,37 m²", "preco": 11500000}, {"edificio": "Ed. Cielo", "unidade": "301", "tipologia": "4 suítes", "area": "307,14 m²", "preco": 10500000}],
     "unidades": [
       {
         "tipo": "4q",
         "nome": "4 suítes (Ed. Sabbia e Cielo)",
-        "area": "290 a 381 m²",
+        "area": "286 a 381 m²",
         "preco": 10500000
       },
       {
