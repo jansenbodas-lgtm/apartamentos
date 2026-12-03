@@ -2910,29 +2910,99 @@ window.EMPREENDIMENTOS = [
     ],
     "galeria": [
       {
-        "src": "img/e/cyano/00.webp",
-        "legenda": "Ed. Mare",
+        "src": "img/e/cyano/f00.webp",
+        "legenda": "Fachada de frente para o mar",
         "cat": "fachada"
       },
       {
-        "src": "img/e/cyano/01.webp",
-        "legenda": "Ed. Sabbia",
+        "src": "img/e/cyano/f01.webp",
+        "legenda": "Ed. Mare e lazer",
         "cat": "fachada"
       },
       {
-        "src": "img/e/cyano/02.webp",
-        "legenda": "Ed. Cielo",
-        "cat": "fachada"
-      },
-      {
-        "src": "img/e/cyano/03.webp",
+        "src": "img/e/cyano/f02.webp",
         "legenda": "Fachada",
         "cat": "fachada"
       },
       {
-        "src": "img/e/cyano/04.webp",
+        "src": "img/e/cyano/f03.webp",
         "legenda": "Lobby",
         "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/f04.webp",
+        "legenda": "Hall com escada escultural",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/f05.webp",
+        "legenda": "Lazer visto de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/cyano/f06.webp",
+        "legenda": "Lazer ao anoitecer, visto de cima",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/cyano/f07.webp",
+        "legenda": "Piscinas à noite",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/cyano/f08.webp",
+        "legenda": "Piscinas e jardins ao entardecer",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/f09.webp",
+        "legenda": "Piscina com raia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/f10.webp",
+        "legenda": "Deck molhado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/f11.webp",
+        "legenda": "Espreguiçadeiras na água",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/f12.webp",
+        "legenda": "Wine bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/f13.webp",
+        "legenda": "Bar e salão de jogos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/f14.webp",
+        "legenda": "Bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/f15.webp",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/f16.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/f17.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/cyano/f18.webp",
+        "legenda": "Playground",
+        "cat": "lazer"
       },
       {
         "src": "img/e/cyano/05.webp",
@@ -2943,86 +3013,6 @@ window.EMPREENDIMENTOS = [
         "src": "img/e/cyano/06.webp",
         "legenda": "Praia da Barra",
         "cat": "vista"
-      },
-      {
-        "src": "img/e/cyano/07.webp",
-        "legenda": "Kitesurf em frente ao condomínio",
-        "cat": "vista"
-      },
-      {
-        "src": "img/e/cyano/08.webp",
-        "legenda": "Piscina",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/09.webp",
-        "legenda": "Piscinas e jardins",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/10.webp",
-        "legenda": "Piscina com raia de 25 m",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/11.webp",
-        "legenda": "Jardins",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/12.webp",
-        "legenda": "Playground",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/13.webp",
-        "legenda": "Espaço gourmet",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/14.webp",
-        "legenda": "Wine bar",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/15.webp",
-        "legenda": "Jogos",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/16.webp",
-        "legenda": "Estudos e reunião",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/17.webp",
-        "legenda": "Piscina climatizada",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/18.webp",
-        "legenda": "Spa",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/19.webp",
-        "legenda": "Massagem",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/20.webp",
-        "legenda": "Fitness",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/21.webp",
-        "legenda": "Spinning",
-        "cat": "lazer"
-      },
-      {
-        "src": "img/e/cyano/22.webp",
-        "legenda": "Box privativo na garagem",
-        "cat": "lazer"
       },
       {
         "src": "img/e/cyano/23.webp",
