@@ -5519,5 +5519,281 @@ window.EMPREENDIMENTOS = [
         "preco": 6246584
       }
     ]
+  },
+  {
+    "slug": "grand-quartier",
+    "status": "obras",
+    "entrega": "Maio de 2027 e julho de 2028",
+    "nome": "Grand Quartier",
+    "assinatura": "Rio2",
+    "incorporadora": "Patrimar e Carvalho Hosken",
+    "bairro": "Barra Olímpica · Rio2",
+    "endereco": "Rua Franz Weissman, 660 – Rio2, Barra Olímpica, Rio de Janeiro",
+    "cor": "#3B5A36",
+    "tema": {
+      "escuro": "#1E3320",
+      "acento": "#D9E4C8"
+    },
+    "chamada": "2 quartos e 2, 3 e 4 suítes de 66 a 145 m² e coberturas lineares de até 292 m², no último quarteirão disponível do Rio2.",
+    "descricao": "Oito torres (GQ 1.000 a 8.000) em um terreno de cerca de 30 mil m² no Rio2, o primeiro bairro planejado da Barra, com mais de 14.000 m² de lazer inspirado nas praças de Paris: piscina com raia de 25 m, spa com banheira, academia, studio para vídeos e podcasts e minimercado. Arquitetura Alexandre Feu, paisagismo Sergio Santana e interiores Carol Miluzzi. Realização Patrimar e Carvalho Hosken.",
+    "pitch": {
+      "titulo": "O charme de Paris no último quarteirão do Rio2.",
+      "desejos": [
+        {
+          "t": "Bairro planejado Rio2",
+          "d": "Mais de 100 mil m² de áreas verdes, praça de Burle Marx, parque, quadras, ciclovias e transporte exclusivo."
+        },
+        {
+          "t": "14.000 m² de lazer",
+          "d": "Piscina com raia de 25 m, pool bar, deck molhado, spa com banheira, saunas e academia."
+        },
+        {
+          "t": "Vista para as montanhas",
+          "d": "Varandas voltadas para a Pedra Branca, a Pedra da Gávea e a lagoa."
+        }
+      ],
+      "escassez": "É o último quarteirão disponível do Rio2, e restam 385 unidades nas oito torres na tabela de dezembro.",
+      "urgencia": "Tabela de dezembro de 2026: entrada de 10%, mais 10% em 4 mensais (torres 1.000 a 4.000, entrega em maio de 2027) ou 20% em 17 mensais e 3 intermediárias (torres 5.000 a 8.000, entrega em julho de 2028), e o restante no financiamento.",
+      "fomo": "Patrimar e Carvalho Hosken juntas no lançamento mais esperado do Rio2.",
+      "local": "Na Rua Franz Weissman, 660, dentro do Rio2, na Barra Olímpica, com o Shopping Rio2 no bairro e perto do Parque Olímpico, da Jeunesse Arena, do Shopping Metropolitano e do Terminal Alvorada."
+    },
+    "capa": "img/e/grand-quartier/capa.webp",
+    "localFoto": "img/e/grand-quartier/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/grand-quartier/planta-0.webp",
+        "tipo": "Masterplan"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/grand-quartier/00.webp",
+        "legenda": "Torre GQ 1.000",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/grand-quartier/01.webp",
+        "legenda": "Torres e piscina",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/grand-quartier/02.webp",
+        "legenda": "Pórtico de entrada na Rua Franz Weissman",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/grand-quartier/03.webp",
+        "legenda": "Vista aérea da área de lazer",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/04.webp",
+        "legenda": "Piscina adulto",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/05.webp",
+        "legenda": "Spa solar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/06.webp",
+        "legenda": "Deck molhado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/07.webp",
+        "legenda": "Pool bar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/08.webp",
+        "legenda": "Quadra recreativa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/09.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/10.webp",
+        "legenda": "Espaço gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/11.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/12.webp",
+        "legenda": "Espaço kids",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/13.webp",
+        "legenda": "Spa com banheira",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/14.webp",
+        "legenda": "Espaço massagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/15.webp",
+        "legenda": "Workplace",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/16.webp",
+        "legenda": "Grab and go (minimercado)",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/grand-quartier/17.webp",
+        "legenda": "Varanda com vista para a Pedra Branca",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/grand-quartier/18.webp",
+        "legenda": "Sala do apartamento de 3 suítes",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/grand-quartier/19.webp",
+        "legenda": "Varanda do apartamento de 3 suítes",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/grand-quartier/20.webp",
+        "legenda": "Suíte master",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/grand-quartier/21.webp",
+        "legenda": "Cobertura do GQ 1.000",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/grand-quartier/22.webp",
+        "legenda": "Sala do apartamento de 4 suítes",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/grand-quartier/23.webp",
+        "legenda": "Cozinha integrada",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/grand-quartier/24.webp",
+        "legenda": "Terraço da cobertura do GQ 2.000",
+        "cat": "apartamento"
+      }
+    ],
+    "destaques": [
+      "Bairro planejado Rio2",
+      "14.000 m² de lazer",
+      "Entrega a partir de mai/2027",
+      "Patrimar e Carvalho Hosken"
+    ],
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 quartos",
+        "area": "66 a 70 m²",
+        "preco": 843099,
+        "grupo": "2 quartos e 2 suítes"
+      },
+      {
+        "tipo": "2q",
+        "nome": "2 suítes",
+        "area": "73 a 75 m²",
+        "preco": 955830,
+        "grupo": "2 quartos e 2 suítes"
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 quartos",
+        "area": "94 m²",
+        "preco": 1364719,
+        "grupo": "3 quartos e 3 suítes"
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 suítes",
+        "area": "88 a 99 m²",
+        "preco": 1135201,
+        "grupo": "3 quartos e 3 suítes"
+      },
+      {
+        "tipo": "4q",
+        "nome": "4 suítes",
+        "area": "131 a 145 m²",
+        "preco": 1697390,
+        "grupo": "4 suítes"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura linear 3 suítes",
+        "area": "170 a 237 m²",
+        "preco": 2180095,
+        "tipos": [
+          "3q"
+        ],
+        "grupo": "Coberturas"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura linear 4 suítes",
+        "area": "135 a 293 m²",
+        "preco": 2116231,
+        "tipos": [
+          "4q"
+        ],
+        "grupo": "Coberturas"
+      }
+    ],
+    "lazer": [
+      "Piscina adulto",
+      "Piscina com raia de 25 m",
+      "Piscina infantil com acqua play",
+      "Pool bar",
+      "Deck molhado",
+      "Solarium",
+      "Spa solar",
+      "Spa com banheira",
+      "Sauna a vapor",
+      "Sauna seca",
+      "Espaços de massagem",
+      "Churrasqueiras",
+      "Salão de festas",
+      "Espaço gourmet",
+      "Espaço kids",
+      "Espaço jogos",
+      "Salão de festas infantil",
+      "Academia",
+      "Crossfit zone",
+      "Playground",
+      "Quadra recreativa",
+      "Gazebo",
+      "Mini rampa de skate",
+      "Workplace",
+      "Studio para vídeos e podcasts",
+      "Grab and go (minimercado)",
+      "Pet place",
+      "Bicicletário",
+      "Pranchário"
+    ],
+    "proximidades": [
+      "Shopping Rio2 – no bairro",
+      "Praça Burle Marx e parque do Rio2",
+      "Parque Olímpico e Jeunesse Arena",
+      "Colégio Qi e Marista São José",
+      "Shopping Metropolitano",
+      "Hospital Sarah e Barra D'Or",
+      "Terminal Alvorada"
+    ]
   }
 ];
