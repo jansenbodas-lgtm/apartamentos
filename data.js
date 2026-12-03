@@ -41,7 +41,8 @@ window.TIPOLOGIAS = [
   { id: "6q",        label: "6 quartos" },
   { id: "garden",    label: "Garden" },
   { id: "cobertura", label: "Cobertura" },
-  { id: "casa",      label: "Casa" }
+  { id: "casa",      label: "Casa" },
+  { id: "loja",      label: "Loja" }
 ];
 
 /* =========================================================================
@@ -6542,6 +6543,2095 @@ window.EMPREENDIMENTOS = [
       "Rio Design Barra – 2 km",
       "The British School – 2,1 km",
       "BarraShopping – 5,5 km"
+    ]
+  },
+  {
+    "slug": "arte-wood",
+    "status": "lancamento",
+    "assinatura": "Cidade Arte",
+    "incorporadora": "Calper",
+    "bairro": "Barra Olímpica · Cidade Arte",
+    "entrega": "Fevereiro de 2030",
+    "nome": "Arte Wood",
+    "endereco": "Avenida Antônio Gallotti, 920 – Cidade Arte, Barra Olímpica, Rio de Janeiro",
+    "cor": "#7A5A3A",
+    "tema": {
+      "escuro": "#2E2418",
+      "acento": "#E6CFA8"
+    },
+    "chamada": "Studios, double suítes, 2 e 3 quartos, up gardens, townhouses e coberturas duplex de 30 a 166 m², com mais de 6 mil m² de verde e lazer no Cidade Arte.",
+    "descricao": "Quatro edifícios na 5ª quadra do Cidade Arte, o bairro planejado da Calper na Barra Olímpica, cercados por natureza, lazer, serviços e comércio. Studios, double suítes com duas suítes independentes, apartamentos de 2 e 3 quartos, up gardens com terraço privativo, townhouses com pé-direito duplo, coberturas duplex e lojas voltadas para a rua. Parque aquático com piscina com raia, pool house, spa, academia, coworking e redário. Obra pelo regime de Gestão Compartilhada da Calper (preço de custo).",
+    "pitch": {
+      "titulo": "Mais do que morar, é investir em valor.",
+      "desejos": [
+        {
+          "t": "Bairro planejado Cidade Arte",
+          "d": "91.500 m² de lazer, 1.800 árvores, segurança integrada e ônibus exclusivo até o metrô."
+        },
+        {
+          "t": "Parque aquático",
+          "d": "Piscina com raia, piscina adulto e infantil, deck molhado, hidromassagem, biribol e pool house."
+        },
+        {
+          "t": "Feito para morar ou alugar",
+          "d": "Plantas compactas e inteligentes, com administradora de unidades para locação tradicional ou por temporada."
+        }
+      ],
+      "escassez": "Restam 102 unidades nos quatro blocos na tabela de dezembro de 2026.",
+      "urgencia": "Tabela de dezembro de 2026, direto com a construtora: 10% de sinal, 37,5% em 37 mensais, 47,5% em 6 intermediárias e 5% em parcela única em fevereiro de 2030, com reajuste pelo INCC.",
+      "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
+      "local": "Na Avenida Antônio Gallotti, 920, dentro do Cidade Arte, perto da Av. Eng. Carlos Carvalho e da Av. Abelardo Bueno, entre a Linha Amarela e a Transolímpica, a poucos minutos do Parque Olímpico, do Riocentro e da Praia da Barra."
+    },
+    "capa": "img/e/arte-wood/capa.webp",
+    "localFoto": "img/e/arte-wood/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/arte-wood/planta-0.webp",
+        "tipo": "Studio"
+      },
+      {
+        "src": "img/e/arte-wood/planta-1.webp",
+        "tipo": "Double suítes"
+      },
+      {
+        "src": "img/e/arte-wood/planta-2.webp",
+        "tipo": "2 quartos"
+      },
+      {
+        "src": "img/e/arte-wood/planta-3.webp",
+        "tipo": "3 quartos"
+      },
+      {
+        "src": "img/e/arte-wood/planta-4.webp",
+        "tipo": "Up garden studio"
+      },
+      {
+        "src": "img/e/arte-wood/planta-5.webp",
+        "tipo": "Up garden double suítes"
+      },
+      {
+        "src": "img/e/arte-wood/planta-6.webp",
+        "tipo": "Up garden 3 quartos"
+      },
+      {
+        "src": "img/e/arte-wood/planta-7.webp",
+        "tipo": "Townhouse 1 quarto"
+      },
+      {
+        "src": "img/e/arte-wood/planta-8.webp",
+        "tipo": "Cobertura duplex studio"
+      },
+      {
+        "src": "img/e/arte-wood/planta-9.webp",
+        "tipo": "Cobertura duplex 2 quartos"
+      },
+      {
+        "src": "img/e/arte-wood/planta-10.webp",
+        "tipo": "Lojas"
+      },
+      {
+        "src": "img/e/arte-wood/planta-11.webp",
+        "tipo": "Masterplan do térreo e do PUC"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/arte-wood/00.webp",
+        "legenda": "Fachada do Arte Wood",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-wood/05.webp",
+        "legenda": "Alameda do Cidade Arte",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-wood/07.webp",
+        "legenda": "Parque aquático",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/08.webp",
+        "legenda": "Piscina com raia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/09.webp",
+        "legenda": "Deck molhado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/10.webp",
+        "legenda": "Pool house",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/11.webp",
+        "legenda": "Redário",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/12.webp",
+        "legenda": "Playground",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/13.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/14.webp",
+        "legenda": "Salão de festas gourmet",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/15.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/16.webp",
+        "legenda": "Spa com sauna e hidromassagem",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/17.webp",
+        "legenda": "Coworking",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/18.webp",
+        "legenda": "Pet place",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/19.webp",
+        "legenda": "Quadra de tênis de saibro do bairro",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/20.webp",
+        "legenda": "Quadra de beach tennis do bairro",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wood/21.webp",
+        "legenda": "Studio",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/arte-wood/22.webp",
+        "legenda": "Vista da varanda",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-wood/23.webp",
+        "legenda": "Apartamento de 3 quartos",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/arte-wood/24.webp",
+        "legenda": "Townhouse com pé-direito duplo",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/arte-wood/25.webp",
+        "legenda": "Terraço do up garden",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/arte-wood/26.webp",
+        "legenda": "Terraço da cobertura duplex",
+        "cat": "apartamento"
+      }
+    ],
+    "destaques": [
+      "Bairro planejado Cidade Arte",
+      "Parque aquático com raia",
+      "Preço de custo (Gestão Compartilhada)",
+      "Calper"
+    ],
+    "unidades": [
+      {
+        "tipo": "studio",
+        "nome": "Studio",
+        "area": "30 m²",
+        "preco": 331376
+      },
+      {
+        "tipo": "2q",
+        "nome": "Double suítes",
+        "area": "36 m²",
+        "preco": 457783
+      },
+      {
+        "tipo": "2q",
+        "nome": "2 quartos",
+        "area": "54 m²",
+        "preco": 481748
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 quartos",
+        "area": "64 m²",
+        "preco": 665308
+      },
+      {
+        "tipo": "garden",
+        "nome": "Up garden studio",
+        "area": "54 a 64 m²",
+        "preco": 454611,
+        "tipos": [
+          "studio"
+        ],
+        "grupo": "Up gardens"
+      },
+      {
+        "tipo": "garden",
+        "nome": "Up garden double suítes",
+        "area": "107 m²",
+        "preco": 641995,
+        "tipos": [
+          "2q"
+        ],
+        "grupo": "Up gardens"
+      },
+      {
+        "tipo": "garden",
+        "nome": "Up garden 3 quartos",
+        "area": "82 a 166 m²",
+        "preco": 701785,
+        "tipos": [
+          "3q"
+        ],
+        "grupo": "Up gardens"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex studio",
+        "area": "58 a 67 m²",
+        "preco": 525107,
+        "tipos": [
+          "studio"
+        ],
+        "grupo": "Coberturas duplex"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex 2 quartos",
+        "area": "102 a 104 m²",
+        "preco": 831390,
+        "tipos": [
+          "2q"
+        ],
+        "grupo": "Coberturas duplex"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex 3 quartos",
+        "area": "123 m²",
+        "preco": 1090205,
+        "tipos": [
+          "3q"
+        ],
+        "grupo": "Coberturas duplex"
+      },
+      {
+        "tipo": "casa",
+        "nome": "Townhouse studio",
+        "area": "59 a 61 m²",
+        "preco": 519282,
+        "tipos": [
+          "studio"
+        ]
+      },
+      {
+        "tipo": "loja",
+        "nome": "Lojas",
+        "area": "40 a 96 m²",
+        "preco": 514509
+      }
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Bloco 1",
+        "unidade": "101",
+        "tipologia": "Loja",
+        "area": "45,10 m²",
+        "preco": 584374
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "104",
+        "tipologia": "Loja",
+        "area": "54,92 m²",
+        "preco": 711485
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "105",
+        "tipologia": "Loja",
+        "area": "55,77 m²",
+        "preco": 722629
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "106",
+        "tipologia": "Loja",
+        "area": "64,87 m²",
+        "preco": 840540
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "107",
+        "tipologia": "Loja",
+        "area": "72,01 m²",
+        "preco": 933054
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "108",
+        "tipologia": "Loja",
+        "area": "54,92 m²",
+        "preco": 711615
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "109",
+        "tipologia": "Loja",
+        "area": "54,16 m²",
+        "preco": 701768
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "110",
+        "tipologia": "Loja",
+        "area": "56,29 m²",
+        "preco": 729367
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "111",
+        "tipologia": "Loja",
+        "area": "54,56 m²",
+        "preco": 706951
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "112",
+        "tipologia": "Loja",
+        "area": "96,24 m²",
+        "preco": 1247010
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "113",
+        "tipologia": "Loja",
+        "area": "78,87 m²",
+        "preco": 1021942
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "114",
+        "tipologia": "Loja",
+        "area": "76,14 m²",
+        "preco": 986569
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "203",
+        "tipologia": "Up garden studio",
+        "area": "54,49 m²",
+        "preco": 470531
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "204",
+        "tipologia": "Up garden studio",
+        "area": "54,06 m²",
+        "preco": 469490
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "205",
+        "tipologia": "Up garden studio",
+        "area": "54,78 m²",
+        "preco": 472559
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "207",
+        "tipologia": "Up garden studio",
+        "area": "63,88 m²",
+        "preco": 522091
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "209",
+        "tipologia": "Up garden studio",
+        "area": "54,78 m²",
+        "preco": 472559
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "210",
+        "tipologia": "Up garden studio",
+        "area": "54,78 m²",
+        "preco": 472559
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "211",
+        "tipologia": "Up garden studio",
+        "area": "54,06 m²",
+        "preco": 469490
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "212",
+        "tipologia": "Up garden studio",
+        "area": "54,70 m²",
+        "preco": 471681
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "213",
+        "tipologia": "Up garden double suítes",
+        "area": "106,52 m²",
+        "preco": 641995
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "303",
+        "tipologia": "Studio",
+        "area": "29,92 m²",
+        "preco": 331376
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "313",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 457783
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "402",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 460163
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "502",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 462499
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "602",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 464835
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "702",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 467170
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "713",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 467125
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "813",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 469460
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "913",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 471796
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "914",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 481232
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1002",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 474178
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1013",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 474132
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1113",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 476468
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1203",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,01 m²",
+        "preco": 535608
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1206",
+        "tipologia": "Cobertura duplex studio",
+        "area": "59,03 m²",
+        "preco": 545580
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1207",
+        "tipologia": "Cobertura duplex studio",
+        "area": "61,73 m²",
+        "preco": 584285
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1208",
+        "tipologia": "Cobertura duplex studio",
+        "area": "60,79 m²",
+        "preco": 574921
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1209",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,08 m²",
+        "preco": 536114
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1210",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,08 m²",
+        "preco": 536114
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1211",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,71 m²",
+        "preco": 540931
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1212",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,01 m²",
+        "preco": 535608
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1213",
+        "tipologia": "Cobertura duplex studio",
+        "area": "67,34 m²",
+        "preco": 610527
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1215",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,01 m²",
+        "preco": 540860
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1216",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,71 m²",
+        "preco": 546233
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1217",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,08 m²",
+        "preco": 541369
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1218",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,08 m²",
+        "preco": 541369
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1220",
+        "tipologia": "Cobertura duplex studio",
+        "area": "62,21 m²",
+        "preco": 596518
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1222",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,08 m²",
+        "preco": 541369
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1224",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,01 m²",
+        "preco": 525107
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "101",
+        "tipologia": "Loja",
+        "area": "71,17 m²",
+        "preco": 907725
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "103",
+        "tipologia": "Loja",
+        "area": "48,12 m²",
+        "preco": 613739
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "104",
+        "tipologia": "Loja",
+        "area": "65,95 m²",
+        "preco": 841148
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "106",
+        "tipologia": "Loja",
+        "area": "57,60 m²",
+        "preco": 734649
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "107",
+        "tipologia": "Loja",
+        "area": "53,88 m²",
+        "preco": 687203
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "109",
+        "tipologia": "Loja",
+        "area": "57,59 m²",
+        "preco": 734522
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "110",
+        "tipologia": "Loja",
+        "area": "40,34 m²",
+        "preco": 514509
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "1211",
+        "tipologia": "Cobertura duplex 2 quartos",
+        "area": "104,38 m²",
+        "preco": 869310
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "104",
+        "tipologia": "Townhouse studio",
+        "area": "59,41 m²",
+        "preco": 520739
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "105",
+        "tipologia": "Townhouse studio",
+        "area": "59,55 m²",
+        "preco": 522011
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "107",
+        "tipologia": "Townhouse studio",
+        "area": "59,27 m²",
+        "preco": 519282
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "108",
+        "tipologia": "Townhouse studio",
+        "area": "60,37 m²",
+        "preco": 528589
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "110",
+        "tipologia": "Townhouse studio",
+        "area": "61,30 m²",
+        "preco": 544620
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "111",
+        "tipologia": "Townhouse studio",
+        "area": "60,37 m²",
+        "preco": 536491
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "113",
+        "tipologia": "Townhouse studio",
+        "area": "61,31 m²",
+        "preco": 545174
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "206",
+        "tipologia": "Up garden studio",
+        "area": "55,63 m²",
+        "preco": 462586
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "207",
+        "tipologia": "Up garden studio",
+        "area": "63,88 m²",
+        "preco": 516032
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "208",
+        "tipologia": "Up garden studio",
+        "area": "63,03 m²",
+        "preco": 508903
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "209",
+        "tipologia": "Up garden studio",
+        "area": "54,78 m²",
+        "preco": 455455
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "210",
+        "tipologia": "Up garden studio",
+        "area": "54,78 m²",
+        "preco": 455455
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "212",
+        "tipologia": "Up garden studio",
+        "area": "54,70 m²",
+        "preco": 454611
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "401",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 469320
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "402",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 460117
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "501",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 471703
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "502",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 462453
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "601",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 474085
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "602",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 464789
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "701",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 476468
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "702",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 467125
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "801",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 478849
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "802",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 469460
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "902",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 471796
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1001",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 483614
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1013",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 460094
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1113",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 462360
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1114",
+        "tipologia": "Double suítes",
+        "area": "35,61 m²",
+        "preco": 471796
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1207",
+        "tipologia": "Cobertura duplex studio",
+        "area": "61,73 m²",
+        "preco": 544188
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1208",
+        "tipologia": "Cobertura duplex studio",
+        "area": "60,79 m²",
+        "preco": 535464
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1215",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,01 m²",
+        "preco": 540860
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1217",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,08 m²",
+        "preco": 541369
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1218",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,08 m²",
+        "preco": 541369
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1219",
+        "tipologia": "Cobertura duplex studio",
+        "area": "61,28 m²",
+        "preco": 587185
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1220",
+        "tipologia": "Cobertura duplex studio",
+        "area": "62,21 m²",
+        "preco": 596518
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1221",
+        "tipologia": "Cobertura duplex studio",
+        "area": "59,03 m²",
+        "preco": 550929
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1222",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,08 m²",
+        "preco": 541369
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1224",
+        "tipologia": "Cobertura duplex studio",
+        "area": "58,01 m²",
+        "preco": 525107
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "203",
+        "tipologia": "Up garden 3 quartos",
+        "area": "81,51 m²",
+        "preco": 701785
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "210",
+        "tipologia": "Up garden 3 quartos",
+        "area": "165,98 m²",
+        "preco": 1038831
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "605",
+        "tipologia": "2 quartos",
+        "area": "53,84 m²",
+        "preco": 481748
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1110",
+        "tipologia": "3 quartos",
+        "area": "63,96 m²",
+        "preco": 665308
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1208",
+        "tipologia": "Cobertura duplex 2 quartos",
+        "area": "102,04 m²",
+        "preco": 831390
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1210",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "122,78 m²",
+        "preco": 1090205
+      }
+    ],
+    "lazer": [
+      "Parque aquático",
+      "Piscina adulto",
+      "Piscina com raia",
+      "Piscina infantil",
+      "Deck molhado",
+      "Hidromassagem",
+      "Biribol",
+      "Bar da piscina*",
+      "Solarium",
+      "Pool house",
+      "Churrasqueira",
+      "Redário",
+      "Playground",
+      "Brinquedoteca",
+      "Salão de jogos",
+      "Salão de festas gourmet com lounge externo",
+      "Academia",
+      "Fitness externo",
+      "Sala de lutas",
+      "Sauna e spa com repouso",
+      "Sala de massagem",
+      "Coworking",
+      "Sala de reunião",
+      "Sala multiuso",
+      "Espaço redes sociais",
+      "Quadra de areia recreativa",
+      "Quadra poliesportiva recreativa",
+      "Pet place",
+      "Pet care",
+      "Lavanderia compartilhada*",
+      "Espaço take it*",
+      "Espaço ferramentas compartilhadas",
+      "Guarda-entregas",
+      "Bicicletário"
+    ],
+    "proximidades": [
+      "Parque Olímpico e Farmasi Arena",
+      "Riocentro",
+      "Shopping Metropolitano",
+      "Barra Shopping",
+      "Hospital Perinatal Barra",
+      "Aeroporto de Jacarepaguá",
+      "Praia da Barra"
+    ]
+  },
+  {
+    "slug": "arte-wave",
+    "status": "lancamento",
+    "assinatura": "Surf Residences",
+    "incorporadora": "Calper",
+    "bairro": "Barra Olímpica · Cidade Arte",
+    "entrega": "Julho de 2029",
+    "nome": "Arte Wave",
+    "endereco": "Avenida 8, 215 – Cidade Arte, Barra Olímpica, Rio de Janeiro",
+    "cor": "#2F5D7C",
+    "tema": {
+      "escuro": "#14263A",
+      "acento": "#BFE3F2"
+    },
+    "chamada": "Studios, double suítes, townhouses e coberturas duplex de 34 a 83 m², com piscina de surf indoor e rooftop com piscina de borda infinita.",
+    "descricao": "Quatro edifícios na 4ª quadra do Cidade Arte, o bairro planejado da Calper na Barra Olímpica. Studios e double suítes com varanda, townhouses de 1 quarto com pé-direito duplo e terraço, up gardens, coberturas duplex com terraço e lojas. Piscina de surf indoor com tecnologia internacional, rooftop com piscina de borda infinita e sky lounge, restaurante exclusivo, spa, academia e coworking, com serviços de hotel para morar ou alugar. Obra pelo regime de Gestão Compartilhada da Calper (preço de custo).",
+    "pitch": {
+      "titulo": "Para morar, investir e surfar.",
+      "desejos": [
+        {
+          "t": "Piscina de surf indoor",
+          "d": "Ondas com tecnologia internacional dentro do condomínio, para surfar de prancha com quilha."
+        },
+        {
+          "t": "Rooftop a mais de 40 m",
+          "d": "Piscina com borda infinita, sky lounge, sky bar e churrasqueira com vista para a Pedra da Gávea."
+        },
+        {
+          "t": "Compacto e rentável",
+          "d": "Studios e double suítes com serviços de hotel e administradora de unidades para locação."
+        }
+      ],
+      "escassez": "Restam 32 unidades na tabela de dezembro de 2026.",
+      "urgencia": "Tabela de dezembro de 2026, direto com a construtora: 10% de sinal, 47,4% em 30 mensais, 32,6% em 5 intermediárias e 10% em parcela única em julho de 2029, com reajuste pelo INCC.",
+      "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
+      "local": "Dentro do Cidade Arte, na Barra Olímpica, perto da Av. Abelardo Bueno e da Av. Eng. Carlos Carvalho, a poucos minutos do Parque Olímpico, do Riocentro e da Praia da Barra."
+    },
+    "capa": "img/e/arte-wave/capa.webp",
+    "localFoto": "img/e/arte-wave/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/arte-wave/planta-0.webp",
+        "tipo": "Townhouse 1 quarto"
+      },
+      {
+        "src": "img/e/arte-wave/planta-1.webp",
+        "tipo": "Up garden"
+      },
+      {
+        "src": "img/e/arte-wave/planta-2.webp",
+        "tipo": "Studio"
+      },
+      {
+        "src": "img/e/arte-wave/planta-3.webp",
+        "tipo": "Double suítes"
+      },
+      {
+        "src": "img/e/arte-wave/planta-4.webp",
+        "tipo": "Cobertura duplex 1 quarto"
+      },
+      {
+        "src": "img/e/arte-wave/planta-5.webp",
+        "tipo": "Lojas"
+      },
+      {
+        "src": "img/e/arte-wave/planta-6.webp",
+        "tipo": "Térreo e jirau"
+      },
+      {
+        "src": "img/e/arte-wave/planta-7.webp",
+        "tipo": "PUC e rooftop"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/arte-wave/02.webp",
+        "legenda": "Arquitetura com jogo de volumes",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-wave/03.webp",
+        "legenda": "Fachada com vegetação",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-wave/04.webp",
+        "legenda": "Pórtico do Cidade Arte",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-wave/05.webp",
+        "legenda": "Cidade Arte",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-wave/06.webp",
+        "legenda": "Pet park do bairro",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-wave/07.webp",
+        "legenda": "Piscina de surf indoor",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wave/08.webp",
+        "legenda": "Piscina com borda infinita no rooftop",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wave/09.webp",
+        "legenda": "Sky lounge",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wave/10.webp",
+        "legenda": "Churrasqueira no rooftop",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wave/11.webp",
+        "legenda": "Restaurante exclusivo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wave/12.webp",
+        "legenda": "Coworking",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wave/13.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wave/14.webp",
+        "legenda": "Spa com hidromassagem e sauna",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wave/15.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wave/16.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-wave/17.webp",
+        "legenda": "Townhouse com terraço privativo",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/arte-wave/18.webp",
+        "legenda": "Up garden",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/arte-wave/19.webp",
+        "legenda": "Studio",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/arte-wave/20.webp",
+        "legenda": "Vista da double suíte",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-wave/21.webp",
+        "legenda": "Terraço da cobertura duplex",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/arte-wave/22.webp",
+        "legenda": "Lojas no térreo",
+        "cat": "fachada"
+      }
+    ],
+    "destaques": [
+      "Piscina de surf indoor",
+      "Rooftop com borda infinita",
+      "Preço de custo (Gestão Compartilhada)",
+      "Calper"
+    ],
+    "unidades": [
+      {
+        "tipo": "studio",
+        "nome": "Studio",
+        "area": "34 a 39 m²",
+        "preco": 326835
+      },
+      {
+        "tipo": "2q",
+        "nome": "Double suítes",
+        "area": "41 m²",
+        "preco": 415930
+      },
+      {
+        "tipo": "casa",
+        "nome": "Townhouse 1 quarto",
+        "area": "63 m²",
+        "preco": 755002,
+        "tipos": [
+          "1q"
+        ]
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex 1 quarto",
+        "area": "67 a 83 m²",
+        "preco": 557988,
+        "tipos": [
+          "1q"
+        ]
+      },
+      {
+        "tipo": "loja",
+        "nome": "Lojas",
+        "area": "34 a 58 m²",
+        "preco": 417350
+      }
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1329",
+        "tipologia": "Cobertura duplex 1 quarto",
+        "area": "82,58 m²",
+        "preco": 691743
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "103",
+        "tipologia": "Loja",
+        "area": "49,39 m²",
+        "preco": 556320
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "108",
+        "tipologia": "Loja",
+        "area": "41,93 m²",
+        "preco": 537422
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "111",
+        "tipologia": "Loja",
+        "area": "33,61 m²",
+        "preco": 448798
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "214",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 349524
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "223",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 349524
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "315",
+        "tipologia": "Studio",
+        "area": "33,61 m²",
+        "preco": 326835
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "1321",
+        "tipologia": "Cobertura duplex 1 quarto",
+        "area": "67,24 m²",
+        "preco": 617188
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "1322",
+        "tipologia": "Cobertura duplex 1 quarto",
+        "area": "67,24 m²",
+        "preco": 617188
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "1329",
+        "tipologia": "Cobertura duplex 1 quarto",
+        "area": "82,58 m²",
+        "preco": 691743
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "102",
+        "tipologia": "Loja",
+        "area": "34,30 m²",
+        "preco": 417350
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "104",
+        "tipologia": "Loja",
+        "area": "49,39 m²",
+        "preco": 536773
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "105",
+        "tipologia": "Loja",
+        "area": "58,20 m²",
+        "preco": 600770
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "106",
+        "tipologia": "Loja",
+        "area": "58,20 m²",
+        "preco": 599538
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "108",
+        "tipologia": "Loja",
+        "area": "34,30 m²",
+        "preco": 417350
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "111",
+        "tipologia": "Loja",
+        "area": "33,61 m²",
+        "preco": 448798
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "223",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 338115
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "823",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 344225
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1313",
+        "tipologia": "Studio",
+        "area": "38,84 m²",
+        "preco": 416100
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1329",
+        "tipologia": "Cobertura duplex 1 quarto",
+        "area": "82,58 m²",
+        "preco": 691743
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "110",
+        "tipologia": "Townhouse 1 quarto",
+        "area": "63,48 m²",
+        "preco": 755002
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "223",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 338115
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "329",
+        "tipologia": "Double suítes",
+        "area": "41,29 m²",
+        "preco": 415930
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "414",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 340159
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "423",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 340159
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "523",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 341171
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "723",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 343214
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1214",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 350999
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1314",
+        "tipologia": "Cobertura duplex 1 quarto",
+        "area": "77,83 m²",
+        "preco": 653656
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1315",
+        "tipologia": "Cobertura duplex 1 quarto",
+        "area": "67,24 m²",
+        "preco": 586552
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1328",
+        "tipologia": "Cobertura duplex 1 quarto",
+        "area": "67,85 m²",
+        "preco": 557988
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1329",
+        "tipologia": "Cobertura duplex 1 quarto",
+        "area": "82,58 m²",
+        "preco": 691743
+      }
+    ],
+    "lazer": [
+      "Piscina de surf indoor",
+      "Pranchário",
+      "Lobby",
+      "Piscina com borda infinita no rooftop",
+      "Solarium",
+      "Deck molhado",
+      "Sky lounge",
+      "Sky bar",
+      "Churrasqueira",
+      "Bar e restaurante*",
+      "Sauna e spa com repouso",
+      "Academia",
+      "Espaço funcional",
+      "Coworking",
+      "Salão de festas gourmet",
+      "Salão de festas",
+      "Espaço externo do salão de festas",
+      "Brinquedoteca",
+      "Playground infantil",
+      "Pet place",
+      "Pet care",
+      "Lavanderia compartilhada*",
+      "Espaço take it*",
+      "Espaço ferramentas",
+      "Salão de beleza*",
+      "Guarda-entregas",
+      "Bicicletário"
+    ],
+    "proximidades": [
+      "Parque Olímpico e Farmasi Arena",
+      "Riocentro",
+      "Shopping Metropolitano",
+      "Barra Shopping",
+      "Hospital Perinatal Barra",
+      "Aeroporto de Jacarepaguá",
+      "Praia da Barra"
+    ]
+  },
+  {
+    "slug": "arte-design",
+    "status": "lancamento",
+    "assinatura": "Residencial",
+    "incorporadora": "Calper",
+    "bairro": "Barra Olímpica · Cidade Arte",
+    "entrega": "Dezembro de 2028",
+    "nome": "Arte Design",
+    "endereco": "Avenida 8, 115 – Cidade Arte, Barra Olímpica, Rio de Janeiro",
+    "cor": "#5A4C40",
+    "tema": {
+      "escuro": "#2B241F",
+      "acento": "#D9C3A5"
+    },
+    "chamada": "Studios, double suítes, townhouses, up gardens e coberturas duplex de 34 a 135 m², com rooftop e piscina de borda infinita no Cidade Arte.",
+    "descricao": "Quatro edifícios na 3ª quadra do Cidade Arte, o bairro planejado da Calper na Barra Olímpica, com esquadrias do piso ao teto e varandas verdes nos pavimentos intermediários, de frente para a Pedra da Gávea, o Maciço da Pedra Branca e as lagoas. Studios, double suítes, townhouses com pé-direito duplo, up gardens com terraço, coberturas duplex e lojas. Rooftop com piscina de borda infinita e sky lounge, restaurante, spa, academia e coworking, com serviços de hotel. Obra pelo regime de Gestão Compartilhada da Calper (preço de custo).",
+    "pitch": {
+      "titulo": "O design cria o incomparável.",
+      "desejos": [
+        {
+          "t": "Arquitetura de volumes",
+          "d": "Fachada em vidro do piso ao teto e varandas verdes com vista para a Pedra da Gávea e as lagoas."
+        },
+        {
+          "t": "Rooftop a mais de 40 m",
+          "d": "Piscina com borda infinita, sky lounge, sky bar e churrasqueira em cada bloco."
+        },
+        {
+          "t": "Para morar ou alugar",
+          "d": "Unidades compactas com serviços de hotel e administradora de unidades da Calper."
+        }
+      ],
+      "escassez": "Restam 40 unidades na tabela de dezembro de 2026.",
+      "urgencia": "Tabela de dezembro de 2026, direto com a construtora: 10% de sinal, 47,4% em 23 mensais, 32,6% em 4 intermediárias e 10% em parcela única em dezembro de 2028, com reajuste pelo INCC.",
+      "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
+      "local": "Dentro do Cidade Arte, na Barra Olímpica, perto da Av. Abelardo Bueno e da Av. Eng. Carlos Carvalho, a poucos minutos do Parque Olímpico, do Riocentro e da Praia da Barra."
+    },
+    "capa": "img/e/arte-design/capa.webp",
+    "localFoto": "img/e/arte-design/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/arte-design/planta-0.webp",
+        "tipo": "Térreo e jirau"
+      },
+      {
+        "src": "img/e/arte-design/planta-1.webp",
+        "tipo": "PUC e rooftop"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/arte-design/00.webp",
+        "legenda": "Fachada do Arte Design",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-design/01.webp",
+        "legenda": "Varandas de contemplação com vegetação",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-design/02.webp",
+        "legenda": "Arquitetura inspirada no amanhã",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-design/03.webp",
+        "legenda": "Pórtico do Cidade Arte",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-design/04.webp",
+        "legenda": "Comércio no térreo",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/arte-design/05.webp",
+        "legenda": "Cidade Arte",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-design/06.webp",
+        "legenda": "Ruas arborizadas do bairro",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-design/07.webp",
+        "legenda": "Lazer do Cidade Arte",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/arte-design/08.webp",
+        "legenda": "Piscina com borda infinita no rooftop",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/09.webp",
+        "legenda": "Sky lounge",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/10.webp",
+        "legenda": "Restaurante exclusivo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/11.webp",
+        "legenda": "Coworking",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/12.webp",
+        "legenda": "Salão de festas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/13.webp",
+        "legenda": "Spa com hidromassagem e sauna",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/14.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/15.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/16.webp",
+        "legenda": "Pet place",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/17.webp",
+        "legenda": "Playground inclusivo do bairro",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/18.webp",
+        "legenda": "Quadra de tênis de saibro do bairro",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/arte-design/19.webp",
+        "legenda": "Lobby",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/arte-design/20.webp",
+        "legenda": "Varanda com vista",
+        "cat": "vista"
+      }
+    ],
+    "destaques": [
+      "Rooftop com borda infinita",
+      "Vista para a Pedra da Gávea",
+      "Preço de custo (Gestão Compartilhada)",
+      "Calper"
+    ],
+    "unidades": [
+      {
+        "tipo": "studio",
+        "nome": "Studio",
+        "area": "34 a 39 m²",
+        "preco": 385245
+      },
+      {
+        "tipo": "2q",
+        "nome": "Double suítes",
+        "area": "41 a 50 m²",
+        "preco": 455510
+      },
+      {
+        "tipo": "casa",
+        "nome": "Townhouses",
+        "area": "74 a 135 m²",
+        "preco": 666676
+      },
+      {
+        "tipo": "garden",
+        "nome": "Up garden double suítes",
+        "area": "61 a 82 m²",
+        "preco": 572160,
+        "tipos": [
+          "2q"
+        ],
+        "grupo": "Up gardens"
+      },
+      {
+        "tipo": "garden",
+        "nome": "Up garden",
+        "area": "47 m²",
+        "preco": 466790,
+        "grupo": "Up gardens"
+      },
+      {
+        "tipo": "cobertura",
+        "nome": "Cobertura duplex",
+        "area": "68 m²",
+        "preco": 583725
+      },
+      {
+        "tipo": "loja",
+        "nome": "Lojas",
+        "area": "80 m²",
+        "preco": 930740
+      }
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Bloco 1",
+        "unidade": "108",
+        "tipologia": "Townhouse",
+        "area": "95,92 m²",
+        "preco": 705361
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "109",
+        "tipologia": "Townhouse",
+        "area": "104,21 m²",
+        "preco": 804769
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "110",
+        "tipologia": "Townhouse",
+        "area": "73,98 m²",
+        "preco": 677429
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "111",
+        "tipologia": "Townhouse",
+        "area": "73,98 m²",
+        "preco": 677429
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "112",
+        "tipologia": "Townhouse",
+        "area": "134,90 m²",
+        "preco": 1209996
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "201",
+        "tipologia": "Studio",
+        "area": "37,46 m²",
+        "preco": 420390
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "226",
+        "tipologia": "Up garden double suítes",
+        "area": "61,17 m²",
+        "preco": 572160
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "230",
+        "tipologia": "Up garden double suítes",
+        "area": "81,74 m²",
+        "preco": 653950
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "307",
+        "tipologia": "Double suítes",
+        "area": "41,29 m²",
+        "preco": 500270
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "430",
+        "tipologia": "Double suítes",
+        "area": "41,29 m²",
+        "preco": 507470
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "809",
+        "tipologia": "Studio",
+        "area": "33,61 m²",
+        "preco": 413680
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1007",
+        "tipologia": "Double suítes",
+        "area": "41,29 m²",
+        "preco": 513630
+      },
+      {
+        "edificio": "Bloco 1",
+        "unidade": "1301",
+        "tipologia": "Studio",
+        "area": "37,46 m²",
+        "preco": 404270
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "105",
+        "tipologia": "Loja",
+        "area": "80,30 m²",
+        "preco": 930740
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "208",
+        "tipologia": "Up garden",
+        "area": "47,23 m²",
+        "preco": 466790
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "529",
+        "tipologia": "Double suítes",
+        "area": "41,29 m²",
+        "preco": 513260
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "829",
+        "tipologia": "Double suítes",
+        "area": "41,29 m²",
+        "preco": 515170
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "1124",
+        "tipologia": "Studio",
+        "area": "38,61 m²",
+        "preco": 434770
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "102",
+        "tipologia": "Townhouse",
+        "area": "75,81 m²",
+        "preco": 693443
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "104",
+        "tipologia": "Townhouse",
+        "area": "103,85 m²",
+        "preco": 809762
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "108",
+        "tipologia": "Townhouse",
+        "area": "75,81 m²",
+        "preco": 693443
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "111",
+        "tipologia": "Townhouse",
+        "area": "73,98 m²",
+        "preco": 670744
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "112",
+        "tipologia": "Townhouse",
+        "area": "73,98 m²",
+        "preco": 670744
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "602",
+        "tipologia": "Studio",
+        "area": "37,46 m²",
+        "preco": 423050
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "712",
+        "tipologia": "Double suítes",
+        "area": "50,14 m²",
+        "preco": 533100
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "920",
+        "tipologia": "Studio",
+        "area": "33,61 m²",
+        "preco": 407300
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1001",
+        "tipologia": "Studio",
+        "area": "37,46 m²",
+        "preco": 385245
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1205",
+        "tipologia": "Studio",
+        "area": "34,20 m²",
+        "preco": 417600
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "1301",
+        "tipologia": "Studio",
+        "area": "37,46 m²",
+        "preco": 430990
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "102",
+        "tipologia": "Townhouse",
+        "area": "75,81 m²",
+        "preco": 693443
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "112",
+        "tipologia": "Townhouse",
+        "area": "73,98 m²",
+        "preco": 666676
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "113",
+        "tipologia": "Townhouse",
+        "area": "134,90 m²",
+        "preco": 1199300
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "205",
+        "tipologia": "Studio",
+        "area": "33,61 m²",
+        "preco": 385550
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "630",
+        "tipologia": "Double suítes",
+        "area": "41,29 m²",
+        "preco": 455510
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "722",
+        "tipologia": "Studio",
+        "area": "33,61 m²",
+        "preco": 404120
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "809",
+        "tipologia": "Studio",
+        "area": "33,61 m²",
+        "preco": 413330
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "907",
+        "tipologia": "Double suítes",
+        "area": "41,29 m²",
+        "preco": 495664
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1129",
+        "tipologia": "Double suítes",
+        "area": "41,29 m²",
+        "preco": 498895
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1305",
+        "tipologia": "Studio",
+        "area": "34,20 m²",
+        "preco": 437550
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "1316",
+        "tipologia": "Cobertura duplex",
+        "area": "67,85 m²",
+        "preco": 583725
+      }
+    ],
+    "lazer": [
+      "Lobby",
+      "Piscina com borda infinita no rooftop",
+      "Solarium",
+      "Deck molhado",
+      "Sky lounge",
+      "Sky bar",
+      "Churrasqueira",
+      "Bar e restaurante*",
+      "Sauna e spa com repouso",
+      "Academia",
+      "Espaço funcional",
+      "Coworking",
+      "Salão de festas gourmet",
+      "Salão de festas",
+      "Espaço externo do salão de festas",
+      "Brinquedoteca",
+      "Playground infantil",
+      "Pet place",
+      "Pet care",
+      "Lavanderia compartilhada*",
+      "Espaço take it*",
+      "Espaço ferramentas",
+      "Salão de beleza*",
+      "Guarda-entregas",
+      "Bicicletário"
+    ],
+    "proximidades": [
+      "Parque Olímpico e Farmasi Arena",
+      "Riocentro",
+      "Shopping Metropolitano",
+      "Barra Shopping",
+      "Hospital Perinatal Barra",
+      "Aeroporto de Jacarepaguá",
+      "Praia da Barra"
     ]
   }
 ];
