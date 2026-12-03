@@ -166,6 +166,39 @@
     return p.join(" · ");
   }
 
+  const DEPOIMENTOS = [
+    { nome: "Natascha Wegmuller", txt: "Gostaria de deixar registrado meu enorme agradecimento ao Rafael pelo atendimento simplesmente impecável!\n\nMais do que um excelente corretor, Rafael é um profissional que realmente faz a diferença. Desde o primeiro contato, demonstrou dedicação, competência, transparência e, acima de tudo, um cuidado genuíno com o cliente.\n\nMesmo estando no exterior e realizando toda a compra à distância, me transmitiu confiança e segurança em cada etapa. Sempre atencioso, paciente e disponível, fez com que uma decisão tão importante se tornasse uma experiência tranquila e especial.\n\nÉ raro encontrar profissionais que trabalham com tanto comprometimento e excelência. Rafael não se limita a vender um imóvel, ele entende a importância do sonho que está ajudando a realizar.\n\nProfissional extraordinário, atendimento nota mil! Recomendo de olhos fechados. Muito obrigada por tudo, Rafael!" },
+    { nome: "Diogo Aznar", txt: "Atendimento diferenciado, eu moro no Kuwait e tive uma experiência excepcional, obrigado pelo comprometimento." },
+    { nome: "Laíza Nunes", txt: "Experiência incrível! Rafael foi super solícito e tirou todas as dúvidas que eu tinha!!! Recomendo muito." },
+    { nome: "Alex Caldeira", txt: "Um profissional diferente, sou muito grato pela atenção, pelas explicações dadas, e pelo respeito no atendimento." },
+    { nome: "Vânia Ribeiro", txt: "Atendimento do Sr Rafael foi honesto e bem objetivo, atendeu minhas expectativas, super recomendo!" },
+    { nome: "Marta Elini", txt: "Recomendo! Confiança total no trabalho dessa imobiliária. Além da gentileza, a presteza e honestidade são a tônica da empresa. Excelente experiência." },
+    { nome: "Regis Gilardi", txt: "Rafael atencioso, ótimo para explicar o projeto e acompanhar o andamento das negociações, compromisso e respeito com o cliente." },
+    { nome: "Flavio Teixeira Pontes", txt: "Rafael fez um ótimo atendimento na compra do meu imóvel, com clareza e profissionalismo!" },
+    { nome: "Marilene Gondim", txt: "Excelente atendimento. Acolhedor e com os detalhes pertinentes ao negócio, acima das expectativas." },
+  ];
+  function depoimentosHTML() {
+    const marcas = ["Cyrela", "Patrimar", "Carvalho Hosken", "Tegra", "Living", "Gafisa"];
+    const ini = (n) => n.split(" ").map((p) => p[0]).slice(0, 2).join("");
+    return `
+      <section class="wrap depo" id="depoimentos" aria-labelledby="depoTit">
+        <div class="depo-intro">
+          <span class="eyebrow">Quem atende você</span>
+          <h2 id="depoTit">Experiência de mercado na Barra, do lançamento às chaves.</h2>
+          <p>A JBI Imóveis é especializada em lançamentos e imóveis prontos na Barra da Tijuca e arredores. Trabalhamos com os empreendimentos das principais incorporadoras da região e acompanhamos cada etapa da compra: escolha da unidade, leitura da tabela e do fluxo de pagamento, simulação de financiamento, proposta e assinatura.</p>
+          <p>Boa parte dos nossos clientes compra à distância, inclusive do exterior, com todo o atendimento feito por vídeo, WhatsApp e assinatura digital.</p>
+          <ul class="depo-marcas" aria-label="Incorporadoras com que trabalhamos">${marcas.map((m) => `<li>${m}</li>`).join("")}</ul>
+          <div class="depo-nota"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><span>Avaliações de clientes no Google</span></div>
+        </div>
+        <div class="depo-lista">${DEPOIMENTOS.map((d) => `
+          <figure class="depo-card">
+            <span class="stars" role="img" aria-label="5 de 5 estrelas">★★★★★</span>
+            <blockquote>${d.txt.split("\n\n").map((p) => `<p>${esc(p)}</p>`).join("")}</blockquote>
+            <figcaption><span class="depo-av" aria-hidden="true">${esc(ini(d.nome))}</span><span><b>${esc(d.nome)}</b><small>Avaliação no Google</small></span></figcaption>
+          </figure>`).join("")}</div>
+      </section>`;
+  }
+
   function renderHome() {
     document.title = "Imóveis na Barra";
     const qtd = (n) => n ? n + (n > 1 ? " opções" : " opção") : "sem opções";
@@ -255,7 +288,7 @@
           </div>`}
         <p class="note">Valores "a partir de" são referência e podem mudar sem aviso. Imagens ilustrativas.</p>
       </section>
-
+      ${depoimentosHTML()}
       <section class="wrap">
         <div class="cta-band">
           <div>
