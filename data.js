@@ -237,7 +237,7 @@ window.EMPREENDIMENTOS = [
     nome: "OX",
     assinatura: "Park Design by EDSA",
     incorporadora: "RJZ Cyrela e J. Safra Properties",
-    bairro: "Barra da Tijuca · Península verde",
+    bairro: "Barra da Tijuca · Park Design by EDSA",
     endereco: "Via 4 do PAA 8997, 1.500 – Barra da Tijuca, Rio de Janeiro",
     chamada: "3 e 4 quartos, gardens e coberturas em 55 mil m² de terreno para apenas 152 unidades.",
     descricao: "Parque privativo de 7.700 m² assinado pela EDSA (Atlantis, Madinat Jumeirah), área preservada in natura com mais de 19 mil m² e 11 mil m² de lazer com piscina de raia de 50 m, aqua park e cabanas privativas. Quatro edifícios (Breeze, Sky, Air e Wind) com plantas de 132 m² a 345 m².",
