@@ -8969,5 +8969,196 @@ window.EMPREENDIMENTOS = [
       "Transolímpica e Linha Amarela",
       "Praia da Barra"
     ]
+  },
+  {
+    "slug": "etehe",
+    "status": null,
+    "entrega": null,
+    "nome": "Etehe",
+    "assinatura": "Residencial",
+    "incorporadora": "Calper",
+    "bairro": "Barra Olímpica",
+    "endereco": "Via Projetada 5 do PA 12.604 – Barra Olímpica, Rio de Janeiro",
+    "cor": "#4A5A63",
+    "tema": {
+      "escuro": "#1E262B",
+      "acento": "#D3DEE3"
+    },
+    "chamada": "Última unidade: 3 quartos com suíte de 65 m², com varanda com fechamento de vidro e rooftop com piscina de borda infinita.",
+    "descricao": "Três edifícios da Calper (Heto, Isã e Oby) na Barra Olímpica, com apartamentos e coberturas duplex de 2 e 3 quartos com suíte e varanda entregue com fechamento de vidro, todos com vaga. Rooftop com piscina de borda infinita e deck molhado, piscina infantil, bar da piscina, sauna, churrasqueira e salão de festas gourmet, e no térreo academia, coworking, quadra recreativa, brinquedoteca, play kids, pet place e minimercado. Obra por Gestão Compartilhada (preço de custo).",
+    "pitch": {
+      "titulo": "Um novo olhar. Encontre o seu horizonte.",
+      "desejos": [
+        {
+          "t": "Rooftop com borda infinita",
+          "d": "Piscina com deck molhado e vista para a lagoa e as montanhas da Barra Olímpica."
+        },
+        {
+          "t": "Varanda com fechamento de vidro",
+          "d": "Todas as unidades com suíte, varanda entregue com vidro e vaga."
+        },
+        {
+          "t": "Facilities completas",
+          "d": "Coworking, minimercado, lavanderia compartilhada e ônibus privativo até o metrô Jardim Oceânico."
+        }
+      ],
+      "escassez": "Resta 1 unidade na tabela de dezembro de 2026: o apartamento 1207 do edifício Heto.",
+      "urgencia": "Tabela de dezembro de 2026, com reajuste mensal pelo INCC. Consulte a condição de pagamento.",
+      "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
+      "local": "Na Barra Olímpica, perto do Parque Olímpico, do Riocentro, do Shopping Metropolitano, de escolas como Marista e QI e dos hospitais Sarah e Barra D'Or."
+    },
+    "capa": "img/e/etehe/capa.webp",
+    "localFoto": "img/e/etehe/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/etehe/planta-0.webp",
+        "tipo": "Planta-tipo das colunas 6 e 7 (unidade 1207)"
+      },
+      {
+        "src": "img/e/etehe/planta-1.webp",
+        "tipo": "Masterplan do térreo"
+      },
+      {
+        "src": "img/e/etehe/planta-2.webp",
+        "tipo": "Masterplan do rooftop dos edifícios Heto e Isã"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/etehe/00.webp",
+        "legenda": "Fachada do Etehe",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/etehe/01.webp",
+        "legenda": "Edifício com varandas de vidro",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/etehe/02.webp",
+        "legenda": "Pórtico",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/etehe/03.webp",
+        "legenda": "Lobby",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/etehe/04.webp",
+        "legenda": "Piscina com borda infinita no rooftop",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/05.webp",
+        "legenda": "Salão de festas gourmet com lounge externo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/06.webp",
+        "legenda": "Churrasqueira",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/07.webp",
+        "legenda": "Salão de festas gourmet do térreo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/08.webp",
+        "legenda": "Play kids",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/09.webp",
+        "legenda": "Quadra recreativa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/10.webp",
+        "legenda": "Pet place",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/11.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/12.webp",
+        "legenda": "Brinquedoteca",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/13.webp",
+        "legenda": "Coworking",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/14.webp",
+        "legenda": "Ônibus privativo até o metrô Jardim Oceânico",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/etehe/15.webp",
+        "legenda": "Sala do apartamento decorado",
+        "cat": "apartamento"
+      }
+    ],
+    "destaques": [
+      "Última unidade",
+      "Rooftop com borda infinita",
+      "Preço de custo (Gestão Compartilhada)",
+      "Calper"
+    ],
+    "unidades": [
+      {
+        "tipo": "3q",
+        "nome": "3 quartos com suíte",
+        "area": "65 m²",
+        "preco": 659450
+      }
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Heto",
+        "unidade": "1207",
+        "tipologia": "3 quartos",
+        "area": "64,88 m²",
+        "preco": 659450
+      }
+    ],
+    "lazer": [
+      "Piscina com borda infinita no rooftop",
+      "Deck molhado",
+      "Piscina infantil",
+      "Bar da piscina*",
+      "Sauna a vapor",
+      "Churrasqueira",
+      "Churrasqueira com forno de pizza",
+      "Salão de festas gourmet com lounge externo",
+      "Academia",
+      "Coworking",
+      "Quadra recreativa",
+      "Brinquedoteca",
+      "Play kids",
+      "Pet place",
+      "Área de convivência",
+      "Minimercado*",
+      "Lavanderia compartilhada*",
+      "Espaço ferramentas compartilhadas",
+      "Guarda-entregas",
+      "Bicicletário com tomadas para recarga",
+      "Vagas com tomadas para carros elétricos",
+      "Ônibus privativo até o metrô Jardim Oceânico"
+    ],
+    "proximidades": [
+      "Parque Olímpico e Farmasi Arena",
+      "Riocentro",
+      "Shopping Metropolitano",
+      "Colégio Marista e Colégio QI",
+      "Hospital Sarah e Barra D'Or",
+      "Transolímpica e Linha Amarela"
+    ]
   }
 ];
