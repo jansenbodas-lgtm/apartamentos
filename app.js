@@ -342,6 +342,15 @@
             ${u.vendido ? `<button class="btn btn-ghost btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)} (lista de espera)">Avisar se surgir unidade</button>` : `<button class="btn e-btn-dark btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)}">Quero esta planta</button>`}
           </article>`).join("")}
         </div>
+        ${(e.disponiveis || []).length ? `
+        <div class="e-avail">
+          <h3>Unidades disponíveis</h3>
+          <div class="table-scroll"><table>
+            <thead><tr><th>Edifício</th><th>Unidade</th><th>Tipologia</th><th>Área</th><th>Valor</th><th></th></tr></thead>
+            <tbody>${e.disponiveis.map((d) => `<tr><td>${esc(d.edificio)}</td><td><b>${esc(d.unidade)}</b></td><td>${esc(d.tipologia)}</td><td class="num">${esc(d.area)}</td><td class="num">${brl(d.preco)}</td>
+              <td style="text-align:right"><button class="linkish" type="button" data-lead="${e.slug}" data-tipo="${esc(d.edificio + " · unidade " + d.unidade)}">Tenho interesse</button></td></tr>`).join("")}</tbody>
+          </table></div>
+        </div>` : ""}
         ${p.urgencia ? `<div class="e-urgency"><div><b>Atenção</b><p>${esc(p.urgencia)}</p></div><button class="btn e-btn-dark" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Garantir condição atual</button></div>` : ""}
         <p class="note">Valores de referência, sujeitos a disponibilidade e alteração sem aviso.</p>
       </section>
