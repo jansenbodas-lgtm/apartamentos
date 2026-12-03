@@ -127,11 +127,27 @@
   window.statusTxt = statusTxt;
   const momLabel = (id) => (MOMS.find((m) => m.id === id) || {}).label || id;
 
+  const temTipo = (u, id) => u.tipo === id || (u.tipos || []).includes(id);
+  // linhas do card: unidades com o mesmo "grupo" viram uma linha só (menor preço, faixa de área)
+  const linhasCard = (us) => {
+    const out = [], idx = {};
+    us.forEach((u) => {
+      if (!u.grupo) return out.push({ nome: u.nome, area: u.area, us: [u] });
+      if (idx[u.grupo] == null) { idx[u.grupo] = out.length; out.push({ nome: u.grupo, us: [] }); }
+      out[idx[u.grupo]].us.push(u);
+    });
+    const num = (t) => [...String(t).matchAll(/(\d[\d.]*)(?=\s*(?:a\s*[\d.]+\s*)?m²)|a\s*(\d[\d.]*)\s*m²/g)].map((m) => +(m[1] || m[2]).replace(/\./g, ""));
+    return out.map((l) => {
+      if (l.area) return l;
+      const ns = l.us.flatMap((u) => num(u.area)), lo = Math.min(...ns), hi = Math.max(...ns), f = (n) => n.toLocaleString("pt-BR");
+      return { nome: l.nome, area: lo === hi ? f(lo) + " m²" : f(lo) + " a " + f(hi) + " m²", us: l.us };
+    });
+  };
   const naFaixa = (u, id) => { const f = FAIXAS.find((x) => x.id === id); return f && u.preco != null && u.preco >= f.min && u.preco < f.max; };
   // unidade atende aos filtros de tipologia e preço (ignora = grupo que não deve ser considerado, para contar opções)
   const unidadeOk = (u, ignora) => {
     if (u.vendido) return false;
-    if (ignora !== "tipos" && state.tipos.size && !state.tipos.has(u.tipo)) return false;
+    if (ignora !== "tipos" && state.tipos.size && ![...state.tipos].some((id) => temTipo(u, id))) return false;
     if (ignora !== "faixas" && state.faixas.size && ![...state.faixas].some((id) => naFaixa(u, id))) return false;
     return true;
   };
@@ -155,7 +171,7 @@
     const qtd = (n) => n ? n + (n > 1 ? " opções" : " opção") : "sem opções";
     const baseT = filtrar("tipos"), baseF = filtrar("faixas");
     const optsTipo = TIPOS.map((t) => {
-      const n = baseT.filter((r) => r.e.unidades.some((u) => u.tipo === t.id && unidadeOk(u, "tipos"))).length, on = state.tipos.has(t.id);
+      const n = baseT.filter((r) => r.e.unidades.some((u) => temTipo(u, t.id) && unidadeOk(u, "tipos"))).length, on = state.tipos.has(t.id);
       return `<button class="chip" type="button" data-tipo-f="${t.id}" aria-pressed="${on}" ${n || on ? "" : "disabled"}><span class="big">${esc(t.label)}</span><small>${qtd(n)}</small></button>`;
     }).join("");
     const optsFaixa = FAIXAS.map((f) => {
@@ -219,7 +235,7 @@
         </a>
         <div class="stats">
           <div class="stat"><b>${EMPS.length}</b><span>lançamentos selecionados</span></div>
-          <div class="stat"><b>${TIPOS.filter((t) => EMPS.some((e) => e.unidades.some((u) => u.tipo === t.id))).length} tipologias</b><span>de studio a cobertura</span></div>
+          <div class="stat"><b>${TIPOS.filter((t) => EMPS.some((e) => e.unidades.some((u) => temTipo(u, t.id)))).length} tipologias</b><span>de studio a cobertura</span></div>
           <div class="stat"><b>${bairros.length} ${bairros.length === 1 ? "região" : "regiões"}</b><span>${esc(bairros.join(", "))}</span></div>
         </div>
       </section>
@@ -286,7 +302,8 @@
           <span class="entrega st-${esc(e.status || "nd")}">${ICON.key}${esc(statusTxt(e))}</span>
           <p class="muted" style="font-size:.93rem">${esc(e.chamada)}</p>
           <ul class="units">
-            ${e.unidades.map((u) => `<li class="${u.vendido ? "sold" : (state.tipos.size || state.faixas.size) ? (hitSet.has(u) ? "hit" : "off") : ""}"><span>${esc(u.nome)} · ${esc(u.area)}</span><b>${u.vendido ? "100% vendido" : (u.precoLabel === "valor médio" ? "<small>média</small> " : "") + brl(u.preco)}</b></li>`).join("")}
+            ${linhasCard(e.unidades).map((l) => { const vivos = l.us.filter((u) => !u.vendido), vendido = !vivos.length, ps = vivos.filter((u) => u.preco != null), m = ps.length ? ps.reduce((a, b) => (b.preco < a.preco ? b : a)) : null;
+              return `<li class="${vendido ? "sold" : (state.tipos.size || state.faixas.size) ? (l.us.some((u) => hitSet.has(u)) ? "hit" : "off") : ""}"><span>${esc(l.nome)} · ${esc(l.area)}</span><b>${vendido ? "100% vendido" : m ? (m.precoLabel === "valor médio" ? "<small>média</small> " : "") + brl(m.preco) : "Sob consulta"}</b></li>`; }).join("")}
           </ul>
           <div class="card-foot">
             <a class="btn btn-primary btn-block" href="#${e.slug}">Conhecer o ${esc(e.nome)} →</a>
