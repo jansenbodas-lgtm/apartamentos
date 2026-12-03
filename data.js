@@ -4421,7 +4421,7 @@ window.EMPREENDIMENTOS = [
     "assinatura": "by Tegra",
     "incorporadora": "Tegra e Ager",
     "bairro": "Barra da Tijuca · Posto 5",
-    "endereco": "Av. Prefeito Dulcídio Cardoso, 1.800 – Barra da Tijuca, Rio de Janeiro",
+    "endereco": "Av. Afonso Arinos de Melo Franco, 425 – Barra da Tijuca, Rio de Janeiro",
     "cor": "#B08A62",
     "tema": {
       "escuro": "#3E3024",
@@ -4448,7 +4448,7 @@ window.EMPREENDIMENTOS = [
       "escassez": "As coberturas lineares já estão 100% vendidas, e restam apenas 4 coberturas duplex e 7 upgardens na tabela de dezembro.",
       "urgencia": "Lançamento com entrega prevista para dezembro de 2029: entrada de 8% e o restante até as chaves em 30 mensais, anuais e parcela única; 55% no financiamento.",
       "fomo": "Na fase de lançamento estão as melhores condições e a maior escolha de andar e vista.",
-      "local": "Na Av. Prefeito Dulcídio Cardoso, 1.800, com outra frente para a Av. Afonso Arinos de Melo Franco, 425, a poucos passos da Praia da Barra (Posto 5), com o Bosque Marapendi, o Colégio pH, os shoppings Città América e Downtown e supermercados por perto."
+      "local": "Na Av. Afonso Arinos de Melo Franco, 425, a poucos passos da Praia da Barra (Posto 5), com o Bosque Marapendi, o Colégio pH, os shoppings Città América e Downtown e supermercados por perto."
     },
     "capa": "img/e/kronos/capa.webp",
     "localFoto": "img/e/kronos/local.webp",
