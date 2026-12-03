@@ -286,7 +286,7 @@
           <span class="entrega st-${esc(e.status || "nd")}">${ICON.key}${esc(statusTxt(e))}</span>
           <p class="muted" style="font-size:.93rem">${esc(e.chamada)}</p>
           <ul class="units">
-            ${e.unidades.map((u) => `<li class="${u.vendido ? "sold" : (state.tipos.size || state.faixas.size) ? (hitSet.has(u) ? "hit" : "off") : ""}"><span>${esc(u.nome)} · ${esc(u.area)}</span><b>${u.vendido ? "100% vendido" : brl(u.preco)}</b></li>`).join("")}
+            ${e.unidades.map((u) => `<li class="${u.vendido ? "sold" : (state.tipos.size || state.faixas.size) ? (hitSet.has(u) ? "hit" : "off") : ""}"><span>${esc(u.nome)} · ${esc(u.area)}</span><b>${u.vendido ? "100% vendido" : (u.precoLabel === "valor médio" ? "<small>média</small> " : "") + brl(u.preco)}</b></li>`).join("")}
           </ul>
           <div class="card-foot">
             <a class="btn btn-primary btn-block" href="#${e.slug}">Conhecer o ${esc(e.nome)} →</a>
@@ -385,7 +385,7 @@
             <span class="e-plan-type">${esc(tipoLabel(u.tipo))}${u.vendido ? ` <em class="sold-tag">100% vendido</em>` : ""}</span>
             <h3>${esc(u.nome)}</h3>
             <p class="muted">${esc(u.area)}</p>
-            <p class="e-plan-price">${u.vendido ? "100% vendido" : u.preco != null ? `<small>a partir de</small> ${brl(u.preco)}` : "Sob consulta"}</p>
+            <p class="e-plan-price">${u.vendido ? "100% vendido" : u.preco != null ? `<small>${esc(u.precoLabel || "a partir de")}</small> ${brl(u.preco)}` : "Sob consulta"}</p>
             ${u.vendido ? `<button class="btn btn-ghost btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)} (lista de espera)">Avisar se surgir unidade</button>` : `<button class="btn e-btn-dark btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)}">Quero esta planta</button>`}
           </article>`).join("")}
         </div>
