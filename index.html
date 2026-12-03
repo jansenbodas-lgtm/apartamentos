@@ -492,6 +492,44 @@ footer .jbi{color:var(--muted)}
 .e-avail table{min-width:620px}
 .e-avail .linkish{color:var(--e-text)}
 
+
+/* ===== Filtros combináveis ===== */
+.fhint{font-size:.88rem}
+.fbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.fbtn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:10px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;font-size:.95rem;transition:border-color .15s ease,background .15s ease}
+.fbtn svg{width:20px;height:20px;flex:none}
+.fbtn:hover{border-color:var(--lagoon)}
+.fbtn.open{border-color:var(--lagoon);background:var(--surface)}
+.fbtn.on{background:var(--lagoon);border-color:var(--lagoon);color:var(--lagoon-ink)}
+.fbtn .chev{width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-4px 0 0 4px;transition:transform .2s ease}
+.fbtn.open .chev{transform:rotate(-135deg);margin-top:4px}
+.fbtn .tick{width:18px;height:18px;border-radius:5px;border:2px solid currentColor;flex:none;position:relative;opacity:.7}
+.fbtn.on .tick{opacity:1;background:var(--lagoon-ink)}
+.fbtn.on .tick::after{content:"";position:absolute;left:4px;top:0;width:5px;height:10px;border-right:2px solid var(--lagoon);border-bottom:2px solid var(--lagoon);transform:rotate(45deg)}
+.fcount{font-style:normal;background:var(--sun);color:#0D2A30;border-radius:999px;padding:1px 8px;font-size:.78rem}
+.fsum{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px}
+.fsum-act{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.fsum .btn[disabled]{opacity:.5;cursor:not-allowed}
+
+/* ===== Destaque do Imovômetro ===== */
+.imo-hero{margin-top:16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;padding:20px 22px;border-radius:20px;text-decoration:none;color:#EAF1F0;
+  background:radial-gradient(120% 140% at 100% 0%,rgba(233,194,127,.28) 0%,rgba(233,194,127,0) 55%),linear-gradient(135deg,#0E2A30 0%,#14444A 100%);box-shadow:0 18px 40px rgba(6,24,28,.25);transition:transform .2s ease}
+.imo-hero:hover{transform:translateY(-2px)}
+.imo-badge{width:60px;height:60px;border-radius:16px;background:#E9C27F;color:#0E2A30;display:grid;place-items:center}
+.imo-badge svg{width:34px;height:34px}
+.imo-txt{display:grid;gap:4px}
+.imo-txt b{font-family:var(--f-display);font-size:1.35rem;letter-spacing:.08em;color:#E9C27F}
+.imo-txt span{font-size:1rem;line-height:1.4;color:#F3EEE4;max-width:60ch}
+.imo-go{background:#E8650F;color:#fff;white-space:nowrap}
+@media (max-width:760px){
+  .fbar{grid-template-columns:1fr 1fr}
+  .fbtn{font-size:.88rem;padding:10px}
+  .imo-hero{grid-template-columns:auto minmax(0,1fr)}
+  .imo-go{grid-column:1/-1;justify-self:stretch}
+  .fsum-act{width:100%;justify-content:space-between}
+  .fsum-act .btn{flex:1}
+}
+
 /* ===== Ajustes responsivos ===== */
 @media (max-width:1000px){
   .e-plans{grid-template-columns:repeat(2,minmax(0,1fr))}
