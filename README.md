@@ -23,6 +23,7 @@ Site na Cloudflare (Workers + D1) com três etapas e um CRM único:
 - Gráfico de visitas por dia e **ranking dos imóveis mais clicados**, com a taxa de contato por acesso.
 - Mesma senha do CRM (`ADMIN_PASSWORD`). Contagem própria, sem dados pessoais; robôs ficam de fora.
 - Dados na tabela `acessos` do banco D1 (criada automaticamente na primeira visita).
+- **Imovômetro:** cada simulação grava só os números digitados (entrada, mensal, semestral, FGTS, renda, idade) na tabela `imo_sim`. O relatório fica no CRM unificado, botão "Acessos do site" → aba Imovômetro.
 
 **Endereço:** https://apartamentos.lancamentobarra.com.br/acessos
 
