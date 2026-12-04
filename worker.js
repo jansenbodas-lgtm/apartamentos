@@ -6,6 +6,8 @@
  *  GET    /api/leads        protegido: lista todos os leads
  *  PATCH  /api/leads/:id    protegido: muda etapa do funil / anotações
  *  DELETE /api/leads/:id    protegido: apaga um lead
+ *  POST   /api/acesso       público: o site conta visitas, páginas e imóveis vistos
+ *  GET    /api/acessos      protegido: números de acesso e ranking (tela /acessos)
  *
  * Os leads novos vão para o CRM unificado (crm.lancamentobarra.com.br), cada um
  * no empreendimento de onde veio. Se ele estiver fora do ar, ficam aqui (reserva).
@@ -88,6 +90,57 @@ async function crmOnline(env) {
   } catch (_) { return false; }
 }
 
+/* ---------- Acessos (contadores por dia, sem dados pessoais) ---------- */
+const TIPOS_ACESSO = ["visita", "pagina", "produto", "contato"];
+const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|whatsapp|monitor|curl|wget|python|node-fetch/i;
+let tabelaOk = false;
+async function tabelaAcessos(env) {
+  if (tabelaOk) return;
+  await env.DB.prepare(`CREATE TABLE IF NOT EXISTS acessos (dia TEXT NOT NULL, tipo TEXT NOT NULL, slug TEXT NOT NULL DEFAULT '',
+    n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (dia, tipo, slug))`).run();
+  tabelaOk = true;
+}
+// dia no fuso de Brasília (UTC-3)
+const diaBR = (d = new Date()) => new Date(d.getTime() - 3 * 3600e3).toISOString().slice(0, 10);
+
+async function registrarAcesso(request, env) {
+  const b = await request.json().catch(() => ({}));
+  const ua = request.headers.get("user-agent") || "";
+  if (!ua || BOT.test(ua)) return json({ ok: true });
+  const lista = (Array.isArray(b.eventos) ? b.eventos : [b]).slice(0, 4);
+  const dia = diaBR();
+  await tabelaAcessos(env);
+  const stmts = [];
+  for (const ev of lista) {
+    const tipo = txt(ev && ev.t, 20), slug = txt(ev && ev.slug, 60).toLowerCase();
+    if (!TIPOS_ACESSO.includes(tipo) || (slug && !/^[a-z0-9-]+$/.test(slug))) continue;
+    stmts.push(env.DB.prepare(`INSERT INTO acessos (dia, tipo, slug, n) VALUES (?,?,?,1)
+      ON CONFLICT (dia, tipo, slug) DO UPDATE SET n = n + 1`).bind(dia, tipo, tipo === "visita" || tipo === "pagina" ? "" : slug));
+  }
+  if (stmts.length) await env.DB.batch(stmts);
+  return json({ ok: true });
+}
+
+async function relatorioAcessos(env, url) {
+  await tabelaAcessos(env);
+  const dias = Math.min(Math.max(parseInt(url.searchParams.get("dias"), 10) || 30, 1), 730);
+  const de = diaBR(new Date(Date.now() - (dias - 1) * 864e5)), ate = diaBR();
+  const { results } = await env.DB.prepare("SELECT dia, tipo, slug, n FROM acessos WHERE dia >= ? AND dia <= ?").bind(de, ate).all();
+  const tot = { visita: 0, pagina: 0, produto: 0, contato: 0 }, porDia = {}, rank = {};
+  for (const r of results) {
+    tot[r.tipo] = (tot[r.tipo] || 0) + r.n;
+    const d = porDia[r.dia] || (porDia[r.dia] = { dia: r.dia, visita: 0, pagina: 0, produto: 0, contato: 0 });
+    d[r.tipo] += r.n;
+    if (r.slug && (r.tipo === "produto" || r.tipo === "contato")) {
+      const k = rank[r.slug] || (rank[r.slug] = { slug: r.slug, produto: 0, contato: 0 });
+      k[r.tipo] += r.n;
+    }
+  }
+  const serie = [];
+  for (let i = dias - 1; i >= 0; i--) { const d = diaBR(new Date(Date.now() - i * 864e5)); serie.push(porDia[d] || { dia: d, visita: 0, pagina: 0, produto: 0, contato: 0 }); }
+  return json({ de, ate, dias, totais: tot, serie, ranking: Object.values(rank).sort((a, b) => b.produto - a.produto || b.contato - a.contato) });
+}
+
 async function api(request, env, url) {
   if (!env.DB) return json({ error: "Banco de dados não configurado (binding DB)." }, 500);
   const path = url.pathname.replace(/\/+$/, "");
@@ -114,12 +167,16 @@ async function api(request, env, url) {
     return json({ ok: true, id }, 201);
   }
 
+  if (path === "/api/acesso" && m === "POST") return registrarAcesso(request, env);
+
   if (path === "/api/login" && m === "POST") {
     return senhaOk(request, env) ? json({ ok: true }) : json({ error: "Senha incorreta" }, 401);
   }
 
   // Daqui para baixo, só com senha
   if (!senhaOk(request, env)) return json({ error: "Senha incorreta" }, 401);
+
+  if (path === "/api/acessos" && m === "GET") return relatorioAcessos(env, url);
 
   if (path === "/api/leads" && m === "GET") {
     const { results } = await env.DB.prepare("SELECT * FROM leads ORDER BY criado_em DESC LIMIT 5000").all();
