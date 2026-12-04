@@ -17,6 +17,15 @@ Site na Cloudflare (Workers + D1) com três etapas e um CRM único:
 
 **Senha:** padrão `admin`. Para trocar sem mexer no código: Cloudflare → Workers → `apartamentos` → Settings → Variables and Secrets → adicionar **Secret** `ADMIN_PASSWORD`.
 
+## Acessos do site: `/acessos`
+
+- Visitas, páginas vistas, imóveis vistos e cliques em contato (WhatsApp, tabela, plantas), por período (hoje, 7, 30, 90 dias, 12 meses).
+- Gráfico de visitas por dia e **ranking dos imóveis mais clicados**, com a taxa de contato por acesso.
+- Mesma senha do CRM (`ADMIN_PASSWORD`). Contagem própria, sem dados pessoais; robôs ficam de fora.
+- Dados na tabela `acessos` do banco D1 (criada automaticamente na primeira visita).
+
+**Endereço:** https://apartamentos.lancamentobarra.com.br/acessos
+
 ## Arquivos
 
 | Arquivo | O que é |
@@ -24,6 +33,7 @@ Site na Cloudflare (Workers + D1) com três etapas e um CRM único:
 | `index.html`, `app.js` | site público |
 | `data.js` | WhatsApp, faixas, tipologias e empreendimentos (preços são de referência) |
 | `admin.html` | tela do CRM |
+| `acessos.html` | números de acesso e ranking dos imóveis |
 | `worker.js` | API dos leads (`/api/leads`) |
 | `wrangler.jsonc` | configuração da Cloudflare (Worker + banco D1) |
 

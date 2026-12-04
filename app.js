@@ -616,6 +616,7 @@
 
   function openLead(slug, tipo, extra) {
     const e = empBySlug(slug);
+    if (e) contar([{ t: "contato", slug: e.slug }]);
     leadCtx = { e, tipo, extra: extra || null };
     $("#leadEyebrow").textContent = e ? e.nome + " " + e.assinatura : (extra && extra.nome) || "Atendimento";
     $("#leadTitle").textContent = tipo === "Tabela de preços" ? "Receber tabela de preços" : "Falar no WhatsApp";
@@ -687,6 +688,24 @@
     a.focus();
   });
 
+  /* ---------- contagem de acessos (vai para a tela /acessos do CRM) ---------- */
+  function contar(eventos) {
+    try {
+      if (/^(localhost|127\.)/.test(location.hostname) || navigator.webdriver) return;
+      const body = JSON.stringify({ eventos });
+      if (!(navigator.sendBeacon && navigator.sendBeacon("/api/acesso", new Blob([body], { type: "application/json" }))))
+        fetch("/api/acesso", { method: "POST", headers: { "content-type": "application/json" }, body, keepalive: true }).catch(() => {});
+    } catch (_) {}
+  }
+  let ultimaContada = null;
+  function contarRota(h, e) {
+    if (h === ultimaContada) return; ultimaContada = h;
+    const ev = [{ t: "pagina" }];
+    try { if (!sessionStorage.getItem("visita")) { sessionStorage.setItem("visita", "1"); ev.unshift({ t: "visita" }); } } catch (_) {}
+    if (e) ev.push({ t: "produto", slug: e.slug });
+    contar(ev);
+  }
+
   /* ---------- roteamento por #hash ---------- */
   function currentRoute() { return decodeURIComponent(location.hash.replace(/^#/, "")); }
   let silent = false;
@@ -698,6 +717,7 @@
     document.body.classList.remove("has-mobile-cta");
     closeLead();
     const e = empBySlug(h);
+    contarRota(h, e);
     if (e) renderEmp(e);
     else if (h === "crm") { location.href = "/admin"; return; }
     else {
