@@ -170,6 +170,8 @@
       items.push({ p, us: fits, ok: tipo !== "near", badge, rows, cheap, score: tipo === "ok" ? 3 : tipo === "banco" ? 2 : 1 });
     });
     items.sort((a, b) => b.score - a.score || Math.max(...b.us.map((u) => u.pr)) - Math.max(...a.us.map((u) => u.pr)));
+    registrar({ ent: E, men: M, sem: Sm, fgts: F, renda: R, idade: age, conjuge: val("iRen2") > 0, nRes: items.length, nOk: items.filter((x) => x.ok).length,
+      top: items.filter((x) => x.ok).slice(0, 8).map((x) => x.p.id) });
     tab = "todos"; drawTabs(); draw();
     $("imoOut").hidden = false;
     $("imoOut").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
@@ -201,18 +203,43 @@
     q("#imoRes").addEventListener("click", (e) => {
       const b = e.target.closest("[data-imo]"); if (!b || !window.openLead) return;
       const k = +b.dataset.imo;
-      if (k < 0) return window.openLead("geral", "", { busca: ctxResumo });
+      if (k < 0) { enviar("/api/acesso", { eventos: [{ t: "imo_contato" }] }); return window.openLead("geral", "", { busca: ctxResumo }); }
       const it = items[k], u = it.cheap, pg = PAGINA[it.p.id];
       const tipo = (u.k === "apto" ? (u.q ? qLbl(u) : "Apartamento") : KIND[u.k]) + " · " + fa(u.a) + " m²";
+      enviar("/api/acesso", { eventos: [{ t: "imo_contato", slug: pg || "" }] });
       window.openLead(pg || "imo", tipo, { nome: it.p.n, slug: pg || "imo-" + it.p.id, busca: `${ctxResumo} · ${u.tw}, unidade ${u.un} (${brl(u.pr)})` });
     });
     q("#fImo").addEventListener("submit", (e) => { e.preventDefault(); calc(); });
   }
+  /* relatório do Imovômetro no CRM: só números da simulação, sem nome, telefone ou e-mail */
+  let ultimaSim = "", visto = false;
+  function enviar(url, dados) {
+    try {
+      if (/^(localhost|127\.)/.test(location.hostname) || navigator.webdriver) return;
+      const body = JSON.stringify(dados);
+      if (!(navigator.sendBeacon && navigator.sendBeacon(url, new Blob([body], { type: "application/json" }))))
+        fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body, keepalive: true }).catch(() => {});
+    } catch (_) {}
+  }
+  function sessao() {
+    try { let s = sessionStorage.getItem("imo_sessao"); if (!s) { s = Math.random().toString(36).slice(2, 12); sessionStorage.setItem("imo_sessao", s); } return s; } catch (_) { return ""; }
+  }
+  function registrar(sim) {
+    const chave = JSON.stringify(sim); if (chave === ultimaSim) return; ultimaSim = chave;
+    enviar("/api/imovometro", Object.assign({ sessao: sessao() }, sim));
+  }
+  function observarVisita() {
+    if (visto || !("IntersectionObserver" in window)) return;
+    const io = new IntersectionObserver((es) => { if (!visto && es.some((x) => x.isIntersecting)) { visto = true; io.disconnect(); enviar("/api/acesso", { eventos: [{ t: "imovometro" }] }); } }, { threshold: 0.25 });
+    io.observe(node);
+  }
+
   function mount() {
     const anchor = document.getElementById("lista");
     if (!anchor) return;
     if (!node) build();
     if (anchor.nextElementSibling !== node) anchor.insertAdjacentElement("afterend", node);
+    observarVisita();
   }
 
   // a home é redesenhada a cada filtro; remonta o imovômetro quando precisar

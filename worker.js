@@ -8,6 +8,7 @@
  *  DELETE /api/leads/:id    protegido: apaga um lead
  *  POST   /api/acesso       público: o site conta visitas, páginas e imóveis vistos
  *  GET    /api/acessos      protegido: números de acesso e ranking (tela /acessos)
+ *  POST   /api/imovometro   público: números de cada simulação do Imovômetro (sem dados pessoais)
  *
  * Os leads novos vão para o CRM unificado (crm.lancamentobarra.com.br), cada um
  * no empreendimento de onde veio. Se ele estiver fora do ar, ficam aqui (reserva).
@@ -91,7 +92,7 @@ async function crmOnline(env) {
 }
 
 /* ---------- Acessos (contadores por dia, sem dados pessoais) ---------- */
-const TIPOS_ACESSO = ["visita", "pagina", "produto", "contato"];
+const TIPOS_ACESSO = ["visita", "pagina", "produto", "contato", "imovometro", "imo_contato"];
 const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|whatsapp|monitor|curl|wget|python|node-fetch/i;
 let tabelaOk = false;
 async function tabelaAcessos(env) {
@@ -115,9 +116,33 @@ async function registrarAcesso(request, env) {
     const tipo = txt(ev && ev.t, 20), slug = txt(ev && ev.slug, 60).toLowerCase();
     if (!TIPOS_ACESSO.includes(tipo) || (slug && !/^[a-z0-9-]+$/.test(slug))) continue;
     stmts.push(env.DB.prepare(`INSERT INTO acessos (dia, tipo, slug, n) VALUES (?,?,?,1)
-      ON CONFLICT (dia, tipo, slug) DO UPDATE SET n = n + 1`).bind(dia, tipo, tipo === "visita" || tipo === "pagina" ? "" : slug));
+      ON CONFLICT (dia, tipo, slug) DO UPDATE SET n = n + 1`).bind(dia, tipo, ["visita", "pagina", "imovometro"].includes(tipo) ? "" : slug));
   }
   if (stmts.length) await env.DB.batch(stmts);
+  return json({ ok: true });
+}
+
+/* Imovômetro: uma linha por simulação, só com os números digitados (sem dados pessoais) */
+let tabelaSimOk = false;
+async function tabelaSim(env) {
+  if (tabelaSimOk) return;
+  await env.DB.prepare(`CREATE TABLE IF NOT EXISTS imo_sim (id INTEGER PRIMARY KEY AUTOINCREMENT, criado_em TEXT NOT NULL, dia TEXT NOT NULL,
+    sessao TEXT, ent REAL, men REAL, sem REAL, fgts REAL, renda REAL, idade INTEGER, conjuge INTEGER, n_res INTEGER, n_ok INTEGER, top TEXT)`).run();
+  await env.DB.prepare("CREATE INDEX IF NOT EXISTS imo_sim_dia ON imo_sim (dia)").run();
+  tabelaSimOk = true;
+}
+async function registrarSimulacao(request, env) {
+  const ua = request.headers.get("user-agent") || "";
+  if (!ua || BOT.test(ua)) return json({ ok: true });
+  const b = await request.json().catch(() => ({}));
+  const num = (v, max) => { const n = Number(v); return Number.isFinite(n) && n >= 0 ? Math.min(Math.round(n), max) : 0; };
+  const top = (Array.isArray(b.top) ? b.top : []).slice(0, 8).map((x) => txt(x, 40)).filter((x) => /^[a-z0-9-]+$/i.test(x));
+  const sim = { ent: num(b.ent, 1e8), men: num(b.men, 1e7), sem: num(b.sem, 1e7), fgts: num(b.fgts, 1e8), renda: num(b.renda, 1e7), idade: num(b.idade, 99) };
+  if (!sim.ent && !sim.men && !sim.renda) return json({ ok: true });
+  await tabelaSim(env);
+  await env.DB.prepare(`INSERT INTO imo_sim (criado_em, dia, sessao, ent, men, sem, fgts, renda, idade, conjuge, n_res, n_ok, top)
+    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(new Date().toISOString(), diaBR(), txt(b.sessao, 20), sim.ent, sim.men, sim.sem, sim.fgts, sim.renda,
+    sim.idade, b.conjuge ? 1 : 0, num(b.nRes, 999), num(b.nOk, 999), JSON.stringify(top)).run();
   return json({ ok: true });
 }
 
@@ -130,7 +155,7 @@ async function relatorioAcessos(env, url) {
   for (const r of results) {
     tot[r.tipo] = (tot[r.tipo] || 0) + r.n;
     const d = porDia[r.dia] || (porDia[r.dia] = { dia: r.dia, visita: 0, pagina: 0, produto: 0, contato: 0 });
-    d[r.tipo] += r.n;
+    d[r.tipo] = (d[r.tipo] || 0) + r.n;
     if (r.slug && (r.tipo === "produto" || r.tipo === "contato")) {
       const k = rank[r.slug] || (rank[r.slug] = { slug: r.slug, produto: 0, contato: 0 });
       k[r.tipo] += r.n;
@@ -168,6 +193,7 @@ async function api(request, env, url) {
   }
 
   if (path === "/api/acesso" && m === "POST") return registrarAcesso(request, env);
+  if (path === "/api/imovometro" && m === "POST") return registrarSimulacao(request, env);
 
   if (path === "/api/login" && m === "POST") {
     return senhaOk(request, env) ? json({ ok: true }) : json({ error: "Senha incorreta" }, 401);
