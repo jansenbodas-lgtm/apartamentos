@@ -137,6 +137,11 @@ async function tabelaSim(env) {
   await env.DB.prepare(`CREATE TABLE IF NOT EXISTS imo_sim (id INTEGER PRIMARY KEY AUTOINCREMENT, criado_em TEXT NOT NULL, dia TEXT NOT NULL,
     sessao TEXT, ent REAL, men REAL, sem REAL, fgts REAL, renda REAL, idade INTEGER, conjuge INTEGER, n_res INTEGER, n_ok INTEGER, top TEXT)`).run();
   await env.DB.prepare("CREATE INDEX IF NOT EXISTS imo_sim_dia ON imo_sim (dia)").run();
+  // colunas novas: o que a pessoa procura (planta, pronto ou os dois) e quantos couberam de cada
+  const { results: cols } = await env.DB.prepare("PRAGMA table_info(imo_sim)").all();
+  const tem = new Set(cols.map((c) => c.name));
+  for (const [c, t] of [["tipo", "TEXT"], ["ok_pronto", "INTEGER"], ["ok_planta", "INTEGER"]])
+    if (!tem.has(c)) await env.DB.prepare(`ALTER TABLE imo_sim ADD COLUMN ${c} ${t}`).run();
   tabelaSimOk = true;
 }
 async function registrarSimulacao(request, env) {
@@ -148,9 +153,10 @@ async function registrarSimulacao(request, env) {
   const sim = { ent: num(b.ent, 1e8), men: num(b.men, 1e7), sem: num(b.sem, 1e7), fgts: num(b.fgts, 1e8), renda: num(b.renda, 1e7), idade: num(b.idade, 99) };
   if (!sim.ent && !sim.men && !sim.renda) return json({ ok: true });
   await tabelaSim(env);
-  await env.DB.prepare(`INSERT INTO imo_sim (criado_em, dia, sessao, ent, men, sem, fgts, renda, idade, conjuge, n_res, n_ok, top)
-    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(new Date().toISOString(), diaBR(), txt(b.sessao, 20), sim.ent, sim.men, sim.sem, sim.fgts, sim.renda,
-    sim.idade, b.conjuge ? 1 : 0, num(b.nRes, 999), num(b.nOk, 999), JSON.stringify(top)).run();
+  const tipo = ["planta", "pronto", "ambos"].includes(b.tipo) ? b.tipo : null;
+  await env.DB.prepare(`INSERT INTO imo_sim (criado_em, dia, sessao, ent, men, sem, fgts, renda, idade, conjuge, n_res, n_ok, top, tipo, ok_pronto, ok_planta)
+    VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`).bind(new Date().toISOString(), diaBR(), txt(b.sessao, 20), sim.ent, sim.men, sim.sem, sim.fgts, sim.renda,
+    sim.idade, b.conjuge ? 1 : 0, num(b.nRes, 999), num(b.nOk, 999), JSON.stringify(top), tipo, num(b.okPronto, 999), num(b.okPlanta, 999)).run();
   return json({ ok: true });
 }
 
