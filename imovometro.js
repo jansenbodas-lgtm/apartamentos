@@ -44,6 +44,7 @@
       </div>
       <form class="imo-form" id="fImo" novalidate>
         <div class="imo-grid">
+          <div class="field field-wide"><label>Você procura imóvel</label><div class="toggle" id="tTipo"><button type="button" aria-pressed="false" data-v="planta">Na planta</button><button type="button" aria-pressed="false" data-v="pronto">Pronto</button><button type="button" aria-pressed="true" data-v="ambos">Os dois</button></div></div>
           <div class="field"><label for="iEnt">Quanto você tem para dar de entrada</label><div class="money"><span>R$</span><input id="iEnt" inputmode="numeric" placeholder="Digite o valor" autocomplete="off"></div></div>
           <div class="field"><label for="iMen">Quanto pode pagar por mês até as chaves</label><div class="money"><span>R$</span><input id="iMen" inputmode="numeric" placeholder="Digite o valor" autocomplete="off"></div><small>Vale para imóveis na planta.</small></div>
           <div class="field"><label for="iSem">Reforço semestral (opcional)</label><div class="money"><span>R$</span><input id="iSem" inputmode="numeric" placeholder="Digite o valor" autocomplete="off"></div><small>Vale para imóveis na planta.</small></div>
@@ -75,7 +76,7 @@
 
   const $ = (id) => document.getElementById(id);
   const val = (id) => { const v = $(id).value.replace(/\D/g, ""); return v ? +v : 0; };
-  let FG = false, items = [], tab = "todos", ctxResumo = "";
+  let FG = false, TIPO = "ambos", items = [], tab = "todos", ctxResumo = "";
 
   function areaRange(us) { const a = us.map((u) => u.a); const lo = Math.min(...a), hi = Math.max(...a); return lo === hi ? fa(lo) + " m²" : fa(lo) + " a " + fa(hi) + " m²"; }
   const qLbl = (u) => u.q + (u.p.suites ? (u.q === 1 ? " suíte" : " suítes") : (u.q === 1 ? " quarto" : " quartos"));
@@ -100,7 +101,8 @@
   }
 
   function calc() {
-    const E = val("iEnt"), M = val("iMen"), Sm = val("iSem"), F = FG ? val("iFg") : 0, R = val("iRen") + val("iRen2"), age = +$("iIda").value || 0;
+    const soPronto = TIPO === "pronto";
+    const E = val("iEnt"), M = soPronto ? 0 : val("iMen"), Sm = soPronto ? 0 : val("iSem"), F = FG ? val("iFg") : 0, R = val("iRen") + val("iRen2"), age = +$("iIda").value || 0;
     CFG.tx = parseFloat($("aTx").value.replace(",", ".")) || CFG.tx; CFG.pz = +$("aPz").value || CFG.pz; CFG.co = +$("aCo").value || CFG.co; CFG.ct = +$("aCt").value || CFG.ct;
     const i = Math.pow(1 + CFG.tx / 100, 1 / 12) - 1;
     const n = Math.max(0, Math.min(CFG.pz, age ? Math.floor((80.5 - age) * 12) : CFG.pz));
@@ -170,9 +172,11 @@
       items.push({ p, us: fits, ok: tipo !== "near", badge, rows, cheap, score: tipo === "ok" ? 3 : tipo === "banco" ? 2 : 1 });
     });
     items.sort((a, b) => b.score - a.score || Math.max(...b.us.map((u) => u.pr)) - Math.max(...a.us.map((u) => u.pr)));
-    registrar({ ent: E, men: M, sem: Sm, fgts: F, renda: R, idade: age, conjuge: val("iRen2") > 0, nRes: items.length, nOk: items.filter((x) => x.ok).length,
-      top: items.filter((x) => x.ok).slice(0, 8).map((x) => x.p.id) });
-    tab = "todos"; drawTabs(); draw();
+    const cabem = items.filter((x) => x.ok);
+    registrar({ tipo: TIPO, ent: E, men: M, sem: Sm, fgts: F, renda: R, idade: age, conjuge: val("iRen2") > 0, nRes: items.length, nOk: cabem.length,
+      okPronto: cabem.filter((x) => pronto(x.p)).length, okPlanta: cabem.filter((x) => !pronto(x.p)).length,
+      top: cabem.filter((x) => TIPO === "ambos" || (TIPO === "pronto") === pronto(x.p)).slice(0, 8).map((x) => x.p.id) });
+    tab = TIPO === "ambos" ? "todos" : TIPO; drawTabs(); draw();
     $("imoOut").hidden = false;
     $("imoOut").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   }
@@ -198,6 +202,8 @@
     const q = (sel) => node.querySelector(sel);
     q("#aTx").value = String(CFG.tx).replace(".", ","); q("#aPz").value = CFG.pz; q("#aCo").value = CFG.co; q("#aCt").value = CFG.ct;
     node.querySelectorAll(".money input").forEach((i) => i.addEventListener("input", () => { const d = i.value.replace(/\D/g, ""); i.value = d ? (+d).toLocaleString("pt-BR") : ""; }));
+    q("#tTipo").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; TIPO = b.dataset.v; [...b.parentNode.children].forEach((x) => x.setAttribute("aria-pressed", x === b));
+      ["#iMen", "#iSem"].forEach((s) => { q(s).closest(".field").hidden = TIPO === "pronto"; }); });
     q("#tFg").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; FG = b.dataset.v === "1"; [...b.parentNode.children].forEach((x) => x.setAttribute("aria-pressed", x === b)); q("#fgBox").hidden = !FG; });
     q("#imoTabs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; tab = b.dataset.k; shown = 6; drawTabs(); draw(); });
     q("#imoRes").addEventListener("click", (e) => {
