@@ -93,6 +93,14 @@ async function crmOnline(env) {
 
 /* ---------- Acessos (contadores por dia, sem dados pessoais) ---------- */
 const TIPOS_ACESSO = ["visita", "pagina", "produto", "contato", "imovometro", "imo_contato"];
+// "lead" (formulário enviado) é contado pelo servidor, em POST /api/leads
+async function contarLead(env, slug) {
+  try {
+    await tabelaAcessos(env);
+    slug = txt(slug, 60).toLowerCase(); if (slug && !/^[a-z0-9-]+$/.test(slug)) slug = "";
+    await env.DB.prepare(`INSERT INTO acessos (dia, tipo, slug, n) VALUES (?,'lead',?,1) ON CONFLICT (dia, tipo, slug) DO UPDATE SET n = n + 1`).bind(diaBR(), slug).run();
+  } catch (e) { console.error("contarLead", e.message); }
+}
 const BOT = /bot|crawl|spider|slurp|preview|headless|lighthouse|facebookexternalhit|whatsapp|monitor|curl|wget|python|node-fetch/i;
 let tabelaOk = false;
 async function tabelaAcessos(env) {
@@ -180,6 +188,7 @@ async function api(request, env, url) {
     const nome = txt(l.nome, 120), telefone = txt(l.telefone, 40);
     if (nome.length < 2 || telefone.replace(/\D/g, "").length < 10) return json({ error: "Nome e telefone são obrigatórios." }, 400);
     const id = txt(l.id, 40) || crypto.randomUUID();
+    await contarLead(env, l.empreendimentoSlug);
     // vai para o CRM unificado; se ele não responder, fica gravado aqui como reserva
     if (await enviarAoCrm(l, request, env)) return json({ ok: true, id, crm: "unificado" }, 201);
     const agora = new Date().toISOString();
