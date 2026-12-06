@@ -1,0 +1,1812 @@
+{
+  "geradoEm": "2026-12-06",
+  "fonte": "data.js do portal apartamentos.lancamentobarra.com.br (tabelas de dezembro de 2026)",
+  "observacao": "Valores em reais, 'a partir de', sujeitos a alteração e disponibilidade. valor null = sem preço publicado (tipologia vendida).",
+  "total": 40,
+  "empreendimentos": [
+    {
+      "slug": "in-the-park",
+      "nome": "In The Park",
+      "assinatura": "Cidade Jardim",
+      "incorporadora": "RJZ Cyrela e Leblon Realty",
+      "bairro": "Barra Olímpica · Cidade Jardim",
+      "endereco": "Av. Vice-Presidente José Alencar, 1.245 – Barra Olímpica, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Maio de 2029",
+      "precoAPartirDe": 455389,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "33 m²",
+          "vendido": false,
+          "valor": 455389,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Sala e quarto",
+          "metragem": "36 m²",
+          "vendido": false,
+          "valor": 477068,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "64 a 65 m²",
+          "vendido": false,
+          "valor": 770727,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "2 quartos",
+          "metragem": "54 a 55 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#in-the-park"
+    },
+    {
+      "slug": "we-barra-living",
+      "nome": "WE",
+      "assinatura": "Barra Living",
+      "incorporadora": "Living (Grupo Cyrela) e Leblon Realty",
+      "bairro": "Barra da Tijuca · Av. das Américas",
+      "endereco": "Av. das Américas, 12.800 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Maio e agosto de 2029",
+      "precoAPartirDe": 939904,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "63 a 70 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "83 a 84 m²",
+          "vendido": false,
+          "valor": 939904,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 quartos",
+          "metragem": "100 a 118 m²",
+          "vendido": false,
+          "valor": 1095263,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 2 suítes e 4 quartos",
+          "metragem": "106 a 184 m²",
+          "vendido": false,
+          "valor": 983755,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "126 a 199 m²",
+          "vendido": false,
+          "valor": 1479265,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#we-barra-living"
+    },
+    {
+      "slug": "ox-park",
+      "nome": "OX",
+      "assinatura": "Park Design by EDSA",
+      "incorporadora": "RJZ Cyrela e J. Safra Properties",
+      "bairro": "Barra da Tijuca · Park Design by EDSA",
+      "endereco": "Via 4 do PAA 8997, 1.500 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Fevereiro de 2028",
+      "precoAPartirDe": 2943430,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "3 quartos",
+          "metragem": "132 a 133 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        },
+        {
+          "tipologia": "4 quartos",
+          "metragem": "172 m²",
+          "vendido": false,
+          "valor": 3186151,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 3 e 4 quartos",
+          "metragem": "228 a 288 m²",
+          "vendido": false,
+          "valor": 2943430,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex 4 suítes",
+          "metragem": "311 m²",
+          "vendido": false,
+          "valor": 5350857,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#ox-park"
+    },
+    {
+      "slug": "coupe-tower",
+      "nome": "Coupé Tower",
+      "assinatura": "Barra da Tijuca",
+      "incorporadora": "RJZ Cyrela",
+      "bairro": "Barra da Tijuca · Praia da Barra",
+      "endereco": "Av. Antônio Evaristo de Moraes – Barra da Tijuca, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Janeiro de 2029",
+      "precoAPartirDe": 2314381,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos / 2 suítes",
+          "metragem": "84 a 88 m²",
+          "vendido": false,
+          "valor": 2314381,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos e 3 suítes",
+          "metragem": "128 a 146 m²",
+          "vendido": false,
+          "valor": 3321273,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 quartos / 4 suítes",
+          "metragem": "225 a 246 m²",
+          "vendido": false,
+          "valor": 8165194,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear",
+          "metragem": "186 m²",
+          "vendido": false,
+          "valor": 5498824,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#coupe-tower"
+    },
+    {
+      "slug": "orygem",
+      "nome": "Orygem",
+      "assinatura": "Acqua Home",
+      "incorporadora": "RJZ Cyrela",
+      "bairro": "Barra da Tijuca · Av. Cândido Portinari",
+      "endereco": "Av. Cândido Portinari, 170 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 1889652,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "3 quartos",
+          "metragem": "124 a 126 m²",
+          "vendido": false,
+          "valor": 1889652,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 quartos",
+          "metragem": "188 a 191 m²",
+          "vendido": false,
+          "valor": 2905295,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura",
+          "metragem": "184 a 378 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#orygem"
+    },
+    {
+      "slug": "majestic",
+      "nome": "Majestic",
+      "assinatura": "Cidade Jardim",
+      "incorporadora": "Carvalho Hosken e RJZ Cyrela",
+      "bairro": "Barra Olímpica · Cidade Jardim",
+      "endereco": "Cidade Jardim, Av. Embaixador Abelardo Bueno – Barra Olímpica, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Ed. Topázio: julho de 2027",
+      "precoAPartirDe": 1541218,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "4 suítes",
+          "metragem": "143 a 146 m²",
+          "vendido": false,
+          "valor": 1541218,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura com piscina",
+          "metragem": "294 a 343 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#majestic"
+    },
+    {
+      "slug": "living-parque-jardim-lirio",
+      "nome": "Living Parque Jardim",
+      "assinatura": "Jasmim, Orquídea e Lírio",
+      "incorporadora": "Living (Grupo Cyrela)",
+      "bairro": "Barra Olímpica · ao lado do Cidade Jardim",
+      "endereco": "Barra Olímpica, ao lado do Cidade Jardim – Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 336982,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "41 a 43 m²",
+          "vendido": false,
+          "valor": 336982,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "2 quartos com suíte",
+          "metragem": "45 m²",
+          "vendido": false,
+          "valor": 452699,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 2 quartos",
+          "metragem": "64 a 86 m²",
+          "vendido": false,
+          "valor": 405865,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#living-parque-jardim-lirio"
+    },
+    {
+      "slug": "living-vista-parque",
+      "nome": "Living Vista Parque",
+      "assinatura": "Barra Olímpica",
+      "incorporadora": "Living (Grupo Cyrela)",
+      "bairro": "Barra Olímpica · Parque Olímpico",
+      "endereco": "Barra Olímpica, próximo ao Parque Olímpico – Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Janeiro de 2027",
+      "precoAPartirDe": 332737,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos (com ou sem suíte)",
+          "metragem": "37 a 44 m²",
+          "vendido": false,
+          "valor": 332737,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos com suíte",
+          "metragem": "56 m²",
+          "vendido": false,
+          "valor": 489630,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 2 e 3 quartos",
+          "metragem": "59 a 85 m²",
+          "vendido": false,
+          "valor": 505102,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#living-vista-parque"
+    },
+    {
+      "slug": "on-resort",
+      "nome": "ON Resort",
+      "assinatura": "Cidade Jardim",
+      "incorporadora": "RJZ Cyrela e Leblon Realty",
+      "bairro": "Barra Olímpica · Cidade Jardim",
+      "endereco": "Av. Vice-Presidente José Alencar, 1.305 – Barra Olímpica, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Dezembro de 2029",
+      "precoAPartirDe": 397604,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "33 a 34 m²",
+          "vendido": false,
+          "valor": 397604,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "1 quarto",
+          "metragem": "39 a 41 m²",
+          "vendido": false,
+          "valor": 490428,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "2 quartos",
+          "metragem": "59 a 61 m²",
+          "vendido": false,
+          "valor": 695008,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden studio, 1 e 2 quartos",
+          "metragem": "52 a 93 m²",
+          "vendido": false,
+          "valor": 542536,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#on-resort"
+    },
+    {
+      "slug": "latitud",
+      "nome": "Latitud",
+      "assinatura": "Riserva Golf",
+      "incorporadora": "RJZ Cyrela",
+      "bairro": "Barra da Tijuca · Av. Rosauro Estellita",
+      "endereco": "Av. Rosauro Estellita, 155 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 1905876,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "3 quartos",
+          "metragem": "121 a 124 m²",
+          "vendido": false,
+          "valor": 1905876,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 quartos",
+          "metragem": "185 a 188 m²",
+          "vendido": false,
+          "valor": 2821275,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear",
+          "metragem": "180 a 372 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#latitud"
+    },
+    {
+      "slug": "wave-by-yoo",
+      "nome": "Wave",
+      "assinatura": "by Yoo",
+      "incorporadora": "RJZ Cyrela",
+      "bairro": "Barra da Tijuca · Praia da Barra",
+      "endereco": "Barra da Tijuca, com vista para a Praia da Barra – Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 4451482,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "76 a 98 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        },
+        {
+          "tipologia": "3 quartos / 3 suítes",
+          "metragem": "98 a 151 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        },
+        {
+          "tipologia": "4 suítes",
+          "metragem": "165 a 200 m²",
+          "vendido": false,
+          "valor": 4959281,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 3 e 4 suítes",
+          "metragem": "228 a 243 m²",
+          "vendido": false,
+          "valor": 4451482,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear",
+          "metragem": "157 a 244 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#wave-by-yoo"
+    },
+    {
+      "slug": "concept",
+      "nome": "Concept",
+      "assinatura": "by RJZ Cyrela",
+      "incorporadora": "RJZ Cyrela",
+      "bairro": "Barra da Tijuca · Av. Rosauro Estellita",
+      "endereco": "Av. Rosauro Estellita, 35 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 2483637,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "3 suítes",
+          "metragem": "152 a 156 m²",
+          "vendido": false,
+          "valor": 2483637,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 quartos / 4 suítes",
+          "metragem": "185 a 206 m²",
+          "vendido": false,
+          "valor": 2973116,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear",
+          "metragem": "259 a 414 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#concept"
+    },
+    {
+      "slug": "woods",
+      "nome": "Woods",
+      "assinatura": "Park Design by EDSA",
+      "incorporadora": "RJZ Cyrela e J. Safra Properties",
+      "bairro": "Barra da Tijuca · Park Design by EDSA",
+      "endereco": "Barra da Tijuca, no complexo Park Design by EDSA (vizinho ao OX) – Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Abril de 2028",
+      "precoAPartirDe": 1856797,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "3 quartos",
+          "metragem": "101 a 118 m²",
+          "vendido": false,
+          "valor": 1856797,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 quartos",
+          "metragem": "116 m²",
+          "vendido": false,
+          "valor": 2160589,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 3 e 4 quartos",
+          "metragem": "208 a 244 m²",
+          "vendido": false,
+          "valor": 2382027,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex e linear",
+          "metragem": "202 a 234 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#woods"
+    },
+    {
+      "slug": "endless",
+      "nome": "Endless",
+      "assinatura": "Península",
+      "incorporadora": "RJZ Cyrela",
+      "bairro": "Barra da Tijuca · Península",
+      "endereco": "Rua Tamarindos da Península, 55 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Fevereiro de 2029 (Ed. Lagoa: agosto de 2029)",
+      "precoAPartirDe": 1239671,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "70 a 74 m²",
+          "vendido": false,
+          "valor": 1239671,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "91 a 92 m²",
+          "vendido": false,
+          "valor": 1405678,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 quartos",
+          "metragem": "118 a 132 m²",
+          "vendido": false,
+          "valor": 1864879,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 4 quartos",
+          "metragem": "201 a 237 m²",
+          "vendido": false,
+          "valor": 2326730,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura 3 e 4 suítes",
+          "metragem": "149 a 254 m²",
+          "vendido": false,
+          "valor": 2325870,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#endless"
+    },
+    {
+      "slug": "rjz-cyrela-like",
+      "nome": "RJZ Cyrela Like",
+      "assinatura": "Residencial Club",
+      "incorporadora": "RJZ Cyrela",
+      "bairro": "Barra Olímpica · Estrada Cel. Pedro Corrêa",
+      "endereco": "Estrada Cel. Pedro Corrêa, 140 – Barra Olímpica, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Ed. Life: abril de 2027",
+      "precoAPartirDe": 604465,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "64 m²",
+          "vendido": false,
+          "valor": 604465,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "77 m²",
+          "vendido": false,
+          "valor": 731430,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 2 e 3 quartos",
+          "metragem": "96 a 122 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        },
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "162 a 168 m²",
+          "vendido": false,
+          "valor": 1256453,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#rjz-cyrela-like"
+    },
+    {
+      "slug": "pura",
+      "nome": "Pura",
+      "assinatura": "Ilha Pura",
+      "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+      "bairro": "Barra Olímpica · Ilha Pura",
+      "endereco": "Rua Escritor Rodrigo Melo Franco, 830 – Ilha Pura, Barra da Tijuca, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Junho de 2027",
+      "precoAPartirDe": 1199000,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "3 quartos",
+          "metragem": "118 a 127 m²",
+          "vendido": false,
+          "valor": 1199000,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 quartos com 2 suítes",
+          "metragem": "124 a 126 m²",
+          "vendido": false,
+          "valor": 1259000,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "250 a 264 m²",
+          "vendido": false,
+          "valor": 2349472,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#pura"
+    },
+    {
+      "slug": "oro",
+      "nome": "ORO",
+      "assinatura": "Ilha Pura by Ornare",
+      "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+      "bairro": "Barra Olímpica · Ilha Pura",
+      "endereco": "Rua Escritor Rodrigo Melo Franco, 1020 – Ilha Pura, Barra Olímpica, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Fase I: março de 2027 · Fase II (Alianza): julho de 2027",
+      "precoAPartirDe": 1723156,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "3 suítes",
+          "metragem": "171 m²",
+          "vendido": false,
+          "valor": 1723156,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 suítes",
+          "metragem": "178 a 227 m²",
+          "vendido": false,
+          "valor": 1784900,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "351 a 461 m²",
+          "vendido": false,
+          "valor": 3628294,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#oro"
+    },
+    {
+      "slug": "elos",
+      "nome": "Elos",
+      "assinatura": "Ilha Pura",
+      "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+      "bairro": "Barra Olímpica · Ilha Pura",
+      "endereco": "Rua Escritor Rodrigo Melo Franco, 580 – Ilha Pura, Barra Olímpica, Rio de Janeiro – CEP 22783-124",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 938668,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "86 m²",
+          "vendido": false,
+          "valor": 938668,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "110 a 125 m²",
+          "vendido": false,
+          "valor": 1172477,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 quartos",
+          "metragem": "123 a 125 m²",
+          "vendido": false,
+          "valor": 1224107,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "158 a 257 m²",
+          "vendido": false,
+          "valor": 1480714,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#elos"
+    },
+    {
+      "slug": "saint-michel",
+      "nome": "Saint Michel",
+      "assinatura": "Ilha Pura",
+      "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+      "bairro": "Barra Olímpica · Ilha Pura",
+      "endereco": "Rua Escritor Rodrigo Melo Franco, 160 – Ilha Pura, Barra Olímpica, Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 1219542,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "3 quartos",
+          "metragem": "134 a 142 m²",
+          "vendido": false,
+          "valor": 1219542,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 quartos",
+          "metragem": "160 m²",
+          "vendido": false,
+          "valor": 1574482,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura",
+          "metragem": "281 m²",
+          "vendido": false,
+          "valor": 2242046,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#saint-michel"
+    },
+    {
+      "slug": "millenio",
+      "nome": "Millenio",
+      "assinatura": "Ilha Pura",
+      "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+      "bairro": "Barra Olímpica · Ilha Pura",
+      "endereco": "Av. Abraham Medina, 355 – Ilha Pura, Barra Olímpica, Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 784292,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 suítes (double suíte)",
+          "metragem": "79 a 83 m²",
+          "vendido": false,
+          "valor": 784292,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#millenio"
+    },
+    {
+      "slug": "viure",
+      "nome": "Viure",
+      "assinatura": "Ilha Pura",
+      "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+      "bairro": "Barra Olímpica · Ilha Pura",
+      "endereco": "Rua Escritor Rodrigo Melo Franco, 400 – Ilha Pura, Barra Olímpica, Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 890000,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "85 m²",
+          "vendido": false,
+          "valor": 890000,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "110 a 115 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        },
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "157 a 250 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#viure"
+    },
+    {
+      "slug": "astra",
+      "nome": "Astra",
+      "assinatura": "Ilha Pura",
+      "incorporadora": "Ilha Pura Empreendimento Imobiliário",
+      "bairro": "Barra Olímpica · Ilha Pura",
+      "endereco": "Av. Abraham Medina, 655 – Ilha Pura, Barra Olímpica, Rio de Janeiro – CEP 22783-123",
+      "status": "Em obras",
+      "entrega": "Fase 1 (Selene e Luna): fevereiro de 2027 · Fase 2 (Gaia): abril de 2027",
+      "precoAPartirDe": 854215,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "87 a 94 m²",
+          "vendido": false,
+          "valor": 872439,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Double suítes",
+          "metragem": "87 a 94 m²",
+          "vendido": false,
+          "valor": 854215,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#astra"
+    },
+    {
+      "slug": "cyano",
+      "nome": "Cyano",
+      "assinatura": "Exclusive Residences",
+      "incorporadora": "Gafisa e Calçada",
+      "bairro": "Barra da Tijuca · Praia da Barra (Av. Lúcio Costa)",
+      "endereco": "Av. Lúcio Costa, 4.260 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 10500000,
+      "unidadesDisponiveis": 10,
+      "tipologias": [
+        {
+          "tipologia": "4 suítes (Ed. Sabbia e Cielo)",
+          "metragem": "286 a 381 m²",
+          "vendido": false,
+          "valor": 10500000,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "6 suítes (Ed. Mare)",
+          "metragem": "871 m²",
+          "vendido": false,
+          "valor": 42000000,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear",
+          "metragem": "601 a 889 m²",
+          "vendido": false,
+          "valor": 26500000,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#cyano"
+    },
+    {
+      "slug": "gaea",
+      "nome": "Gaea",
+      "assinatura": "Home Resort",
+      "incorporadora": "Tegra",
+      "bairro": "Barra da Tijuca · Entre a praia e a Av. das Américas",
+      "endereco": "Av. Evandro Lins e Silva, 335 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Agosto de 2027",
+      "precoAPartirDe": 2544600,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "3 suítes",
+          "metragem": "123 a 126 m²",
+          "vendido": false,
+          "valor": 2544600,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 suítes",
+          "metragem": "170 a 171 m²",
+          "vendido": false,
+          "valor": 3517880,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 3 suítes",
+          "metragem": "226 a 267 m²",
+          "vendido": false,
+          "valor": 3943320,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 4 suítes",
+          "metragem": "275 a 321 m²",
+          "vendido": false,
+          "valor": 4713010,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear 4 suítes",
+          "metragem": "279 a 281 m²",
+          "vendido": false,
+          "valor": 5337140,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#gaea"
+    },
+    {
+      "slug": "claris",
+      "nome": "Claris",
+      "assinatura": "Casa & Clube",
+      "incorporadora": "Tegra e Carvalho Hosken",
+      "bairro": "Barra da Tijuca · Parque das Rosas",
+      "endereco": "Av. Prefeito Dulcídio Cardoso, 2.900 – Parque das Rosas, Barra da Tijuca, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Março de 2027",
+      "precoAPartirDe": 4975460,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "Casa de 3 suítes",
+          "metragem": "324 a 435 m²",
+          "vendido": false,
+          "valor": 4975460,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Casa de 4 suítes",
+          "metragem": "365 a 580 m²",
+          "vendido": false,
+          "valor": 5666150,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#claris"
+    },
+    {
+      "slug": "gran-thai",
+      "nome": "Gran Thai",
+      "assinatura": "Leisure Residence",
+      "incorporadora": "Tegra e Carvalho Hosken",
+      "bairro": "Barra da Tijuca · Península",
+      "endereco": "Av. Flamboyants da Península, 600 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Outubro de 2028",
+      "precoAPartirDe": 2159730,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "3 suítes",
+          "metragem": "125 a 151 m²",
+          "vendido": false,
+          "valor": 2159730,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 suítes",
+          "metragem": "174 a 211 m²",
+          "vendido": false,
+          "valor": 3133900,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Upgarden 3 suítes",
+          "metragem": "162 a 227 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        },
+        {
+          "tipologia": "Upgarden 4 suítes",
+          "metragem": "223 m²",
+          "vendido": false,
+          "valor": 3250170,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear",
+          "metragem": "321 m²",
+          "vendido": false,
+          "valor": 6487950,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "303 a 310 m²",
+          "vendido": false,
+          "valor": 4805370,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#gran-thai"
+    },
+    {
+      "slug": "singular",
+      "nome": "Singular",
+      "assinatura": "Private Residence",
+      "incorporadora": "Tegra e Carvalho Hosken",
+      "bairro": "Barra da Tijuca · Península",
+      "endereco": "Av. das Acácias da Península, 540 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Outubro de 2028",
+      "precoAPartirDe": 3630960,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "4 suítes",
+          "metragem": "221 a 229 m²",
+          "vendido": false,
+          "valor": 3630960,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear",
+          "metragem": "452 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#singular"
+    },
+    {
+      "slug": "riio",
+      "nome": "Riio",
+      "assinatura": "by Piero Lissoni",
+      "incorporadora": "Tegra",
+      "bairro": "Barra da Tijuca · Praia da Barra (Av. Lúcio Costa)",
+      "endereco": "Av. Lúcio Costa, 4.900 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Outubro de 2029",
+      "precoAPartirDe": 7800000,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "4 suítes · Ed. Acqua e Luce",
+          "metragem": "262 m² · 3 vagas",
+          "vendido": false,
+          "valor": 7800000,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 suítes · Ed. Acqua e Alba",
+          "metragem": "305 m² · 4 vagas",
+          "vendido": false,
+          "valor": 11300000,
+          "valorTipo": "valor médio"
+        },
+        {
+          "tipologia": "4 suítes · Ed. Freschezza, Acqua e Alba",
+          "metragem": "319 m² · 4 vagas",
+          "vendido": false,
+          "valor": 13000000,
+          "valorTipo": "valor médio"
+        },
+        {
+          "tipologia": "4 suítes · Ed. Brezza, Aria e Orlo",
+          "metragem": "411 m² · 4 vagas",
+          "vendido": false,
+          "valor": 15900000,
+          "valorTipo": "valor médio"
+        },
+        {
+          "tipologia": "5 suítes · Ed. Sole e Mare",
+          "metragem": "507 m² · 5 vagas",
+          "vendido": false,
+          "valor": 27800000,
+          "valorTipo": "valor médio"
+        },
+        {
+          "tipologia": "Penthouse 5 suítes · Ed. Luce",
+          "metragem": "524 m² · 5 vagas",
+          "vendido": false,
+          "valor": 17500000,
+          "valorTipo": "valor"
+        },
+        {
+          "tipologia": "Penthouse 5 suítes · Ed. Alba",
+          "metragem": "635 m² · 5 vagas",
+          "vendido": false,
+          "valor": 25000000,
+          "valorTipo": "valor médio"
+        },
+        {
+          "tipologia": "Penthouse 5 suítes · Ed. Freschezza",
+          "metragem": "660 m² · 5 vagas",
+          "vendido": false,
+          "valor": 27000000,
+          "valorTipo": "valor"
+        },
+        {
+          "tipologia": "Penthouse 5 suítes · Ed. Brezza, Aria e Orlo",
+          "metragem": "830 m² · 5 vagas",
+          "vendido": false,
+          "valor": 32000000,
+          "valorTipo": "valor médio"
+        },
+        {
+          "tipologia": "Penthouse 6 suítes · Ed. Sole ou Mare",
+          "metragem": "1.042 m² · 6 vagas",
+          "vendido": false,
+          "valor": 59800000,
+          "valorTipo": "valor"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#riio"
+    },
+    {
+      "slug": "kronos",
+      "nome": "Kronos",
+      "assinatura": "by Tegra",
+      "incorporadora": "Tegra e Ager",
+      "bairro": "Barra da Tijuca · Bosque Marapendi",
+      "endereco": "Av. Afonso Arinos de Melo Franco, 425 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Dezembro de 2029",
+      "precoAPartirDe": 1489460,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos (1 suíte)",
+          "metragem": "77 a 81 m²",
+          "vendido": false,
+          "valor": 1489460,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 suítes",
+          "metragem": "120 m²",
+          "vendido": false,
+          "valor": 2207360,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 suítes",
+          "metragem": "147 m²",
+          "vendido": false,
+          "valor": 2659970,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Upgarden 2 quartos",
+          "metragem": "91 a 107 m²",
+          "vendido": false,
+          "valor": 1656520,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Upgarden 3 suítes",
+          "metragem": "132 m²",
+          "vendido": false,
+          "valor": 2327840,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Upgarden 4 suítes",
+          "metragem": "167 m²",
+          "vendido": false,
+          "valor": 2806780,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex 4 suítes",
+          "metragem": "247 a 301 m²",
+          "vendido": false,
+          "valor": 4773140,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear 4 suítes",
+          "metragem": "174 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#kronos"
+    },
+    {
+      "slug": "oceana",
+      "nome": "Oceana Golf",
+      "assinatura": "Absolute Design",
+      "incorporadora": "Patrimar",
+      "bairro": "Barra da Tijuca · Av. Ermanno Dallari",
+      "endereco": "Av. Ermanno Dallari – Barra da Tijuca, Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 5033557,
+      "unidadesDisponiveis": 15,
+      "tipologias": [
+        {
+          "tipologia": "4 suítes (Oceana 1.000 e 6.000)",
+          "metragem": "194 m²",
+          "vendido": false,
+          "valor": 5033557,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 suítes (Oceana 2.000 e 5.000)",
+          "metragem": "232 m²",
+          "vendido": false,
+          "valor": 5159786,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 suítes (Oceana 3.000 e 4.000)",
+          "metragem": "268 m²",
+          "vendido": false,
+          "valor": 6320316,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear 4 suítes",
+          "metragem": "396 a 547 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#oceana"
+    },
+    {
+      "slug": "atlantico",
+      "nome": "Atlântico Golf",
+      "assinatura": "Absolute Design",
+      "incorporadora": "Patrimar",
+      "bairro": "Barra da Tijuca · Av. Ermanno Dallari",
+      "endereco": "Av. Ermanno Dallari – Barra da Tijuca, Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 2765390,
+      "unidadesDisponiveis": 24,
+      "tipologias": [
+        {
+          "tipologia": "2 e 3 suítes (Atlântico 1.000)",
+          "metragem": "120 a 154 m²",
+          "vendido": false,
+          "valor": 2765390,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 suítes (Atlântico 2.000)",
+          "metragem": "176 a 185 m²",
+          "vendido": false,
+          "valor": 4259836,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 suítes (Atlântico 3.000)",
+          "metragem": "197 a 220 m²",
+          "vendido": false,
+          "valor": 4839642,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear 4 suítes",
+          "metragem": "290 a 377 m²",
+          "vendido": false,
+          "valor": 9544397,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#atlantico"
+    },
+    {
+      "slug": "grand-quartier",
+      "nome": "Grand Quartier",
+      "assinatura": "Rio2",
+      "incorporadora": "Patrimar e Carvalho Hosken",
+      "bairro": "Barra Olímpica · Rio2",
+      "endereco": "Rua Franz Weissman, 660 – Rio2, Barra Olímpica, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Maio de 2027 e julho de 2028",
+      "precoAPartirDe": 843099,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "66 a 70 m²",
+          "vendido": false,
+          "valor": 843099,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "2 suítes",
+          "metragem": "73 a 75 m²",
+          "vendido": false,
+          "valor": 955830,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "94 m²",
+          "vendido": false,
+          "valor": 1364719,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 suítes",
+          "metragem": "88 a 99 m²",
+          "vendido": false,
+          "valor": 1135201,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "4 suítes",
+          "metragem": "131 a 145 m²",
+          "vendido": false,
+          "valor": 1697390,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear 3 suítes",
+          "metragem": "170 a 237 m²",
+          "vendido": false,
+          "valor": 2180095,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura linear 4 suítes",
+          "metragem": "135 a 293 m²",
+          "vendido": false,
+          "valor": 2116231,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#grand-quartier"
+    },
+    {
+      "slug": "icon",
+      "nome": "Icon Golf",
+      "assinatura": "Residence",
+      "incorporadora": "Patrimar",
+      "bairro": "Barra da Tijuca · Av. Ermanno Dallari",
+      "endereco": "Av. Ermanno Dallari, 98 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Novembro de 2027",
+      "precoAPartirDe": 1868188,
+      "unidadesDisponiveis": 17,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "78 a 79 m²",
+          "vendido": false,
+          "valor": 1868188,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 suítes",
+          "metragem": "122 a 128 m²",
+          "vendido": false,
+          "valor": 2531973,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden house com piscina",
+          "metragem": "143 a 194 m²",
+          "vendido": false,
+          "valor": 2720906,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura com piscina",
+          "metragem": "184 m²",
+          "vendido": false,
+          "valor": 5953858,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#icon"
+    },
+    {
+      "slug": "epic",
+      "nome": "Epic Golf",
+      "assinatura": "Residence",
+      "incorporadora": "Patrimar",
+      "bairro": "Barra da Tijuca · Av. Ermanno Dallari",
+      "endereco": "Av. Ermanno Dallari, 200 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Março de 2029",
+      "precoAPartirDe": 1682264,
+      "unidadesDisponiveis": null,
+      "tipologias": [
+        {
+          "tipologia": "2 suítes",
+          "metragem": "76 a 79 m²",
+          "vendido": false,
+          "valor": 1682264,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "2 suítes com terraço",
+          "metragem": "80 a 86 m²",
+          "vendido": false,
+          "valor": 1703087,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 suítes",
+          "metragem": "115 a 116 m²",
+          "vendido": false,
+          "valor": 2455683,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden house 2 suítes",
+          "metragem": "102 a 109 m²",
+          "vendido": false,
+          "valor": 1938275,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden house 3 suítes",
+          "metragem": "até 162 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        },
+        {
+          "tipologia": "Cobertura linear 3 suítes",
+          "metragem": "163 m²",
+          "vendido": false,
+          "valor": 4553309,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex 3 suítes",
+          "metragem": "até 208 m²",
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#epic"
+    },
+    {
+      "slug": "arte-wood",
+      "nome": "Arte Wood",
+      "assinatura": "Cidade Arte",
+      "incorporadora": "Calper",
+      "bairro": "Barra Olímpica · Cidade Arte",
+      "endereco": "Avenida Antônio Gallotti, 920 – Cidade Arte, Barra Olímpica, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Fevereiro de 2030",
+      "precoAPartirDe": 331376,
+      "unidadesDisponiveis": 102,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "30 m²",
+          "vendido": false,
+          "valor": 331376,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Double suítes",
+          "metragem": "36 m²",
+          "vendido": false,
+          "valor": 457783,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "2 quartos",
+          "metragem": "54 m²",
+          "vendido": false,
+          "valor": 481748,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "64 m²",
+          "vendido": false,
+          "valor": 665308,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Up garden studio",
+          "metragem": "54 a 64 m²",
+          "vendido": false,
+          "valor": 454611,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Up garden double suítes",
+          "metragem": "107 m²",
+          "vendido": false,
+          "valor": 641995,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Up garden 3 quartos",
+          "metragem": "82 a 166 m²",
+          "vendido": false,
+          "valor": 701785,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex studio",
+          "metragem": "58 a 67 m²",
+          "vendido": false,
+          "valor": 525107,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex 2 quartos",
+          "metragem": "102 a 104 m²",
+          "vendido": false,
+          "valor": 831390,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex 3 quartos",
+          "metragem": "123 m²",
+          "vendido": false,
+          "valor": 1090205,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Townhouse studio",
+          "metragem": "59 a 61 m²",
+          "vendido": false,
+          "valor": 519282,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Lojas",
+          "metragem": "40 a 96 m²",
+          "vendido": false,
+          "valor": 514509,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#arte-wood"
+    },
+    {
+      "slug": "arte-wave",
+      "nome": "Arte Wave",
+      "assinatura": "Surf Residences",
+      "incorporadora": "Calper",
+      "bairro": "Barra Olímpica · Cidade Arte",
+      "endereco": "Avenida 8, 215 – Cidade Arte, Barra Olímpica, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Julho de 2029",
+      "precoAPartirDe": 326835,
+      "unidadesDisponiveis": 32,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "34 a 39 m²",
+          "vendido": false,
+          "valor": 326835,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Double suítes",
+          "metragem": "41 m²",
+          "vendido": false,
+          "valor": 415930,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Townhouse 1 quarto",
+          "metragem": "63 m²",
+          "vendido": false,
+          "valor": 755002,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex 1 quarto",
+          "metragem": "67 a 83 m²",
+          "vendido": false,
+          "valor": 557988,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Lojas",
+          "metragem": "34 a 58 m²",
+          "vendido": false,
+          "valor": 417350,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#arte-wave"
+    },
+    {
+      "slug": "arte-design",
+      "nome": "Arte Design",
+      "assinatura": "Residencial",
+      "incorporadora": "Calper",
+      "bairro": "Barra Olímpica · Cidade Arte",
+      "endereco": "Avenida 8, 115 – Cidade Arte, Barra Olímpica, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Dezembro de 2028",
+      "precoAPartirDe": 385245,
+      "unidadesDisponiveis": 40,
+      "tipologias": [
+        {
+          "tipologia": "Studio",
+          "metragem": "34 a 39 m²",
+          "vendido": false,
+          "valor": 385245,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Double suítes",
+          "metragem": "41 a 50 m²",
+          "vendido": false,
+          "valor": 455510,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Townhouses",
+          "metragem": "74 a 135 m²",
+          "vendido": false,
+          "valor": 666676,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Up garden double suítes",
+          "metragem": "61 a 82 m²",
+          "vendido": false,
+          "valor": 572160,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Up garden",
+          "metragem": "47 m²",
+          "vendido": false,
+          "valor": 466790,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex",
+          "metragem": "68 m²",
+          "vendido": false,
+          "valor": 583725,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Lojas",
+          "metragem": "80 m²",
+          "vendido": false,
+          "valor": 930740,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#arte-design"
+    },
+    {
+      "slug": "murano",
+      "nome": "Murano",
+      "assinatura": "Residencial",
+      "incorporadora": "Calper",
+      "bairro": "Barra Olímpica · Parque Frans Krajcberg",
+      "endereco": "Av. Salvador Allende – Barra Olímpica, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Julho de 2027",
+      "precoAPartirDe": 429760,
+      "unidadesDisponiveis": 14,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos com suíte",
+          "metragem": "54 a 56 m²",
+          "vendido": false,
+          "valor": 429760,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos com suíte",
+          "metragem": "61 a 119 m²",
+          "vendido": false,
+          "valor": 471725,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#murano"
+    },
+    {
+      "slug": "etehe",
+      "nome": "Etehe",
+      "assinatura": "Residencial",
+      "incorporadora": "Calper",
+      "bairro": "Barra Olímpica",
+      "endereco": "Via Projetada 5 do PA 12.604 – Barra Olímpica, Rio de Janeiro",
+      "status": "Não informado",
+      "entrega": "",
+      "precoAPartirDe": 659450,
+      "unidadesDisponiveis": 1,
+      "tipologias": [
+        {
+          "tipologia": "3 quartos com suíte",
+          "metragem": "65 m²",
+          "vendido": false,
+          "valor": 659450,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#etehe"
+    },
+    {
+      "slug": "arte-botanica",
+      "nome": "Arte Botânica",
+      "assinatura": "Cidade Arte",
+      "incorporadora": "Calper",
+      "bairro": "Barra Olímpica · Cidade Arte",
+      "endereco": "Avenida Antônio Gallotti, 2.4 SE – Cidade Arte, Barra Olímpica, Rio de Janeiro",
+      "status": "Em obras",
+      "entrega": "Maio de 2028",
+      "precoAPartirDe": 514920,
+      "unidadesDisponiveis": 30,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos com suíte",
+          "metragem": "60 a 61 m²",
+          "vendido": false,
+          "valor": 514920,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos com suíte",
+          "metragem": "74 m²",
+          "vendido": false,
+          "valor": 717260,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Townhouse 2 quartos",
+          "metragem": "103 a 122 m²",
+          "vendido": false,
+          "valor": 904953,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Townhouse 2 quartos com subsolo",
+          "metragem": "163 m²",
+          "vendido": false,
+          "valor": 1508770,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Townhouse 4 quartos com jirau",
+          "metragem": "126 a 144 m²",
+          "vendido": false,
+          "valor": 998296,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex 2 quartos",
+          "metragem": "120 m²",
+          "vendido": false,
+          "valor": 1207660,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex 3 quartos",
+          "metragem": "145 m²",
+          "vendido": false,
+          "valor": 1396790,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Lojas",
+          "metragem": "76 a 98 m²",
+          "vendido": false,
+          "valor": 870704,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#arte-botanica"
+    }
+  ]
+}
