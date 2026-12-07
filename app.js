@@ -201,7 +201,7 @@
   }
 
   function renderHome() {
-    document.title = "Imóveis na Barra";
+    document.title = "Lançamentos na Barra da Tijuca · JBI Imóveis";
     const qtd = (n) => n ? n + (n > 1 ? " opções" : " opção") : "sem opções";
     const baseT = filtrar("tipos"), baseF = filtrar("faixas");
     const optsTipo = TIPOS.map((t) => {
