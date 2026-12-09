@@ -11796,5 +11796,417 @@ window.EMPREENDIMENTOS = [
       "Riocentro e Farmasi Arena"
     ],
     "soDisp": true
+  },
+  {
+    "slug": "niemeyer-360",
+    "status": "pronto",
+    "entrega": "Pronto para morar",
+    "nome": "Niemeyer 360",
+    "assinatura": "Residences",
+    "incorporadora": "Capital 1 · Elvas",
+    "bairro": "Barra da Tijuca · Centro da Barra",
+    "endereco": "Avenida das Américas, 1685 – Barra da Tijuca, Rio de Janeiro",
+    "chamada": "Studios de 40 m² com sacada e mobília inclusa no prédio residencial mais alto do Rio, com projeto de Oscar Niemeyer.",
+    "descricao": "Retrofit da torre projetada por Oscar Niemeyer no Centro da Barra, com projeto de Paulo Niemeyer e paisagismo de Fabio Camargo. São 448 unidades: studios de 40 m² com sacada, duplos de 72 m² no 1º andar e coberturas duplex de 80 m². No 37º andar ficam o Lounge Niemeyer e o rooftop com vista de 360° da Barra, das lagoas e das montanhas. Os studios podem ser unidos para formar apartamentos de 80 m².",
+    "cor": "#A7804B",
+    "tema": {
+      "escuro": "#2B2620",
+      "acento": "#C9A46A"
+    },
+    "pitch": {
+      "titulo": "Morar ou investir em um ícone de Niemeyer.",
+      "desejos": [
+        {
+          "t": "Rooftop com vista 360°",
+          "d": "O lounge residencial mais alto do Rio, no 37º andar, com pôr do sol na Pedra da Gávea."
+        },
+        {
+          "t": "Studio com mobília inclusa",
+          "d": "Kit mobília de R$ 50.000 já incluso no preço de tabela."
+        },
+        {
+          "t": "Assinatura Niemeyer",
+          "d": "Projeto de Oscar Niemeyer, retrofit de Paulo Niemeyer e paisagismo de Fabio Camargo."
+        }
+      ],
+      "escassez": "Uma torre única, com studios de 40 m² e poucas coberturas duplex.",
+      "urgencia": "Tabela de dezembro de 2026: studios a partir de R$ 851.000 com o kit mobília incluso.",
+      "fomo": "Não há outro prédio residencial assinado por Niemeyer com essa altura na Barra.",
+      "local": "Na Av. das Américas, 1685, no Centro da Barra: metrô a 3 minutos, BRT a 2 minutos, Barra Shopping a 7 minutos e Village Mall a 6 minutos."
+    },
+    "capa": "img/e/niemeyer-360/capa.webp",
+    "localFoto": "img/e/niemeyer-360/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/niemeyer-360/planta-0.webp",
+        "tipo": "Studio padrão 40 m²"
+      },
+      {
+        "src": "img/e/niemeyer-360/planta-1.webp",
+        "tipo": "Studio closet 40 m²"
+      },
+      {
+        "src": "img/e/niemeyer-360/planta-2.webp",
+        "tipo": "Quarto e sala 40 m²"
+      },
+      {
+        "src": "img/e/niemeyer-360/planta-3.webp",
+        "tipo": "2 quartos compacto"
+      },
+      {
+        "src": "img/e/niemeyer-360/planta-4.webp",
+        "tipo": "Junção de 2 unidades 80 m²"
+      },
+      {
+        "src": "img/e/niemeyer-360/planta-5.webp",
+        "tipo": "Junção de 2 unidades 80 m² (opção)"
+      },
+      {
+        "src": "img/e/niemeyer-360/planta-6.webp",
+        "tipo": "Cobertura duplex 80 m²"
+      },
+      {
+        "src": "img/e/niemeyer-360/planta-7.webp",
+        "tipo": "Masterplan"
+      },
+      {
+        "src": "img/e/niemeyer-360/planta-8.webp",
+        "tipo": "Lounge 37º andar, colunas e rooftop"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/niemeyer-360/00.webp",
+        "legenda": "Fachada do Niemeyer 360",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/niemeyer-360/01.webp",
+        "legenda": "Torre do Niemeyer 360",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/niemeyer-360/02.webp",
+        "legenda": "Boulevard de acesso",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/niemeyer-360/03.webp",
+        "legenda": "Pôr do sol na Pedra da Gávea",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/niemeyer-360/04.webp",
+        "legenda": "Vista da Lagoa e das montanhas",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/niemeyer-360/05.webp",
+        "legenda": "Vistas da Barra",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/niemeyer-360/06.webp",
+        "legenda": "Piscina com raia semiolímpica",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/07.webp",
+        "legenda": "Deck molhado",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/08.webp",
+        "legenda": "Piscina com borda infinita",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/09.webp",
+        "legenda": "Spa",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/10.webp",
+        "legenda": "Parquinho infantil",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/11.webp",
+        "legenda": "Espaço gourmet com forno de pizza",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/12.webp",
+        "legenda": "Quadra de areia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/13.webp",
+        "legenda": "Academia",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/14.webp",
+        "legenda": "Gazebos",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/15.webp",
+        "legenda": "Espaço zen",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/16.webp",
+        "legenda": "Praça do fogo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/17.webp",
+        "legenda": "Lounge Niemeyer no 37º andar",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/18.webp",
+        "legenda": "Lounge residencial",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/19.webp",
+        "legenda": "Lounge com 270 m²",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/20.webp",
+        "legenda": "Rooftop exclusivo",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/21.webp",
+        "legenda": "Rooftop com vista",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/niemeyer-360/22.webp",
+        "legenda": "Studio padrão 40 m²",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/niemeyer-360/23.webp",
+        "legenda": "Studio padrão",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/niemeyer-360/24.webp",
+        "legenda": "Studio closet 40 m²",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/niemeyer-360/25.webp",
+        "legenda": "Studio closet",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/niemeyer-360/26.webp",
+        "legenda": "Quarto e sala 40 m²",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/niemeyer-360/27.webp",
+        "legenda": "Quarto do quarto e sala",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/niemeyer-360/28.webp",
+        "legenda": "Junção de 2 unidades 80 m²",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/niemeyer-360/29.webp",
+        "legenda": "Junção de 2 unidades",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/niemeyer-360/30.webp",
+        "legenda": "Cobertura duplex 80 m²",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/niemeyer-360/31.webp",
+        "legenda": "Suíte da cobertura duplex",
+        "cat": "vista"
+      }
+    ],
+    "destaques": [
+      "Projeto de Oscar Niemeyer",
+      "Rooftop e lounge no 37º andar",
+      "Kit mobília incluso",
+      "Metrô a 3 minutos"
+    ],
+    "unidades": [
+      {
+        "tipo": "studio",
+        "nome": "Studio com sacada (kit mobília incluso)",
+        "area": "40 m²",
+        "preco": 851000
+      }
+    ],
+    "lazer": [
+      "Rooftop 360°",
+      "Lounge Niemeyer no 37º andar",
+      "Piscina com raia semiolímpica",
+      "Deck molhado",
+      "Piscina com borda infinita",
+      "Sauna e spa",
+      "Parquinho infantil",
+      "Espaço gourmet com forno de pizza",
+      "Quadra de areia",
+      "Academia Companhia Athletica",
+      "Gazebos",
+      "Espaço zen",
+      "Praça do fogo",
+      "Coworking",
+      "Lavanderia",
+      "Minimercado",
+      "Salão de beleza",
+      "Sala de influenciador",
+      "Carregador para carro elétrico",
+      "Fechadura digital",
+      "Energia solar"
+    ],
+    "proximidades": [
+      "Metrô Jardim Oceânico (3 min)",
+      "BRT (2 min)",
+      "Barra Shopping (7 min)",
+      "Village Mall (6 min)",
+      "Praia da Barra (20 min)"
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "205",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 892000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "211",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 851000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "306",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 898000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "403",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 857000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "405",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 904000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "407",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 904000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "508",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 910000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "604",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 869000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "606",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 917000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "702",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 875000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "705",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 923000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "711",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 871000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "803",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 881000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "806",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 929000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "813",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 857000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "909",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 935000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1013",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 869000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1103",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 899000
+      }
+    ]
   }
 ];
