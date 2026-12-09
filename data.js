@@ -11807,7 +11807,7 @@ window.EMPREENDIMENTOS = [
     "bairro": "Barra da Tijuca · Centro da Barra",
     "endereco": "Avenida das Américas, 1685 – Barra da Tijuca, Rio de Janeiro",
     "chamada": "Studios de 40 m² com sacada e mobília inclusa no prédio residencial mais alto do Rio, com projeto de Oscar Niemeyer.",
-    "descricao": "Retrofit da torre projetada por Oscar Niemeyer no Centro da Barra, com projeto de Paulo Niemeyer e paisagismo de Fabio Camargo. São 448 unidades: studios de 40 m² com sacada, duplos de 72 m² no 1º andar e coberturas duplex de 80 m². No 37º andar ficam o Lounge Niemeyer e o rooftop com vista de 360° da Barra, das lagoas e das montanhas. Os studios podem ser unidos para formar apartamentos de 80 m².",
+    "descricao": "Retrofit da torre projetada por Oscar Niemeyer no Centro da Barra, com habite-se expedido em janeiro de 2026, com projeto de Paulo Niemeyer e paisagismo de Fabio Camargo. São 448 unidades: studios de 40 m² com sacada, duplos de 72 m² no 1º andar e coberturas duplex de 80 m². No 37º andar ficam o Lounge Niemeyer e o rooftop com vista de 360° da Barra, das lagoas e das montanhas. Os studios podem ser unidos para formar apartamentos de 80 m².",
     "cor": "#A7804B",
     "tema": {
       "escuro": "#2B2620",
@@ -12206,12 +12206,271 @@ window.EMPREENDIMENTOS = [
         "tipologia": "Studio",
         "area": "40 m²",
         "preco": 899000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1109",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 948000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1110",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 948000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1202",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 905000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1210",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 954000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1213",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 880000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1303",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 911000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1311",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 895000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1402",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 917000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1501",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 923000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1503",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 923000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1510",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 973000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1513",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 897000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1602",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 929000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1701",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 934000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1709",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 985000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1713",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 909000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1802",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 940000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1810",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 992000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1812",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 874000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1901",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 946000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1911",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 919000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "1913",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 920000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2010",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 1004000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2012",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 881000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2201",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 964000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2213",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 938000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2312",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 893000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2402",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 976000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2410",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 1029000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2411",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 939000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2413",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 949000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2512",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 900000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2710",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 1048000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2811",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 955000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "2910",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 1061000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "3011",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 963000
+      },
+      {
+        "edificio": "Niemeyer 360",
+        "unidade": "3110",
+        "tipologia": "Studio",
+        "area": "40 m²",
+        "preco": 1073000
       }
     ]
   },
   {
     "slug": "green-view",
-    "status": "lancamento",
+    "status": "obras",
     "entrega": "Setembro de 2028",
     "nome": "Green View",
     "assinatura": "Green Park Barra",
