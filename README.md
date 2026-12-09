@@ -24,6 +24,7 @@ Site na Cloudflare (Workers + D1) com três etapas e um CRM único:
 - Mesma senha do CRM (`ADMIN_PASSWORD`). Contagem própria, sem dados pessoais; robôs ficam de fora.
 - Dados na tabela `acessos` do banco D1 (criada automaticamente na primeira visita).
 - **Imovômetro:** cada simulação grava só os números digitados (entrada, mensal, semestral, FGTS, renda, idade) na tabela `imo_sim`. O relatório fica no CRM unificado, botão "Acessos do site" → aba Imovômetro.
+- **Comparar pagamento (Imovômetro):** nos resultados, o cliente marca até 3 opções em "+ Comparar pagamento" e abre um quadro lado a lado com o fluxo da tabela de cada uma: valor, sinal no ato, parcelas até as chaves (e média por mês), total até as chaves, FGTS, financiamento e parcela estimada. Dá para trocar a unidade de cada coluna; o menor valor de cada linha fica destacado.
 
 **Endereço:** https://apartamentos.lancamentobarra.com.br/acessos
 

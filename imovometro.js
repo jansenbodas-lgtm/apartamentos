@@ -70,13 +70,19 @@
         <div class="imo-tabs" id="imoTabs" role="group" aria-label="Filtrar resultados"></div>
         <div class="imo-res" id="imoRes"></div>
       </div>
+      <div class="imo-cmpbar" id="imoCmpBar" hidden><span id="imoCmpN"></span><button type="button" class="btn" id="imoCmpGo">Comparar</button><button type="button" class="imo-cmp-x" id="imoCmpClr">Limpar</button></div>
+      <div class="imo-cmpov" id="imoCmpOv" hidden role="dialog" aria-modal="true" aria-labelledby="imoCmpT"><div class="imo-cmpbox">
+        <div class="imo-cmph"><h3 id="imoCmpT">Comparar formas de pagamento</h3><button type="button" class="imo-cmp-x" id="imoCmpFecha" aria-label="Fechar">✕</button></div>
+        <div class="imo-cmpwrap" id="imoCmpTab"></div>
+        <p class="imo-note">Valores e fluxos das tabelas de vendas de cada empreendimento. As parcelas até as chaves seguem o fluxo da tabela (mensais, semestrais e únicas); a média por mês é só uma referência. Financiamento estimado pela Tabela Price com os ajustes da simulação, sem seguros e tarifas, sujeito à análise de crédito.</p>
+      </div></div>
       <p class="imo-legal">Valores das tabelas de vendas mais recentes de cada empreendimento (data em cada resultado), sujeitos a alteração e disponibilidade, sem valor de oferta. Onde há condição especial vigente, o valor já considera o desconto. Simulações de financiamento são estimativas e dependem da análise de crédito, da taxa na contratação, de seguros e tarifas.</p>
     </div>
   </section>`;
 
   const $ = (id) => document.getElementById(id);
   const val = (id) => { const v = $(id).value.replace(/\D/g, ""); return v ? +v : 0; };
-  let FG = false, TIPO = "ambos", items = [], tab = "todos", ctxResumo = "";
+  let FG = false, TIPO = "ambos", items = [], tab = "todos", ctxResumo = "", CMP = [], SEL = {}, LAST = { F: 0, fac: 0 };
 
   function areaRange(us) { const a = us.map((u) => u.a); const lo = Math.min(...a), hi = Math.max(...a); return lo === hi ? fa(lo) + " m²" : fa(lo) + " a " + fa(hi) + " m²"; }
   const qLbl = (u) => u.q + (u.p.suites ? (u.q === 1 ? " suíte" : " suítes") : (u.q === 1 ? " quarto" : " quartos"));
@@ -96,6 +102,7 @@
       <div class="tags">${typos(us).map((t) => `<span>${esc(t)}</span>`).join("")}${p.dep ? `<span>Dependência${p.dep === "algumas" ? " em algumas plantas" : ""}</span>` : ""}${p.vagas ? `<span>${p.vagas}+ vagas</span>` : ""}</div>
       ${p.note ? `<p class="imo-note">${esc(p.note)}</p>` : ""}
       <div class="acts">${pg ? `<a class="btn btn-ghost" href="#${pg}">Ver página</a>` : `<span></span>`}<button class="btn btn-wa" type="button" data-imo="${idx}">Quero esta</button></div>
+      <button type="button" class="imo-cmp" data-cmp="${idx}" aria-pressed="${CMP.includes(idx)}"${!CMP.includes(idx) && CMP.length >= 3 ? " disabled" : ""}>${CMP.includes(idx) ? "✓ Na comparação" : "+ Comparar pagamento"}</button>
       <p class="imo-note">Tabela de ${esc(p.tab || "—")}${p.disc ? " · condição especial aplicada" : ""}</p>
     </article>`;
   }
@@ -109,6 +116,7 @@
     const pmt = R * CFG.co / 100;
     const fac = n > 0 ? (1 - Math.pow(1 + i, -n)) / i : 0;
     const PV = pmt * fac;
+    LAST = { F, fac, PV };
     $("power").innerHTML = `<div><span>A sua renda financia</span><b>até ${brl(PV)}</b></div><div><span>Parcela máxima</span><b>${brl(pmt)}</b></div><div><span>Prazo</span><b>${n} meses</b></div>`;
     $("powerNote").textContent = `Tabela Price, taxa de balcão de ${String(CFG.tx).replace(".", ",")}% ao ano + TR e ${CFG.co}% da renda bruta${R ? " de " + brl(R) : ""}. Imóveis prontos: entrada mínima de 20% do valor; financiamento de 90% só com aprovação do banco; FGTS abate a entrada, com no mínimo 7% de recursos próprios. Imóveis na planta: fluxo da tabela de cada empreendimento, com o FGTS abatido do saldo a financiar. Estimativa sem seguros e tarifas, sujeita à análise de crédito.`;
     ctxResumo = `Imovômetro: entrada ${brl(E)}${M ? ", mensal " + brl(M) : ""}${R ? ", renda " + brl(R) : ""}${F ? ", FGTS " + brl(F) : ""}`;
@@ -176,6 +184,7 @@
     registrar({ tipo: TIPO, ent: E, men: M, sem: Sm, fgts: F, renda: R, idade: age, conjuge: val("iRen2") > 0, nRes: items.length, nOk: cabem.length,
       okPronto: cabem.filter((x) => pronto(x.p)).length, okPlanta: cabem.filter((x) => !pronto(x.p)).length,
       top: cabem.filter((x) => TIPO === "ambos" || (TIPO === "pronto") === pronto(x.p)).slice(0, 8).map((x) => x.p.id) });
+    CMP = []; SEL = {}; drawBar();
     tab = TIPO === "ambos" ? "todos" : TIPO; drawTabs(); draw();
     $("imoOut").hidden = false;
     $("imoOut").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
@@ -196,6 +205,58 @@
     const more = box.querySelector(".imo-more"); if (more) more.onclick = () => { shown += 6; draw(); };
   }
 
+  /* comparação de formas de pagamento: até 3 opções, com o fluxo da tabela de cada uma */
+  function drawBar() {
+    $("imoCmpBar").hidden = !CMP.length;
+    $("imoCmpN").textContent = CMP.length + (CMP.length === 1 ? " opção selecionada" : " opções selecionadas") + " (máx. 3)";
+    $("imoCmpGo").disabled = CMP.length < 2;
+  }
+  function fluxo(it, u) {
+    const p = it.p, c = u._c || {}, V = u.pr;
+    const f = p.flow;
+    if (!pronto(p)) {
+      const m = f.m || 0, obra = V * f.o;
+      return { V, lbl: f.lbl, ato: V * f.s, obra, m, media: m && obra ? obra / m : 0, fg: c.fg || 0,
+        fin: f.direto ? 0 : c.fin, pmt: f.direto ? 0 : c.pmt, direto: !!f.direto, chaves: V * f.s + obra };
+    }
+    if (f) { // pronto: fluxo da tabela; FGTS abate o sinal, mantendo 7% de recursos próprios
+      const sinal = V * f.s, fg = Math.max(0, Math.min(LAST.F, sinal - V * 0.07)), ato = sinal - fg, obra = V * f.o, m = obra ? (f.m || 1) : 0, fin = V * f.f;
+      return { V, lbl: f.lbl, ato, obra, m, media: m && obra ? obra / m : 0, fg, fin, pmt: LAST.fac ? fin / LAST.fac : 0, direto: false, chaves: ato + obra };
+    }
+    const cond = u._modo === "90" ? "90% financiado e 10% de entrada, sujeito a aprovação do banco" : Math.round(c.fin / V * 100) + "% financiado e " + Math.round(c.ent / V * 100) + "% de entrada";
+    return { V, lbl: "Imóvel pronto: " + cond, ato: c.prop, obra: 0, m: 0, media: 0, fg: c.fg || 0, fin: c.fin, pmt: c.pmt, direto: false, chaves: c.prop };
+  }
+  const uLbl = (u) => `${u.tw} · ${u.un} · ${u.k === "apto" ? (u.q ? qLbl(u) : "Apartamento") : KIND[u.k] + (u.q && u.k !== "studio" && u.k !== "double" ? " " + u.q + "Q" : "")} · ${fa(u.a)} m² · ${brl(u.pr)}`;
+  const zero = () => 0;
+  const situ = (c) => { const u = c.u, g = (u._c || {}).gap || 0;
+    if (pronto(c.it.p)) return { "80": `<span class="fit ok">Cabe no seu bolso</span>`, "90": `<span class="fit est">Sujeito a aprovação do banco</span>` }[u._modo] || `<span class="fit near">Quase lá: falta ${brl(g)} de entrada</span>`;
+    return g <= 0 ? `<span class="fit ${c.it.p.flow.est ? "est" : "ok"}">Cabe no seu bolso</span>` : `<span class="fit near">Quase lá: faltam ${brl(g)}</span>`; };
+  function drawCmp() {
+    const cols = CMP.map((k) => { const it = items[k]; const u = it.us.find((x) => x.un + "|" + x.tw === SEL[k]) || it.cheap; return { k, it, u, f: fluxo(it, u) }; });
+    const best = (get) => { const v = cols.map((c) => Math.round(get(c))).filter((x) => x > 0); return v.length > 1 && new Set(v).size > 1 ? Math.min(...v) : -1; };
+    const row = (t, get, fmt, low) => { if (fmt !== null && get !== zero && cols.every((c) => !(get(c) > 0)) && !cols.some((c) => c.f.direto && t.startsWith("Financ"))) return ""; const b = low ? best(get) : -1;
+      return `<tr><th scope="row">${t}</th>${cols.map((c) => { const v = get(c); return `<td${b > 0 && Math.round(v) === b ? ' class="best"' : ""}>${fmt(v, c)}</td>`; }).join("")}</tr>`; };
+    const money = (v) => v > 0 ? brl(v) : "—";
+    $("imoCmpTab").innerHTML = `<table class="imo-cmpt"><thead><tr><th></th>${cols.map((c) => `<th scope="col"><b>${esc(c.it.p.n)}</b><small>${ST[c.it.p.st]} · ${esc(c.it.p.ent)}</small></th>`).join("")}</tr></thead><tbody>
+      <tr><th scope="row">Unidade</th>${cols.map((c) => c.it.us.length > 1
+        ? `<td><select data-sel="${c.k}" aria-label="Unidade de ${esc(c.it.p.n)}">${c.it.us.slice().sort((a, b) => a.pr - b.pr).map((u) => `<option value="${esc(u.un + "|" + u.tw)}"${u === c.u ? " selected" : ""}>${esc(uLbl(u))}</option>`).join("")}</select></td>`
+        : `<td>${esc(uLbl(c.u))}</td>`).join("")}</tr>
+      ${row("Valor do imóvel", (c) => c.f.V, money, true)}
+      ${row("Fluxo da tabela", zero, (v, c) => `<span class="flow">${esc(c.f.lbl)}</span>`)}
+      ${row("Na sua simulação", zero, (v, c) => situ(c))}
+      ${row("No ato (sinal ou entrada)", (c) => c.f.ato, money, true)}
+      ${row("Até as chaves", (c) => c.f.obra, (v, c) => v > 0 ? brl(v) + (c.f.m ? `<small>em ${c.f.m} ${c.f.m === 1 ? "mês" : "meses"}</small>` : "") : "—")}
+      ${row("Média por mês até as chaves", (c) => c.f.media, money, true)}
+      ${row("Total pago até as chaves", (c) => c.f.chaves, money, true)}
+      ${row("FGTS usado", (c) => c.f.fg, money)}
+      ${row("Financiamento bancário", (c) => c.f.fin, (v, c) => c.f.direto ? "Sem financiamento (direto com a construtora)" : money(v) + (pronto(c.it.p) && v > (LAST.PV || 0) + 1 ? `<small>Acima do que a renda financia (${brl(LAST.PV || 0)}); a diferença entra na entrada</small>` : ""), true)}
+      ${row("Parcela estimada do financiamento", (c) => c.f.pmt, (v) => v > 0 ? brl(v) + "/mês" : "—", true)}
+      <tr><th scope="row"></th>${cols.map((c) => `<td><button class="btn btn-wa" type="button" data-imo="${c.k}">Quero esta</button></td>`).join("")}</tr>
+    </tbody></table>`;
+  }
+  function abrirCmp() { drawCmp(); $("imoCmpOv").hidden = false; document.body.style.overflow = "hidden"; $("imoCmpFecha").focus(); }
+  function fecharCmp() { $("imoCmpOv").hidden = true; document.body.style.overflow = ""; }
+
   let node = null;
   function build() {
     const t = document.createElement("div"); t.innerHTML = html.trim(); node = t.firstChild;
@@ -207,14 +268,27 @@
     q("#tFg").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; FG = b.dataset.v === "1"; [...b.parentNode.children].forEach((x) => x.setAttribute("aria-pressed", x === b)); q("#fgBox").hidden = !FG; });
     q("#imoTabs").addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; tab = b.dataset.k; shown = 6; drawTabs(); draw(); });
     q("#imoRes").addEventListener("click", (e) => {
+      const c = e.target.closest("[data-cmp]");
+      if (c) { const k = +c.dataset.cmp, i = CMP.indexOf(k); if (i >= 0) CMP.splice(i, 1); else if (CMP.length < 3) CMP.push(k); drawBar(); draw(); return; }
+    });
+    q("#imoCmpGo").addEventListener("click", abrirCmp);
+    q("#imoCmpClr").addEventListener("click", () => { CMP = []; SEL = {}; drawBar(); draw(); });
+    q("#imoCmpFecha").addEventListener("click", fecharCmp);
+    q("#imoCmpOv").addEventListener("click", (e) => { if (e.target.id === "imoCmpOv") fecharCmp(); });
+    q("#imoCmpOv").addEventListener("keydown", (e) => { if (e.key === "Escape") fecharCmp(); });
+    q("#imoCmpOv").addEventListener("change", (e) => { const s = e.target.closest("[data-sel]"); if (s) { SEL[s.dataset.sel] = s.value; drawCmp(); } });
+    const lead = (e) => {
       const b = e.target.closest("[data-imo]"); if (!b || !window.openLead) return;
       const k = +b.dataset.imo;
       if (k < 0) { enviar("/api/acesso", { eventos: [{ t: "imo_contato" }] }); return window.openLead("geral", "", { busca: ctxResumo }); }
-      const it = items[k], u = it.cheap, pg = PAGINA[it.p.id];
+      const it = items[k], u = it.us.find((x) => x.un + "|" + x.tw === SEL[k]) || it.cheap, pg = PAGINA[it.p.id];
       const tipo = (u.k === "apto" ? (u.q ? qLbl(u) : "Apartamento") : KIND[u.k]) + " · " + fa(u.a) + " m²";
       enviar("/api/acesso", { eventos: [{ t: "imo_contato", slug: pg || "" }] });
+      if (!$("imoCmpOv").hidden) fecharCmp();
       window.openLead(pg || "imo", tipo, { nome: it.p.n, slug: pg || "imo-" + it.p.id, busca: `${ctxResumo} · ${u.tw}, unidade ${u.un} (${brl(u.pr)})` });
-    });
+    };
+    q("#imoRes").addEventListener("click", lead);
+    q("#imoCmpOv").addEventListener("click", lead);
     q("#fImo").addEventListener("submit", (e) => { e.preventDefault(); calc(); });
   }
   /* relatório do Imovômetro no CRM: só números da simulação, sem nome, telefone ou e-mail */
