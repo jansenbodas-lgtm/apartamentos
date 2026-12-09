@@ -1,8 +1,8 @@
 {
-  "geradoEm": "2026-12-06",
+  "geradoEm": "2026-12-09",
   "fonte": "data.js do portal apartamentos.lancamentobarra.com.br (tabelas de dezembro de 2026)",
   "observacao": "Valores em reais, 'a partir de', sujeitos a alteração e disponibilidade. valor null = sem preço publicado (tipologia vendida).",
-  "total": 40,
+  "total": 41,
   "empreendimentos": [
     {
       "slug": "in-the-park",
@@ -1807,6 +1807,28 @@
         }
       ],
       "pagina": "https://apartamentos.lancamentobarra.com.br/#arte-botanica"
+    },
+    {
+      "slug": "niemeyer-360",
+      "nome": "Niemeyer 360",
+      "assinatura": "Residences",
+      "incorporadora": "Capital 1 · Elvas",
+      "bairro": "Barra da Tijuca · Centro da Barra",
+      "endereco": "Avenida das Américas, 1685 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Pronto para morar",
+      "entrega": "Pronto para morar",
+      "precoAPartirDe": 851000,
+      "unidadesDisponiveis": 18,
+      "tipologias": [
+        {
+          "tipologia": "Studio com sacada (kit mobília incluso)",
+          "metragem": "40 m²",
+          "vendido": false,
+          "valor": 851000,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#niemeyer-360"
     }
   ]
 }
