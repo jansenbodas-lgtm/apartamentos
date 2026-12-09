@@ -12208,5 +12208,1789 @@ window.EMPREENDIMENTOS = [
         "preco": 899000
       }
     ]
+  },
+  {
+    "slug": "green-view",
+    "status": "lancamento",
+    "entrega": "Setembro de 2028",
+    "nome": "Green View",
+    "assinatura": "Green Park Barra",
+    "incorporadora": "Opportunity",
+    "bairro": "Barra da Tijuca · Av. das Américas",
+    "endereco": "Avenida das Américas, 1300 – Barra da Tijuca, Rio de Janeiro",
+    "chamada": "Apartamentos de 2 e 3 quartos, gardens e coberturas duplex em um condomínio clube no Green Park Barra.",
+    "descricao": "Primeira fase do Green Park Barra, bairro planejado da Opportunity na Av. das Américas, 1300. São seis blocos com apartamentos de 2 e 3 quartos, gardens e coberturas duplex de 3 e 4 quartos. A arquitetura é da Cité Arquitetura, o paisagismo da Takeda Design e os interiores das áreas comuns de Debora Aguiar. O Bloco 1 tem um rooftop com piscina de raia e vista para a Pedra da Gávea.",
+    "cor": "#1F5C3A",
+    "tema": {
+      "escuro": "#17301F",
+      "acento": "#D4B46A"
+    },
+    "pitch": {
+      "titulo": "Um condomínio clube dentro de um bairro planejado.",
+      "desejos": [
+        {
+          "t": "Lazer de clube",
+          "d": "Mais de 35 itens de lazer, com piscinas, parque aquático infantil, quadras, spa e cinema."
+        },
+        {
+          "t": "Green Rooftop",
+          "d": "Piscina com raia, bar e espaço gourmet no alto do Bloco 1, com vista para a Pedra da Gávea."
+        },
+        {
+          "t": "Alameda Central",
+          "d": "Pórtico, praças, ciclofaixa, splash pad e pet place no bairro planejado Green Park Barra."
+        }
+      ],
+      "escassez": "Seis blocos na primeira fase, com poucos gardens e coberturas duplex por bloco.",
+      "urgencia": "Tabela de dezembro de 2026, válida até 31/12/2026.",
+      "fomo": "Bairro planejado na Av. das Américas, perto de tudo o que a Barra oferece.",
+      "local": "Na Av. das Américas, 1300, Barra da Tijuca."
+    },
+    "capa": "img/e/green-view/capa.webp",
+    "localFoto": "img/e/green-view/local.webp",
+    "plantas": [
+      {
+        "src": "img/e/green-view/planta-0.webp",
+        "tipo": "Bloco 1 · 2 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-1.webp",
+        "tipo": "Bloco 2 · 2 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-2.webp",
+        "tipo": "Bloco 2 · 3 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-3.webp",
+        "tipo": "Bloco 2 · Garden 3 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-4.webp",
+        "tipo": "Bloco 2 · Cobertura duplex 3 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-5.webp",
+        "tipo": "Bloco 2 · Cobertura duplex 4 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-6.webp",
+        "tipo": "Blocos 3 e 5 · 2 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-7.webp",
+        "tipo": "Blocos 3 e 5 · Garden"
+      },
+      {
+        "src": "img/e/green-view/planta-8.webp",
+        "tipo": "Blocos 3 e 5 · Cobertura duplex 3 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-9.webp",
+        "tipo": "Bloco 4 · 3 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-10.webp",
+        "tipo": "Bloco 4 · Cobertura duplex 4 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-11.webp",
+        "tipo": "Bloco 6 · 3 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-12.webp",
+        "tipo": "Bloco 6 · Cobertura duplex 4 quartos"
+      },
+      {
+        "src": "img/e/green-view/planta-13.webp",
+        "tipo": "Masterplan do lazer"
+      },
+      {
+        "src": "img/e/green-view/planta-14.webp",
+        "tipo": "Masterplan do Green Rooftop (Bloco 1)"
+      }
+    ],
+    "galeria": [
+      {
+        "src": "img/e/green-view/00.webp",
+        "legenda": "Alameda Central e pórtico de acesso",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/green-view/01.webp",
+        "legenda": "Fachada do Bloco 1",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/green-view/02.webp",
+        "legenda": "Fachada do Bloco 2",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/green-view/03.webp",
+        "legenda": "Blocos 3 e 5",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/green-view/04.webp",
+        "legenda": "Fachada do Bloco 4",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/green-view/05.webp",
+        "legenda": "Fachada do Bloco 6",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/green-view/06.webp",
+        "legenda": "Edifícios do Green View",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/green-view/07.webp",
+        "legenda": "Vista da Pedra da Gávea",
+        "cat": "vista"
+      },
+      {
+        "src": "img/e/green-view/08.webp",
+        "legenda": "Praça de boas-vindas",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/green-view/09.webp",
+        "legenda": "Área de lazer",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/green-view/10.webp",
+        "legenda": "Piscina do rooftop com vista",
+        "cat": "lazer"
+      },
+      {
+        "src": "img/e/green-view/11.webp",
+        "legenda": "Sala de apartamento de 2 quartos",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/green-view/12.webp",
+        "legenda": "Sala de apartamento de 2 quartos",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/green-view/13.webp",
+        "legenda": "Sala de apartamento de 3 quartos",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/green-view/14.webp",
+        "legenda": "Sala de apartamento de 3 quartos",
+        "cat": "apartamento"
+      },
+      {
+        "src": "img/e/green-view/15.webp",
+        "legenda": "Terraço de cobertura de 4 quartos",
+        "cat": "vista"
+      }
+    ],
+    "destaques": [
+      "Condomínio clube",
+      "Green Rooftop no Bloco 1",
+      "Gardens e coberturas duplex",
+      "Bairro planejado Green Park Barra"
+    ],
+    "unidades": [
+      {
+        "tipo": "2q",
+        "nome": "2 quartos",
+        "area": "67 a 82 m²",
+        "preco": 1242800
+      },
+      {
+        "tipo": "3q",
+        "nome": "3 quartos",
+        "area": "98 a 135 m²",
+        "preco": 1864000
+      },
+      {
+        "tipo": "garden",
+        "tipos": [
+          "3q"
+        ],
+        "nome": "Garden 3 quartos",
+        "area": "109 a 154 m²",
+        "preco": 2148200
+      },
+      {
+        "tipo": "cobertura",
+        "tipos": [
+          "3q",
+          "4q"
+        ],
+        "nome": "Cobertura duplex 3 e 4 quartos",
+        "area": "152 a 263 m²",
+        "preco": 2500200
+      }
+    ],
+    "lazer": [
+      "Piscina adulto",
+      "Deck molhado",
+      "Solarium",
+      "Piscina infantil com parque aquático",
+      "Splash pad",
+      "Pool party house",
+      "Bar da piscina",
+      "Churrasqueiras",
+      "Espaço gourmet",
+      "Salão gourmet",
+      "Wine gourmet",
+      "Spa com massagem e sauna seca",
+      "Espaço beauty",
+      "Espaço fitness",
+      "Sala de pilates",
+      "Espaço yoga",
+      "Fitness externo",
+      "Quadra poliesportiva",
+      "Quadra de pickleball",
+      "Salão de festas adulto",
+      "Salão de festas infantil",
+      "Brinquedoteca",
+      "Playground",
+      "Salão de jogos adulto",
+      "Salão de jogos jovem",
+      "Cinema",
+      "Coworking com sala de reunião",
+      "Sala multifuncional",
+      "Minimercado",
+      "Espaço delivery",
+      "Espaço pomar com piquenique",
+      "Web garden",
+      "Green Rooftop com piscina de raia (Bloco 1)"
+    ],
+    "proximidades": [
+      "Av. das Américas",
+      "Alameda Central do Green Park Barra",
+      "Pedra da Gávea"
+    ],
+    "disponiveis": [
+      {
+        "edificio": "Bloco 1",
+        "unidade": "709",
+        "tipologia": "2 quartos",
+        "area": "67,10 m²",
+        "preco": 1242800
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "102",
+        "tipologia": "Garden 3 quartos",
+        "area": "128,83 m²",
+        "preco": 2191000
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "103",
+        "tipologia": "Garden 3 quartos",
+        "area": "109,46 m²",
+        "preco": 2208700
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "104",
+        "tipologia": "Garden 3 quartos",
+        "area": "110,94 m²",
+        "preco": 2267200
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "105",
+        "tipologia": "Garden 3 quartos",
+        "area": "109,61 m²",
+        "preco": 2240200
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "106",
+        "tipologia": "Garden 3 quartos",
+        "area": "128,83 m²",
+        "preco": 2275700
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "202",
+        "tipologia": "3 quartos",
+        "area": "98,34 m²",
+        "preco": 2064600
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "203",
+        "tipologia": "3 quartos",
+        "area": "109,42 m²",
+        "preco": 2238000
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "204",
+        "tipologia": "3 quartos",
+        "area": "111,04 m²",
+        "preco": 2300700
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "205",
+        "tipologia": "3 quartos",
+        "area": "109,69 m²",
+        "preco": 2271500
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "206",
+        "tipologia": "3 quartos",
+        "area": "98,34 m²",
+        "preco": 2256900
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "208",
+        "tipologia": "2 quartos",
+        "area": "77,29 m²",
+        "preco": 1423100
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "209",
+        "tipologia": "2 quartos",
+        "area": "76,09 m²",
+        "preco": 1401200
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "210",
+        "tipologia": "2 quartos",
+        "area": "79,26 m²",
+        "preco": 1445100
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "302",
+        "tipologia": "3 quartos",
+        "area": "98,34 m²",
+        "preco": 2127300
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "304",
+        "tipologia": "3 quartos",
+        "area": "101,88 m²",
+        "preco": 2225500
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "305",
+        "tipologia": "3 quartos",
+        "area": "100,42 m²",
+        "preco": 2193100
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "306",
+        "tipologia": "3 quartos",
+        "area": "98,34 m²",
+        "preco": 2325000
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "308",
+        "tipologia": "2 quartos",
+        "area": "77,29 m²",
+        "preco": 1466100
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "309",
+        "tipologia": "2 quartos",
+        "area": "76,09 m²",
+        "preco": 1443000
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "310",
+        "tipologia": "2 quartos",
+        "area": "79,26 m²",
+        "preco": 1488000
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "402",
+        "tipologia": "3 quartos",
+        "area": "98,34 m²",
+        "preco": 2147200
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "404",
+        "tipologia": "3 quartos",
+        "area": "101,88 m²",
+        "preco": 2247500
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "406",
+        "tipologia": "3 quartos",
+        "area": "98,34 m²",
+        "preco": 2347000
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "408",
+        "tipologia": "2 quartos",
+        "area": "77,29 m²",
+        "preco": 1480400
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "410",
+        "tipologia": "2 quartos",
+        "area": "79,26 m²",
+        "preco": 1503400
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "411",
+        "tipologia": "2 quartos",
+        "area": "77,29 m²",
+        "preco": 1436400
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "502",
+        "tipologia": "3 quartos",
+        "area": "98,34 m²",
+        "preco": 2168100
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "504",
+        "tipologia": "3 quartos",
+        "area": "101,88 m²",
+        "preco": 2268400
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "505",
+        "tipologia": "3 quartos",
+        "area": "100,42 m²",
+        "preco": 2235900
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "509",
+        "tipologia": "2 quartos",
+        "area": "76,09 m²",
+        "preco": 1471600
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "602",
+        "tipologia": "3 quartos",
+        "area": "98,34 m²",
+        "preco": 2188900
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "603",
+        "tipologia": "3 quartos",
+        "area": "109,42 m²",
+        "preco": 2374900
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "608",
+        "tipologia": "2 quartos",
+        "area": "77,29 m²",
+        "preco": 1509000
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "609",
+        "tipologia": "2 quartos",
+        "area": "76,09 m²",
+        "preco": 1485900
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "702",
+        "tipologia": "3 quartos",
+        "area": "98,34 m²",
+        "preco": 2209800
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "703",
+        "tipologia": "3 quartos",
+        "area": "100,21 m²",
+        "preco": 2246300
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "704",
+        "tipologia": "3 quartos",
+        "area": "101,88 m²",
+        "preco": 2311200
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "705",
+        "tipologia": "3 quartos",
+        "area": "100,42 m²",
+        "preco": 2277700
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "707",
+        "tipologia": "2 quartos",
+        "area": "81,93 m²",
+        "preco": 1629900
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "708",
+        "tipologia": "2 quartos",
+        "area": "77,29 m²",
+        "preco": 1523300
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "710",
+        "tipologia": "2 quartos",
+        "area": "79,26 m²",
+        "preco": 1546300
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "802",
+        "tipologia": "3 quartos",
+        "area": "98,34 m²",
+        "preco": 2250600
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "803",
+        "tipologia": "3 quartos",
+        "area": "100,21 m²",
+        "preco": 2288100
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "805",
+        "tipologia": "3 quartos",
+        "area": "100,42 m²",
+        "preco": 2321600
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "809",
+        "tipologia": "2 quartos",
+        "area": "76,09 m²",
+        "preco": 1527700
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "902",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "198,84 m²",
+        "preco": 3842800
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "903",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "216,65 m²",
+        "preco": 4158400
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "904",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "216,91 m²",
+        "preco": 4204300
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "905",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "216,99 m²",
+        "preco": 4215800
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "908",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "157,69 m²",
+        "preco": 2802400
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "909",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "157,77 m²",
+        "preco": 2802400
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "910",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "163,07 m²",
+        "preco": 2880400
+      },
+      {
+        "edificio": "Bloco 2",
+        "unidade": "911",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "157,72 m²",
+        "preco": 2718800
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "203",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1319800
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "204",
+        "tipologia": "2 quartos",
+        "area": "75,99 m²",
+        "preco": 1309900
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "207",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1329700
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "212",
+        "tipologia": "2 quartos",
+        "area": "79,44 m²",
+        "preco": 1524300
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "213",
+        "tipologia": "2 quartos",
+        "area": "77,97 m²",
+        "preco": 1492400
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "214",
+        "tipologia": "2 quartos",
+        "area": "77,79 m²",
+        "preco": 1500200
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "303",
+        "tipologia": "2 quartos",
+        "area": "74,40 m²",
+        "preco": 1328600
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "304",
+        "tipologia": "2 quartos",
+        "area": "74,21 m²",
+        "preco": 1316500
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "306",
+        "tipologia": "2 quartos",
+        "area": "72,50 m²",
+        "preco": 1315400
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "310",
+        "tipologia": "2 quartos",
+        "area": "75,99 m²",
+        "preco": 1516700
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "312",
+        "tipologia": "2 quartos",
+        "area": "77,68 m²",
+        "preco": 1534300
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "313",
+        "tipologia": "2 quartos",
+        "area": "76,19 m²",
+        "preco": 1502400
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "314",
+        "tipologia": "2 quartos",
+        "area": "75,99 m²",
+        "preco": 1509000
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "403",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1373700
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "406",
+        "tipologia": "2 quartos",
+        "area": "74,24 m²",
+        "preco": 1360500
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "407",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1381400
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "411",
+        "tipologia": "2 quartos",
+        "area": "76,21 m²",
+        "preco": 1521000
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "413",
+        "tipologia": "2 quartos",
+        "area": "77,97 m²",
+        "preco": 1551900
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "414",
+        "tipologia": "2 quartos",
+        "area": "77,79 m²",
+        "preco": 1559600
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "505",
+        "tipologia": "2 quartos",
+        "area": "77,68 m²",
+        "preco": 1407800
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "506",
+        "tipologia": "2 quartos",
+        "area": "72,50 m²",
+        "preco": 1340700
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "511",
+        "tipologia": "2 quartos",
+        "area": "74,47 m²",
+        "preco": 1500200
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "512",
+        "tipologia": "2 quartos",
+        "area": "77,68 m²",
+        "preco": 1565000
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "514",
+        "tipologia": "2 quartos",
+        "area": "75,99 m²",
+        "preco": 1537600
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "603",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1400100
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "703",
+        "tipologia": "2 quartos",
+        "area": "74,40 m²",
+        "preco": 1379200
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "706",
+        "tipologia": "2 quartos",
+        "area": "72,50 m²",
+        "preco": 1367100
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "707",
+        "tipologia": "2 quartos",
+        "area": "74,40 m²",
+        "preco": 1389100
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "713",
+        "tipologia": "2 quartos",
+        "area": "76,19 m²",
+        "preco": 1560600
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "803",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1439700
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "807",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1448400
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "808",
+        "tipologia": "2 quartos",
+        "area": "80,53 m²",
+        "preco": 1531000
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "812",
+        "tipologia": "2 quartos",
+        "area": "79,44 m²",
+        "preco": 1660800
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "813",
+        "tipologia": "2 quartos",
+        "area": "77,97 m²",
+        "preco": 1626600
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "903",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "160,23 m²",
+        "preco": 2624200
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "905",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "164,44 m²",
+        "preco": 2713200
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "906",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "151,53 m²",
+        "preco": 2554900
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "907",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "160,23 m²",
+        "preco": 2639600
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "910",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "155,84 m²",
+        "preco": 2840800
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "911",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "156,16 m²",
+        "preco": 2879300
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "912",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "164,40 m²",
+        "preco": 3013500
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "913",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "157,47 m²",
+        "preco": 2900200
+      },
+      {
+        "edificio": "Bloco 3",
+        "unidade": "914",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "155,82 m²",
+        "preco": 2825400
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "102",
+        "tipologia": "Garden 3 quartos",
+        "area": "148,83 m²",
+        "preco": 2927700
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "103",
+        "tipologia": "Garden 3 quartos",
+        "area": "134,83 m²",
+        "preco": 2626600
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "202",
+        "tipologia": "3 quartos",
+        "area": "120,41 m²",
+        "preco": 2785800
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "203",
+        "tipologia": "3 quartos",
+        "area": "134,83 m²",
+        "preco": 2777100
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "302",
+        "tipologia": "3 quartos",
+        "area": "120,41 m²",
+        "preco": 2833100
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "303",
+        "tipologia": "3 quartos",
+        "area": "121,05 m²",
+        "preco": 2669500
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "304",
+        "tipologia": "3 quartos",
+        "area": "123,41 m²",
+        "preco": 2721800
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "403",
+        "tipologia": "3 quartos",
+        "area": "121,05 m²",
+        "preco": 2695600
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "404",
+        "tipologia": "3 quartos",
+        "area": "123,41 m²",
+        "preco": 2747900
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "503",
+        "tipologia": "3 quartos",
+        "area": "121,05 m²",
+        "preco": 2721800
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "704",
+        "tipologia": "3 quartos",
+        "area": "123,41 m²",
+        "preco": 2827200
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "807",
+        "tipologia": "3 quartos",
+        "area": "99,89 m²",
+        "preco": 2053400
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "809",
+        "tipologia": "3 quartos",
+        "area": "99,95 m²",
+        "preco": 2054500
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "903",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "263,34 m²",
+        "preco": 5185400
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "907",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "215,09 m²",
+        "preco": 3671200
+      },
+      {
+        "edificio": "Bloco 4",
+        "unidade": "909",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "215,51 m²",
+        "preco": 3681000
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "201",
+        "tipologia": "2 quartos",
+        "area": "80,63 m²",
+        "preco": 1573400
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "205",
+        "tipologia": "2 quartos",
+        "area": "79,44 m²",
+        "preco": 1341900
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "210",
+        "tipologia": "2 quartos",
+        "area": "77,79 m²",
+        "preco": 1464500
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "211",
+        "tipologia": "2 quartos",
+        "area": "77,97 m²",
+        "preco": 1457000
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "212",
+        "tipologia": "2 quartos",
+        "area": "79,44 m²",
+        "preco": 1488700
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "213",
+        "tipologia": "2 quartos",
+        "area": "76,21 m²",
+        "preco": 1456000
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "310",
+        "tipologia": "2 quartos",
+        "area": "75,99 m²",
+        "preco": 1473900
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "312",
+        "tipologia": "2 quartos",
+        "area": "77,68 m²",
+        "preco": 1498200
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "313",
+        "tipologia": "2 quartos",
+        "area": "74,47 m²",
+        "preco": 1466500
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "403",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1351500
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "404",
+        "tipologia": "2 quartos",
+        "area": "74,24 m²",
+        "preco": 1330400
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "407",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1344100
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "411",
+        "tipologia": "2 quartos",
+        "area": "77,97 m²",
+        "preco": 1515100
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "412",
+        "tipologia": "2 quartos",
+        "area": "79,44 m²",
+        "preco": 1547800
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "413",
+        "tipologia": "2 quartos",
+        "area": "76,21 m²",
+        "preco": 1515100
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "414",
+        "tipologia": "2 quartos",
+        "area": "77,79 m²",
+        "preco": 1531000
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "511",
+        "tipologia": "2 quartos",
+        "area": "76,19 m²",
+        "preco": 1495000
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "513",
+        "tipologia": "2 quartos",
+        "area": "74,47 m²",
+        "preco": 1494000
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "607",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1369400
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "610",
+        "tipologia": "2 quartos",
+        "area": "77,79 m²",
+        "preco": 1552100
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "611",
+        "tipologia": "2 quartos",
+        "area": "77,97 m²",
+        "preco": 1545800
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "612",
+        "tipologia": "2 quartos",
+        "area": "79,44 m²",
+        "preco": 1577400
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "613",
+        "tipologia": "2 quartos",
+        "area": "76,21 m²",
+        "preco": 1544700
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "711",
+        "tipologia": "2 quartos",
+        "area": "76,19 m²",
+        "preco": 1524700
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "712",
+        "tipologia": "2 quartos",
+        "area": "77,68 m²",
+        "preco": 1556300
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "713",
+        "tipologia": "2 quartos",
+        "area": "74,47 m²",
+        "preco": 1523500
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "714",
+        "tipologia": "2 quartos",
+        "area": "75,99 m²",
+        "preco": 1538400
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "803",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1418000
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "804",
+        "tipologia": "2 quartos",
+        "area": "74,24 m²",
+        "preco": 1395800
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "805",
+        "tipologia": "2 quartos",
+        "area": "79,44 m²",
+        "preco": 1463400
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "807",
+        "tipologia": "2 quartos",
+        "area": "76,20 m²",
+        "preco": 1408500
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "811",
+        "tipologia": "2 quartos",
+        "area": "77,97 m²",
+        "preco": 1589000
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "813",
+        "tipologia": "2 quartos",
+        "area": "76,21 m²",
+        "preco": 1588000
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "814",
+        "tipologia": "2 quartos",
+        "area": "77,79 m²",
+        "preco": 1603800
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "901",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "160,88 m²",
+        "preco": 2939800
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "902",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "160,78 m²",
+        "preco": 2650200
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "903",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "160,23 m²",
+        "preco": 2583600
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "904",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "151,53 m²",
+        "preco": 2500200
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "905",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "164,44 m²",
+        "preco": 2654300
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "907",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "160,23 m²",
+        "preco": 2566700
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "911",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "157,47 m²",
+        "preco": 2832800
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "913",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "156,16 m²",
+        "preco": 2868700
+      },
+      {
+        "edificio": "Bloco 5",
+        "unidade": "914",
+        "tipologia": "Cobertura duplex 3 quartos",
+        "area": "155,84 m²",
+        "preco": 2773700
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "101",
+        "tipologia": "Garden 3 quartos",
+        "area": "145,22 m²",
+        "preco": 2479400
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "103",
+        "tipologia": "Garden 3 quartos",
+        "area": "131,33 m²",
+        "preco": 2148200
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "104",
+        "tipologia": "Garden 3 quartos",
+        "area": "135,17 m²",
+        "preco": 2275700
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "105",
+        "tipologia": "Garden 3 quartos",
+        "area": "137,98 m²",
+        "preco": 2603700
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "106",
+        "tipologia": "Garden 3 quartos",
+        "area": "135,17 m²",
+        "preco": 2275700
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "107",
+        "tipologia": "Garden 3 quartos",
+        "area": "131,33 m²",
+        "preco": 2148200
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "108",
+        "tipologia": "Garden 3 quartos",
+        "area": "154,22 m²",
+        "preco": 2922400
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "109",
+        "tipologia": "Garden 3 quartos",
+        "area": "143,48 m²",
+        "preco": 2904600
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "202",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2130400
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "204",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 1924600
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "205",
+        "tipologia": "3 quartos",
+        "area": "113,86 m²",
+        "preco": 2116800
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "206",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 1924600
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "209",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2495500
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "211",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2025900
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "212",
+        "tipologia": "3 quartos",
+        "area": "113,86 m²",
+        "preco": 2228300
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "213",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2025900
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "301",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2194100
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "304",
+        "tipologia": "3 quartos",
+        "area": "101,40 m²",
+        "preco": 1864000
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "305",
+        "tipologia": "3 quartos",
+        "area": "113,86 m²",
+        "preco": 2180500
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "306",
+        "tipologia": "3 quartos",
+        "area": "101,40 m²",
+        "preco": 1864000
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "308",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2440800
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "402",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2216100
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "403",
+        "tipologia": "3 quartos",
+        "area": "103,98 m²",
+        "preco": 1984100
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "404",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2000800
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "405",
+        "tipologia": "3 quartos",
+        "area": "113,86 m²",
+        "preco": 2201400
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "406",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2000800
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "407",
+        "tipologia": "3 quartos",
+        "area": "103,98 m²",
+        "preco": 1984100
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "408",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2464800
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "411",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2106100
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "412",
+        "tipologia": "3 quartos",
+        "area": "113,86 m²",
+        "preco": 2317300
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "413",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2106100
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "501",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2237000
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "502",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2237000
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "504",
+        "tipologia": "3 quartos",
+        "area": "101,40 m²",
+        "preco": 1899500
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "506",
+        "tipologia": "3 quartos",
+        "area": "101,40 m²",
+        "preco": 1899500
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "508",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2488700
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "602",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2259000
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "603",
+        "tipologia": "3 quartos",
+        "area": "103,98 m²",
+        "preco": 2021500
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "604",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2039500
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "605",
+        "tipologia": "3 quartos",
+        "area": "113,86 m²",
+        "preco": 2243200
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "606",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2039500
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "608",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2512800
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "612",
+        "tipologia": "3 quartos",
+        "area": "113,86 m²",
+        "preco": 2361300
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "701",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2279900
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "702",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2279900
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "703",
+        "tipologia": "3 quartos",
+        "area": "97,66 m²",
+        "preco": 1917000
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "705",
+        "tipologia": "3 quartos",
+        "area": "113,86 m²",
+        "preco": 2265200
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "711",
+        "tipologia": "3 quartos",
+        "area": "101,40 m²",
+        "preco": 2037900
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "802",
+        "tipologia": "3 quartos",
+        "area": "112,22 m²",
+        "preco": 2322800
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "803",
+        "tipologia": "3 quartos",
+        "area": "103,98 m²",
+        "preco": 2079800
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "804",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2097000
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "805",
+        "tipologia": "3 quartos",
+        "area": "113,86 m²",
+        "preco": 2307000
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "806",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2097000
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "811",
+        "tipologia": "3 quartos",
+        "area": "107,81 m²",
+        "preco": 2207300
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "812",
+        "tipologia": "3 quartos",
+        "area": "113,86 m²",
+        "preco": 2428400
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "901",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "234,23 m²",
+        "preco": 4100100
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "904",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "215,14 m²",
+        "preco": 3593100
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "905",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "231,13 m²",
+        "preco": 3969300
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "907",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "208,33 m²",
+        "preco": 3559000
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "912",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "231,13 m²",
+        "preco": 4178200
+      },
+      {
+        "edificio": "Bloco 6",
+        "unidade": "913",
+        "tipologia": "Cobertura duplex 4 quartos",
+        "area": "215,14 m²",
+        "preco": 3782200
+      }
+    ]
   }
 ];
