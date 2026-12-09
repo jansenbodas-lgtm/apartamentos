@@ -2,7 +2,7 @@
   "geradoEm": "2026-12-09",
   "fonte": "data.js do portal apartamentos.lancamentobarra.com.br (tabelas de dezembro de 2026)",
   "observacao": "Valores em reais, 'a partir de', sujeitos a alteração e disponibilidade. valor null = sem preço publicado (tipologia vendida).",
-  "total": 41,
+  "total": 42,
   "empreendimentos": [
     {
       "slug": "in-the-park",
@@ -1829,6 +1829,49 @@
         }
       ],
       "pagina": "https://apartamentos.lancamentobarra.com.br/#niemeyer-360"
+    },
+    {
+      "slug": "green-view",
+      "nome": "Green View",
+      "assinatura": "Green Park Barra",
+      "incorporadora": "Opportunity",
+      "bairro": "Barra da Tijuca · Av. das Américas",
+      "endereco": "Avenida das Américas, 1300 – Barra da Tijuca, Rio de Janeiro",
+      "status": "Lançamento",
+      "entrega": "Setembro de 2028",
+      "precoAPartirDe": 1242800,
+      "unidadesDisponiveis": 217,
+      "tipologias": [
+        {
+          "tipologia": "2 quartos",
+          "metragem": "67 a 82 m²",
+          "vendido": false,
+          "valor": 1242800,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "3 quartos",
+          "metragem": "98 a 135 m²",
+          "vendido": false,
+          "valor": 1864000,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Garden 3 quartos",
+          "metragem": "109 a 154 m²",
+          "vendido": false,
+          "valor": 2148200,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Cobertura duplex 3 e 4 quartos",
+          "metragem": "152 a 263 m²",
+          "vendido": false,
+          "valor": 2500200,
+          "valorTipo": "a partir de"
+        }
+      ],
+      "pagina": "https://apartamentos.lancamentobarra.com.br/#green-view"
     }
   ]
 }
