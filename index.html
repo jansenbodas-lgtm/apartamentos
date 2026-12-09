@@ -649,6 +649,37 @@ footer .jbi{color:var(--muted)}
   .chip .big{font-size:1.02rem}
   .hero h1{font-size:2.2rem}
 }
+
+/* Imovômetro: comparação de pagamento */
+.imo-cmp{border:1.5px dashed var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:9px 12px;font:inherit;font-size:.86rem;font-weight:700;cursor:pointer}
+.imo-cmp[aria-pressed="true"]{background:#0E2A30;color:#E9C27F;border:1.5px solid #0E2A30}
+.imo-cmp:disabled{opacity:.45;cursor:not-allowed}
+.imo-cmpbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;background:#0E2A30;color:#EAF1F0;border:1px solid rgba(233,194,127,.5);border-radius:18px;padding:10px 14px;box-shadow:0 14px 40px rgba(0,0,0,.35);width:max-content;max-width:calc(100vw - 32px);font-size:.9rem}
+.imo-cmpbar[hidden],.imo-cmpov[hidden]{display:none}
+.imo-cmpbar .btn{background:#E8650F;color:#fff;padding:10px 18px}
+.imo-cmpbar .btn:disabled{opacity:.5}
+.imo-cmp-x{background:transparent;border:0;color:inherit;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;padding:6px}
+.imo-cmpov{position:fixed;inset:0;z-index:70;background:rgba(6,20,24,.7);display:grid;place-items:center;padding:16px}
+.imo-cmpbox{background:var(--surface);color:var(--ink);border-radius:20px;width:min(1100px,100%);max-height:calc(100vh - 32px);overflow:auto;padding:clamp(16px,2.4vw,26px);display:grid;gap:14px}
+.imo-cmph{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.imo-cmph h3{font-family:var(--f-display);font-size:1.4rem;margin:0}
+.imo-cmph .imo-cmp-x{text-decoration:none;font-size:1.2rem}
+.imo-cmpwrap{overflow-x:auto}
+.imo-cmpt{border-collapse:collapse;width:100%;min-width:560px;font-size:.9rem}
+.imo-cmpt th,.imo-cmpt td{padding:10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.imo-cmpt thead th{border-bottom:2px solid var(--ink)}
+.imo-cmpt thead b{display:block;font-family:var(--f-display);font-size:1.1rem}
+.imo-cmpt small{display:block;color:var(--muted);font-size:.78rem;font-weight:400}
+.imo-cmpt tbody th{color:var(--muted);font-weight:600;width:20%;min-width:120px}
+.imo-cmpt td{font-variant-numeric:tabular-nums;font-weight:600}
+.imo-cmpt td.best{background:#DDF1E6;color:#16603F}
+.imo-cmpt .flow{font-weight:400;font-size:.84rem}
+.imo-cmpt select{width:100%;min-width:160px;font:inherit;font-size:.84rem;padding:8px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.imo-cmpt .btn{width:100%}
+.imo-cmpt th,.imo-cmpt thead th{text-transform:none;letter-spacing:normal;background:none;font-size:inherit}
+.imo-cmpt thead b{font-size:1.05rem;line-height:1.15}
+.imo-cmpt tbody th{position:sticky;left:0;background:var(--surface);z-index:1;font-size:.84rem}
+@media (max-width:640px){.imo-cmpt{min-width:0;font-size:.82rem}.imo-cmpt th,.imo-cmpt td{padding:8px 6px}.imo-cmpt tbody th{min-width:92px;width:92px}.imo-cmpt td,.imo-cmpt thead th:not(:first-child){min-width:150px}.imo-cmph h3{font-size:1.15rem}}
 </style>
 <!-- Google Ads (tag do Google AW-10894823435) com conversões otimizadas -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-10894823435"></script>
