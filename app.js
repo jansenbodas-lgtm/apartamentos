@@ -727,6 +727,13 @@
     window.scrollTo(0, 0);
   }
 
+  // endereço limpo (/green-view, vindo dos anúncios) vira a rota #green-view, mantendo ?gclid/utm
+  (function () {
+    const m = location.pathname.match(/^\/([a-z0-9-]+)\/?$/);
+    if (m && !location.hash && (empBySlug(m[1]) || m[1] === "imovometro")) {
+      try { history.replaceState(null, "", "/" + location.search + "#" + m[1]); } catch (_) { location.replace("/" + location.search + "#" + m[1]); }
+    }
+  })();
   navLinks();
   window.openLead = openLead;
   window.addEventListener("hashchange", route);

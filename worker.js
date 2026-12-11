@@ -256,6 +256,41 @@ export default {
       try { return await api(request, env, url); }
       catch (e) { return json({ error: "Erro no servidor", detalhe: String(e && e.message || e) }, 500); }
     }
+    const pag = await paginaLimpa(request, env, url);
+    if (pag) return pag;
     return env.ASSETS.fetch(request);
   }
 };
+
+// /green-view, /niemeyer-360…: endereço limpo de cada empreendimento (usado nos anúncios).
+// Serve o index.html com título, descrição e canonical do produto; o app.js abre a página dele.
+async function paginaLimpa(request, env, url) {
+  if (request.method !== "GET" && request.method !== "HEAD") return null;
+  const m = url.pathname.match(/^\/([a-z0-9-]+)\/?$/);
+  if (!m) return null;
+  const base = new URL("/", url);
+  let titulo, desc;
+  if (m[1] === "imovometro") {
+    titulo = "Imovômetro: descubra o imóvel que cabe no seu bolso | JBI Imóveis";
+    desc = "Simule entrada, parcelas, renda e FGTS e veja os lançamentos da Barra da Tijuca que cabem no seu orçamento.";
+  } else {
+    let lista = [];
+    try { const r = await env.ASSETS.fetch(new Request(new URL("/produtos.json", url))); lista = (await r.json()).empreendimentos || []; } catch (_) { return null; }
+    const e = lista.find((x) => x.slug === m[1]);
+    if (!e) return null;
+    const preco = e.precoAPartirDe ? ` a partir de R$ ${Number(e.precoAPartirDe).toLocaleString("pt-BR")}` : "";
+    titulo = `${e.nome}${e.assinatura ? " " + e.assinatura : ""}: ${e.status}${preco} | JBI Imóveis`;
+    desc = `${e.nome} (${e.bairro}). ${e.status}${e.entrega ? ", entrega " + e.entrega : ""}. Plantas, tabela de dezembro de 2026, fotos e simulação de pagamento.`;
+  }
+  const res = await env.ASSETS.fetch(new Request(base));
+  if (!res.ok) return null;
+  const canon = "https://apartamentos.lancamentobarra.com.br/" + m[1];
+  return new HTMLRewriter()
+    .on("title", { element(el) { el.setInnerContent(titulo); } })
+    .on('meta[name="description"]', { element(el) { el.setAttribute("content", desc); } })
+    .on('meta[property="og:title"]', { element(el) { el.setAttribute("content", titulo); } })
+    .on('meta[property="og:description"]', { element(el) { el.setAttribute("content", desc); } })
+    .on('meta[property="og:url"]', { element(el) { el.setAttribute("content", canon); } })
+    .on('link[rel="canonical"]', { element(el) { el.setAttribute("href", canon); } })
+    .transform(new Response(res.body, { status: 200, headers: res.headers }));
+}

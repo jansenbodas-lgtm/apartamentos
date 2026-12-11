@@ -25,7 +25,7 @@ const out = window.EMPREENDIMENTOS.map((e) => {
     precoAPartirDe: precos.length ? Math.min(...precos) : null,
     unidadesDisponiveis: (e.disponiveis || []).length || null,
     tipologias: tip,
-    pagina: "https://apartamentos.lancamentobarra.com.br/#" + e.slug
+    pagina: "https://apartamentos.lancamentobarra.com.br/" + e.slug
   };
 });
 const doc = {
