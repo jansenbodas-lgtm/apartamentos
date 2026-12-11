@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-09",
+  "geradoEm": "2026-12-11",
   "fonte": "data.js do portal apartamentos.lancamentobarra.com.br (tabelas de dezembro de 2026)",
   "observacao": "Valores em reais, 'a partir de', sujeitos a alteração e disponibilidade. valor null = sem preço publicado (tipologia vendida).",
   "total": 42,
@@ -45,7 +45,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#in-the-park"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/in-the-park"
     },
     {
       "slug": "we-barra-living",
@@ -95,7 +95,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#we-barra-living"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/we-barra-living"
     },
     {
       "slug": "ox-park",
@@ -138,7 +138,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#ox-park"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/ox-park"
     },
     {
       "slug": "coupe-tower",
@@ -181,7 +181,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#coupe-tower"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/coupe-tower"
     },
     {
       "slug": "orygem",
@@ -217,7 +217,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#orygem"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/orygem"
     },
     {
       "slug": "majestic",
@@ -246,7 +246,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#majestic"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/majestic"
     },
     {
       "slug": "living-parque-jardim-lirio",
@@ -282,7 +282,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#living-parque-jardim-lirio"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/living-parque-jardim-lirio"
     },
     {
       "slug": "living-vista-parque",
@@ -318,7 +318,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#living-vista-parque"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/living-vista-parque"
     },
     {
       "slug": "on-resort",
@@ -361,7 +361,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#on-resort"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/on-resort"
     },
     {
       "slug": "latitud",
@@ -397,7 +397,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#latitud"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/latitud"
     },
     {
       "slug": "wave-by-yoo",
@@ -447,7 +447,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#wave-by-yoo"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/wave-by-yoo"
     },
     {
       "slug": "concept",
@@ -483,7 +483,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#concept"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/concept"
     },
     {
       "slug": "woods",
@@ -526,7 +526,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#woods"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/woods"
     },
     {
       "slug": "endless",
@@ -576,7 +576,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#endless"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/endless"
     },
     {
       "slug": "rjz-cyrela-like",
@@ -619,7 +619,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#rjz-cyrela-like"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/rjz-cyrela-like"
     },
     {
       "slug": "pura",
@@ -655,7 +655,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#pura"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/pura"
     },
     {
       "slug": "oro",
@@ -691,7 +691,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#oro"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/oro"
     },
     {
       "slug": "elos",
@@ -734,7 +734,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#elos"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/elos"
     },
     {
       "slug": "saint-michel",
@@ -770,7 +770,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#saint-michel"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/saint-michel"
     },
     {
       "slug": "millenio",
@@ -792,7 +792,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#millenio"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/millenio"
     },
     {
       "slug": "viure",
@@ -828,7 +828,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#viure"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/viure"
     },
     {
       "slug": "astra",
@@ -857,7 +857,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#astra"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/astra"
     },
     {
       "slug": "cyano",
@@ -893,7 +893,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#cyano"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/cyano"
     },
     {
       "slug": "gaea",
@@ -943,7 +943,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#gaea"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/gaea"
     },
     {
       "slug": "claris",
@@ -972,7 +972,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#claris"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/claris"
     },
     {
       "slug": "gran-thai",
@@ -1029,7 +1029,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#gran-thai"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/gran-thai"
     },
     {
       "slug": "singular",
@@ -1058,7 +1058,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#singular"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/singular"
     },
     {
       "slug": "riio",
@@ -1143,7 +1143,7 @@
           "valorTipo": "valor"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#riio"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/riio"
     },
     {
       "slug": "kronos",
@@ -1214,7 +1214,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#kronos"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/kronos"
     },
     {
       "slug": "oceana",
@@ -1257,7 +1257,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#oceana"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/oceana"
     },
     {
       "slug": "atlantico",
@@ -1300,7 +1300,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#atlantico"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/atlantico"
     },
     {
       "slug": "grand-quartier",
@@ -1364,7 +1364,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#grand-quartier"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/grand-quartier"
     },
     {
       "slug": "icon",
@@ -1407,7 +1407,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#icon"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/icon"
     },
     {
       "slug": "epic",
@@ -1471,7 +1471,7 @@
           "valorTipo": "100% vendido"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#epic"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/epic"
     },
     {
       "slug": "arte-wood",
@@ -1570,7 +1570,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#arte-wood"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/arte-wood"
     },
     {
       "slug": "arte-wave",
@@ -1620,7 +1620,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#arte-wave"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/arte-wave"
     },
     {
       "slug": "arte-design",
@@ -1684,7 +1684,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#arte-design"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/arte-design"
     },
     {
       "slug": "murano",
@@ -1713,7 +1713,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#murano"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/murano"
     },
     {
       "slug": "etehe",
@@ -1735,7 +1735,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#etehe"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/etehe"
     },
     {
       "slug": "arte-botanica",
@@ -1806,7 +1806,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#arte-botanica"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/arte-botanica"
     },
     {
       "slug": "niemeyer-360",
@@ -1828,7 +1828,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#niemeyer-360"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/niemeyer-360"
     },
     {
       "slug": "green-view",
@@ -1871,7 +1871,7 @@
           "valorTipo": "a partir de"
         }
       ],
-      "pagina": "https://apartamentos.lancamentobarra.com.br/#green-view"
+      "pagina": "https://apartamentos.lancamentobarra.com.br/green-view"
     }
   ]
 }
