@@ -646,7 +646,7 @@
   form.addEventListener("submit", async (ev) => {
     ev.preventDefault();
     const nome = form.nome.value.trim(), tel = form.telefone.value.replace(/\D/g, ""), email = form.email.value.trim();
-    const bad = { nome: nome.length < 2, telefone: tel.length < 10, email: !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) };
+    const bad = { nome: nome.length < 2, telefone: tel.length < 10, email: !!email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) };
     ["nome", "telefone", "email"].forEach((k) => form[k].closest(".field").querySelector(".err").hidden = !bad[k]);
     if (bad.nome || bad.telefone || bad.email) return;
 
@@ -658,6 +658,7 @@
       empreendimento: e ? e.nome + " " + e.assinatura : (ex && ex.nome) || "Busca geral",
       empreendimentoSlug: e ? e.slug : (ex && ex.slug) || "geral",
       tipologia: form.tipologia.value || "",
+      prazo: form.prazo.value || "",
       busca: (ex && ex.busca) || ultimaBusca,
       origem: utm.utm_source ? [utm.utm_source, utm.utm_medium, utm.utm_campaign].filter(Boolean).join(" / ") : "Site",
       utm,
@@ -675,6 +676,7 @@
       `*Lead do site · ${lead.empreendimentoSlug === "geral" ? "Atendimento geral" : lead.empreendimento}*`,
       lead.empreendimentoSlug === "geral" ? `Olá! Sou ${nome} e quero ajuda para encontrar um imóvel na Barra.` : `Olá! Sou ${nome} e tenho interesse no *${lead.empreendimento}*.`,
       lead.tipologia ? `Interesse: ${lead.tipologia}` : "",
+      lead.prazo ? `Pretendo comprar: ${lead.prazo.toLowerCase()}` : "",
       lead.busca ? `Busca no site: ${lead.busca}` : "",
       "Pode me enviar mais informações?"
     ].filter(Boolean);

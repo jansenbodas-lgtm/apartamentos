@@ -737,13 +737,23 @@ fbq('track', 'PageView');
           <span class="err" hidden>Informe um telefone com DDD.</span>
         </div>
         <div class="field">
-          <label for="f-email">E-mail</label>
-          <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="voce@email.com">
+          <label for="f-email">E-mail <span class="muted">(opcional)</span></label>
+          <input id="f-email" name="email" type="email" autocomplete="email" placeholder="voce@email.com">
           <span class="err" hidden>Informe um e-mail válido.</span>
         </div>
         <div class="field">
           <label for="f-tipo">Tipologia de interesse</label>
           <select id="f-tipo" name="tipologia"></select>
+        </div>
+        <div class="field">
+          <label for="f-prazo">Quando pretende comprar?</label>
+          <select id="f-prazo" name="prazo">
+            <option value="">Selecione</option>
+            <option>Nos próximos 3 meses</option>
+            <option>Em 3 a 12 meses</option>
+            <option>Em mais de 1 ano</option>
+            <option>Só pesquisando por enquanto</option>
+          </select>
         </div>
         <label class="check"><input type="checkbox" id="f-ok" checked> Aceito receber contato sobre este empreendimento por WhatsApp, telefone e e-mail.</label>
         <button class="btn btn-wa btn-block" type="submit" id="leadSubmit"></button>
