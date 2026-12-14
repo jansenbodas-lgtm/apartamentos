@@ -364,6 +364,7 @@
     return "lazer";
   }
 
+  const SEM_DISP = true; // não exibir unidades disponíveis nas páginas dos empreendimentos
   function renderEmp(e) {
     document.title = e.nome + " " + e.assinatura;
     if (e.soDisp && e.plantas) {
@@ -399,7 +400,7 @@
     app.innerHTML = `
       <div class="emp" style="--e-dark:${t.escuro};--e-acc:${t.acento};--e-cor:${e.cor}">
       <section class="e-hero">
-        <img class="e-hero-img" src="${esc(e.capa)}" alt="" fetchpriority="high">
+        <img class="e-hero-img" src="${esc(e.capa)}" alt="" fetchpriority="high"${e.capaPos ? ` style="object-position:${esc(e.capaPos)}"` : ""}>
         <div class="wrap e-hero-in">
           <a class="e-back" href="#inicio">← Todos os lançamentos</a>
           <span class="e-eyebrow">${esc(e.bairro)}</span>
@@ -459,16 +460,7 @@
             ${u.vendido ? `<button class="btn btn-ghost btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)} (lista de espera)">Avisar se surgir unidade</button>` : `<button class="btn e-btn-dark btn-block" type="button" data-lead="${e.slug}" data-tipo="${esc(u.nome)}">Quero esta planta</button>`}
           </article>`).join("")}
         </div>
-        ${(e.disponiveis || []).length ? `
-        <div class="e-avail">
-          <div class="e-avail-head">
-            <h3>Unidades disponíveis</h3>
-            <label class="e-avail-sel"><span>Escolha a planta</span>
-              <select id="dispSel">${dispOpts.map((o, k) => `<option value="${k}">${esc(o.t)} · ${o.n ? o.n + (o.n === 1 ? " disponível" : " disponíveis") : "100% vendido"}</option>`).join("")}</select>
-            </label>
-          </div>
-          <div id="dispBox"></div>
-        </div>` : ""}
+        <!-- lista de unidades disponíveis removida das páginas (pedido de 14/12/2026) -->
         ${p.urgencia ? `<div class="e-urgency"><div><b>Atenção</b><p>${esc(p.urgencia)}</p></div><button class="btn e-btn-dark" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Garantir condição atual</button></div>` : ""}
         <p class="note">Valores de referência, sujeitos a disponibilidade e alteração sem aviso.</p>
       </section>
@@ -538,7 +530,8 @@
     const sel = $("#dispSel"); if (sel) { sel.onchange = () => showDisp(+sel.value); showDisp(0); }
     const plDisp = (pl) => {
       const box = $("#plDisp"); if (!box) return;
-      if (!pl.disp && !pl.unid) { box.innerHTML = ""; box.hidden = true; return; }
+      // as páginas não mostram mais quais unidades estão disponíveis
+      if (SEM_DISP || (!pl.disp && !pl.unid)) { box.innerHTML = ""; box.hidden = true; return; }
       const ds = [].concat(pl.disp || []), us = pl.unid ? disp.filter((d) => pl.unid.includes(d.edificio + "|" + d.unidade)) : disp.filter((d) => ds.includes(d.tipologia));
       const n = us.length, rot = pl.unid ? (pl.unid.length === 1 ? "unidade " + pl.unid[0].split("|").reverse().join(" · ") : pl.unid.length + " unidades desta planta") : ds.join(" e ");
       const k = dispOpts.findIndex((o) => (pl.unid ? us.some((d) => d.tipologia === o.t) : ds.includes(o.t)) && o.n);
@@ -558,7 +551,7 @@
       plDisp(pl);
     };
     const rotDisp = (pl) => {
-      if (!pl.unid || !e.soDisp) return "";
+      if (SEM_DISP || !pl.unid || !e.soDisp) return "";
       const us = disp.filter((d) => pl.unid.includes(d.edificio + "|" + d.unidade)).map((d) => d.unidade + " · " + d.edificio.replace("Bloco ", "B"));
       return us.length ? us.slice(0, 2).join(", ") + (us.length > 2 ? " +" + (us.length - 2) : "") : "";
     };

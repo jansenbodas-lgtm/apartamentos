@@ -2880,11 +2880,12 @@ window.EMPREENDIMENTOS = [
         }
       ],
       "escassez": "Apenas 45 unidades em todo o condomínio, todas de frente para o mar.",
-      "urgencia": "Restam apenas 10 unidades disponíveis, prontas para visitar e morar.",
+      "urgencia": "Unidades prontas para visitar e morar, de frente para o mar. Consulte a disponibilidade com um consultor.",
       "fomo": "Imóveis novos de frente para o mar na Lúcio Costa praticamente não existem mais. Quando estas unidades forem vendidas, não haverá outras iguais.",
       "local": "Na Av. Lúcio Costa, 4.260, de frente para a Praia da Barra da Tijuca, em um trecho nobre da orla, com comércio, restaurantes e serviços da Barra por perto."
     },
-    "capa": "img/e/cyano/capa.webp",
+    "capa": "img/e/cyano/k00.webp",
+    "capaPos": "50% 28%",
     "localFoto": "img/e/cyano/local.webp",
     "plantas": [
       {
@@ -2916,6 +2917,11 @@ window.EMPREENDIMENTOS = [
       {
         "src": "img/e/cyano/k00.webp",
         "legenda": "Fachada na Av. Lúcio Costa, 4.260",
+        "cat": "fachada"
+      },
+      {
+        "src": "img/e/cyano/capa.webp",
+        "legenda": "Edifícios voltados para o mar",
         "cat": "fachada"
       },
       {
@@ -3244,7 +3250,7 @@ window.EMPREENDIMENTOS = [
           "d": "Apartamentos de 3 e 4 suítes e coberturas lineares de 4 suítes."
         }
       ],
-      "escassez": "Os gardens e as coberturas são poucos: restam apenas 16 gardens e 2 coberturas na tabela de dezembro.",
+      "escassez": "Os gardens e as coberturas são poucos e muito disputados.",
       "urgencia": "Entrega prevista para agosto de 2027: a entrada ainda pode ser parcelada até as chaves, nas condições da tabela de dezembro.",
       "fomo": "Condomínios com 10 mil m² de lazer são raros na Barra. Quem garante agora escolhe andar, bloco e posição antes dos outros.",
       "local": "Na Av. Evandro Lins e Silva, 335 (com acesso de pedestres pela Av. Afonso Arinos de Melo Franco, 300), entre a Praia da Barra e a Av. das Américas, com o Colégio pH a 1 minuto e o Shopping Downtown a 3 minutos."
@@ -3729,7 +3735,7 @@ window.EMPREENDIMENTOS = [
           "d": "Na tabela, 35% até as chaves em ato, mensais, semestrais e parcela única; 65% no financiamento."
         }
       ],
-      "escassez": "As upgardens de 3 suítes já estão 100% vendidas, e restam apenas 3 coberturas na tabela de dezembro.",
+      "escassez": "As upgardens de 3 suítes já estão 100% vendidas, e as coberturas são poucas.",
       "urgencia": "Lançamento com entrega prevista para outubro de 2028: quem compra agora parcela a entrada em 22 meses até as chaves.",
       "fomo": "Na fase de lançamento estão as melhores condições e a maior escolha de andar e vista. Depois, sobram as unidades que ninguém escolheu.",
       "local": "Na Av. Flamboyants da Península, no bairro planejado da Península, com áreas verdes e a Lagoa da Tijuca ao redor, ao lado do BarraShopping."
@@ -4217,7 +4223,7 @@ window.EMPREENDIMENTOS = [
           "d": "Lazer de resort com piscina de 50 m, cabanas privativas com piscina, spa, piano bar e quadra de tênis de saibro."
         }
       ],
-      "escassez": "Das 132 unidades, restam 80 apartamentos e 8 penthouses na tabela atual, e a penthouse de 1.042 m² é a única de 6 suítes disponível.",
+      "escassez": "São apenas 132 unidades na orla, e a penthouse de 1.042 m² é a única de 6 suítes do projeto.",
       "urgencia": "Tabela de outubro de 2026: 10% de ato, 22% em 33 mensais, parcela única e 2 anuais até as chaves e 65% no financiamento, em outubro de 2029.",
       "fomo": "Terrenos deste tamanho de frente para o mar da Barra não existem mais. É uma oportunidade única.",
       "local": "Na Av. Lúcio Costa, 4.900, entre os Postos 6 e 7, de frente para a Praia da Barra da Tijuca, em um dos trechos mais nobres da orla."
@@ -4531,7 +4537,7 @@ window.EMPREENDIMENTOS = [
           "d": "Verde preservado na porta de casa, com acesso ao clube da ABM."
         }
       ],
-      "escassez": "As coberturas lineares já estão 100% vendidas, e restam apenas 4 coberturas duplex e 7 upgardens na tabela de dezembro.",
+      "escassez": "As coberturas lineares já estão 100% vendidas, e as coberturas duplex e upgardens são poucas.",
       "urgencia": "Lançamento com entrega prevista para dezembro de 2029: entrada de 8% e o restante até as chaves em 30 mensais, anuais e parcela única; 55% no financiamento.",
       "fomo": "Na fase de lançamento estão as melhores condições e a maior escolha de andar e vista.",
       "local": "Na Av. Afonso Arinos de Melo Franco, 425, ao lado do Bosque Marapendi, com o Colégio pH, os shoppings Città América e Downtown e supermercados por perto."
@@ -4801,7 +4807,7 @@ window.EMPREENDIMENTOS = [
           "d": "Balsa pela Lagoa de Marapendi até a Praia da Reserva, com beach car e beach point no condomínio."
         }
       ],
-      "escassez": "Restam apenas 15 apartamentos na tabela de dezembro, e as coberturas lineares já estão 100% vendidas.",
+      "escassez": "As coberturas lineares já estão 100% vendidas e a disponibilidade é limitada.",
       "urgencia": "Tabela de dezembro de 2026: cerca de 42% de entrada e 58% financiados direto com a Patrimar, corrigidos pelo IPCA mais 1% ao mês (Tabela Price).",
       "fomo": "O primeiro empreendimento da Patrimar no Rio foi um dos maiores sucessos de vendas da Barra nos últimos anos.",
       "local": "Na Av. Ermanno Dallari, ao lado do Campo de Golfe Olímpico e perto da Av. das Américas, com o BRT em frente, o Vogue Square e a Escola Americana a 3 minutos e balsa pela Lagoa de Marapendi até a Praia da Reserva."
@@ -5152,7 +5158,7 @@ window.EMPREENDIMENTOS = [
           "d": "Balsa pela Lagoa de Marapendi até a Praia da Reserva, com beach car e beach point."
         }
       ],
-      "escassez": "Restam 24 unidades na tabela de dezembro, com apenas 3 coberturas lineares disponíveis.",
+      "escassez": "A disponibilidade é limitada, e as coberturas lineares são poucas.",
       "urgencia": "Tabela de dezembro de 2026: 40% de entrada e 60% financiados direto com a Patrimar, corrigidos pelo IPCA mais 1% ao mês (Tabela Price).",
       "fomo": "Depois do sucesso do Oceana Golf, o Atlântico Golf é o novo empreendimento da Patrimar na mesma região.",
       "local": "Na Av. Ermanno Dallari, em frente ao Campo de Golfe Olímpico e perto da Av. das Américas, com o BRT em frente, o Vogue Square e a Escola Americana a 3 minutos e balsa pela Lagoa de Marapendi até a Praia da Reserva."
@@ -5553,7 +5559,7 @@ window.EMPREENDIMENTOS = [
           "d": "Varandas voltadas para a Pedra Branca, a Pedra da Gávea e a lagoa."
         }
       ],
-      "escassez": "É o último quarteirão disponível do Rio2, e restam 385 unidades nas oito torres na tabela de dezembro.",
+      "escassez": "É o último quarteirão disponível do Rio2.",
       "urgencia": "Tabela de dezembro de 2026: entrada de 10%, mais 10% em 4 mensais (torres 1.000 a 4.000, entrega em maio de 2027) ou 20% em 17 mensais e 3 intermediárias (torres 5.000 a 8.000, entrega em julho de 2028), e o restante no financiamento.",
       "fomo": "Patrimar e Carvalho Hosken juntas no lançamento mais esperado do Rio2.",
       "local": "Na Rua Franz Weissman, 660, dentro do Rio2, na Barra Olímpica, com o Shopping Rio2 no bairro e perto do Parque Olímpico, da Jeunesse Arena, do Shopping Metropolitano e do Terminal Alvorada."
@@ -5933,7 +5939,7 @@ window.EMPREENDIMENTOS = [
           "d": "Tênis de saibro, piscina com jet swim, ring box, quadra de areia e gestão desportiva da Companhia Athletica."
         }
       ],
-      "escassez": "Restam apenas 17 unidades nas duas torres na tabela de dezembro.",
+      "escassez": "A disponibilidade nas duas torres é limitada.",
       "urgencia": "Tabela de dezembro de 2026, com entrega em novembro de 2027: 10% de entrada, 30% até as chaves em 3 mensais, 5 mensais e 1 intermediária, e 60% no financiamento.",
       "fomo": "Um ano para as chaves: é a fase de comprar na planta com prazo curto e entrar logo.",
       "local": "Na Av. Ermanno Dallari, 98, ao lado do Campo de Golfe Olímpico, com academia e hortifruti a pé, o Vogue Square a 750 m, o Zona Sul a 1,1 km e o Rio Design Barra a 2 km."
@@ -6287,7 +6293,7 @@ window.EMPREENDIMENTOS = [
           "d": "Na Av. Ermanno Dallari, com vista para a Pedra da Gávea, a Lagoa de Jacarepaguá e o golfe."
         }
       ],
-      "escassez": "As garden houses de 3 suítes e as coberturas duplex já estão 100% vendidas, e restam só 2 coberturas lineares.",
+      "escassez": "As garden houses de 3 suítes e as coberturas duplex já estão 100% vendidas, e as coberturas lineares são poucas.",
       "urgencia": "Tabela de dezembro de 2026, com entrega em março de 2029: 10% de entrada, 30% até as chaves em 24 mensais e 3 intermediárias, e 60% no financiamento.",
       "fomo": "No lançamento estão as melhores condições e a maior escolha de andar e vista.",
       "local": "Na Av. Ermanno Dallari, 200, a 600 m do Campo de Golfe Olímpico, com academia e hortifruti a pé, o Vogue Square a 750 m, o Zona Sul a 1,1 km e o Rio Design Barra a 2 km."
@@ -6577,7 +6583,7 @@ window.EMPREENDIMENTOS = [
           "d": "Plantas compactas e inteligentes, com administradora de unidades para locação tradicional ou por temporada."
         }
       ],
-      "escassez": "Restam 102 unidades nos quatro blocos na tabela de dezembro de 2026.",
+      "escassez": "A disponibilidade nos quatro blocos é limitada.",
       "urgencia": "Tabela de dezembro de 2026, direto com a construtora: 10% de sinal, 37,5% em 37 mensais, 47,5% em 6 intermediárias e 5% em parcela única em fevereiro de 2030, com reajuste pelo INCC.",
       "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
       "local": "Na Avenida Antônio Gallotti, 920, dentro do Cidade Arte, perto da Av. Eng. Carlos Carvalho e da Av. Abelardo Bueno, entre a Linha Amarela e a Transolímpica, a poucos minutos do Parque Olímpico, do Riocentro e da Praia da Barra."
@@ -7708,7 +7714,7 @@ window.EMPREENDIMENTOS = [
           "d": "Studios e double suítes com serviços de hotel e administradora de unidades para locação."
         }
       ],
-      "escassez": "Restam 32 unidades na tabela de dezembro de 2026.",
+      "escassez": "A disponibilidade é limitada na tabela de dezembro de 2026.",
       "urgencia": "Tabela de dezembro de 2026, direto com a construtora: 10% de sinal, 47,4% em 30 mensais, 32,6% em 5 intermediárias e 10% em parcela única em julho de 2029, com reajuste pelo INCC.",
       "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
       "local": "Dentro do Cidade Arte, na Barra Olímpica, perto da Av. Abelardo Bueno e da Av. Eng. Carlos Carvalho, a poucos minutos do Parque Olímpico, do Riocentro e da Praia da Barra."
@@ -8228,7 +8234,7 @@ window.EMPREENDIMENTOS = [
           "d": "Unidades compactas com serviços de hotel e administradora de unidades da Calper."
         }
       ],
-      "escassez": "Restam 40 unidades na tabela de dezembro de 2026.",
+      "escassez": "A disponibilidade é limitada na tabela de dezembro de 2026.",
       "urgencia": "Tabela de dezembro de 2026, direto com a construtora: 10% de sinal, 47,4% em 23 mensais, 32,6% em 4 intermediárias e 10% em parcela única em dezembro de 2028, com reajuste pelo INCC.",
       "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
       "local": "Dentro do Cidade Arte, na Barra Olímpica, perto da Av. Abelardo Bueno e da Av. Eng. Carlos Carvalho, a poucos minutos do Parque Olímpico, do Riocentro e da Praia da Barra."
@@ -10570,7 +10576,7 @@ window.EMPREENDIMENTOS = [
           "d": "Coworking, minimercado, lavanderia compartilhada, ônibus privativo até o metrô Jardim Oceânico e carrinho de golfe."
         }
       ],
-      "escassez": "Restam 14 unidades nos três blocos na tabela de dezembro de 2026.",
+      "escassez": "A disponibilidade nos três blocos é limitada.",
       "urgencia": "Tabela de dezembro de 2026, direto com a construtora. Bloco 1: 10% de sinal, 32,5% em 6 mensais, 32,5% em intermediária em março de 2027 e 25% em julho de 2027. Bloco 3: 75% de sinal e 25% em parcela única.",
       "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
       "local": "Na Barra Olímpica, com acesso pela Av. Salvador Allende e pela Estrada dos Bandeirantes, perto do Parque Olímpico, do Riocentro, do Shopping Metropolitano, da Transolímpica e da Linha Amarela."
@@ -11097,7 +11103,7 @@ window.EMPREENDIMENTOS = [
           "d": "Segurança integrada, comércio em todas as quadras e transporte até o metrô Jardim Oceânico."
         }
       ],
-      "escassez": "Restam 30 unidades nos quatro blocos na tabela de dezembro de 2026.",
+      "escassez": "A disponibilidade nos quatro blocos é limitada.",
       "urgencia": "Tabela de dezembro de 2026, direto com a construtora: 10% de sinal, 35% em 17 mensais, 30% em 3 intermediárias e 25% em parcela única em maio de 2028, com reajuste pelo INCC.",
       "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
       "local": "Na Avenida Antônio Gallotti, dentro do Cidade Arte, a 6 minutos do Parque Olímpico e do Centro Internacional Sarah, a 5 minutos da Av. Ayrton Senna e a 10 minutos da Transolímpica."
