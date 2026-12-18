@@ -718,7 +718,7 @@
       renderEmp(e);
       // ?ver=fotos|plantas|precos|lazer|localizacao (sitelinks dos anúncios): abre direto na seção
       const ver = verSecao; verSecao = "";
-      if (ver && /^[a-z]+$/.test(ver)) { setTimeout(() => { const s = document.getElementById(ver); if (s) s.scrollIntoView(); }, 60); return; }
+      if (ver && /^[a-z]+$/.test(ver)) { const ir = () => { const s = document.getElementById(ver); if (s) s.scrollIntoView(); }; setTimeout(ir, 60); setTimeout(ir, 700); return; }
     }
     else if (h === "crm") { location.href = "/admin"; return; }
     else {
