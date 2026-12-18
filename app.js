@@ -426,7 +426,7 @@
         <div class="e-wants">${(p.desejos || []).map((d) => `<article class="e-want"><h3>${esc(d.t)}</h3><p>${esc(d.d)}</p></article>`).join("")}</div>
       </section>
 
-      <section class="e-gallery-band">
+      <section class="e-gallery-band" id="fotos">
         <div class="wrap e-section">
           <div class="e-head e-head-row">
             <div><span class="e-kicker e-kicker-light">Galeria</span><h2>Conheça cada espaço</h2></div>
@@ -467,7 +467,7 @@
 
 
       ${(e.plantas || []).length ? `
-      <section class="e-plans-band">
+      <section class="e-plans-band" id="plantas">
         <div class="wrap e-section">
           <div class="e-head e-head-row">
             <div><span class="e-kicker">Plantas</span><h2>Escolha a planta ideal para você</h2></div>
@@ -485,7 +485,7 @@
           </div>
         </div>
       </section>` : ""}
-      ${(e.lazer || []).length ? `<section class="wrap e-section">
+      ${(e.lazer || []).length ? `<section class="wrap e-section" id="lazer">
         <div class="e-head">
           <span class="e-kicker">Lazer</span>
           <h2>${e.lazer.length} espaços para viver o condomínio</h2>
@@ -493,7 +493,7 @@
         <ul class="e-lazer">${e.lazer.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
       </section>` : ""}
 
-      <section class="wrap e-section">
+      <section class="wrap e-section" id="localizacao">
         ${e.localFoto ? `<figure class="e-loc-photo"><img src="${esc(e.localFoto)}" alt="Região do ${esc(e.nome)}" loading="lazy"><figcaption>${esc(e.bairro)}</figcaption></figure>` : ""}
         <div class="e-loc">
           <div class="e-loc-txt">
@@ -706,6 +706,7 @@
   let silent = false;
   function setHash(h) { if (currentRoute() === h) return; silent = true; location.hash = h; }
 
+  let verSecao = (() => { try { return new URLSearchParams(location.search).get("ver") || ""; } catch (_) { return ""; } })();
   function route() {
     if (silent) { silent = false; return; }
     const h = currentRoute();
@@ -713,7 +714,12 @@
     closeLead();
     const e = empBySlug(h);
     contarRota(h, e);
-    if (e) renderEmp(e);
+    if (e) {
+      renderEmp(e);
+      // ?ver=fotos|plantas|precos|lazer|localizacao (sitelinks dos anúncios): abre direto na seção
+      const ver = verSecao; verSecao = "";
+      if (ver && /^[a-z]+$/.test(ver)) { setTimeout(() => { const s = document.getElementById(ver); if (s) s.scrollIntoView(); }, 60); return; }
+    }
     else if (h === "crm") { location.href = "/admin"; return; }
     else {
       parseHomeHash(h); renderHome();
