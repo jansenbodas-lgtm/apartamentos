@@ -285,7 +285,7 @@
           <div class="empty">
             <h3>Nenhum empreendimento nesta opção agora</h3>
             <p class="muted">Fale com um consultor: novos lançamentos chegam toda semana.</p>
-            <button class="btn btn-wa" type="button" data-lead="geral">${ICON.wa} Falar no WhatsApp</button>
+            <button class="btn btn-wa" type="button" data-lead="geral">${ICON.wa} Falar com um consultor</button>
           </div>`}
         <p class="note">Valores "a partir de" são referência e podem mudar sem aviso. Imagens ilustrativas.</p>
       </section>
@@ -411,7 +411,7 @@
             <div class="e-price"><small>${minPreco(e) == null ? "Valores" : "Unidades a partir de"}</small><b>${minPreco(e) == null ? "Sob consulta" : brl(minPreco(e))}</b><small>${esc(tipos)}</small></div>
             <div class="e-hero-cta">
               <button class="btn e-btn-acc" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela e plantas</button>
-              <button class="btn btn-wa" type="button" data-lead="${e.slug}">${ICON.wa} WhatsApp</button>
+              <button class="btn btn-wa" type="button" data-lead="${e.slug}">Consultar unidades</button>
             </div>
           </div>
           ${p.escassez ? `<p class="e-scarcity"><span class="dot"></span>${esc(p.escassez)}</p>` : ""}
@@ -516,13 +516,13 @@
           <h2>${esc(p.fomo || "Fale com um consultor e garanta a sua unidade.")}</h2>
           <div class="e-hero-cta">
             <button class="btn e-btn-acc" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela e plantas</button>
-            <button class="btn btn-wa" type="button" data-lead="${e.slug}">${ICON.wa} Falar no WhatsApp</button>
+            <button class="btn btn-wa" type="button" data-lead="${e.slug}">Consultar unidades</button>
           </div>
           <p class="e-final-small">Realização: ${esc(e.incorporadora)}</p>
         </div>
       </section>
       </div>
-      <div class="mobile-cta"><button class="btn btn-wa btn-block" type="button" data-lead="${e.slug}">${ICON.wa} Falar no WhatsApp</button></div>`;
+      <div class="mobile-cta"><button class="btn btn-wa btn-block" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela e unidades disponíveis</button></div>`;
     document.body.classList.add("has-mobile-cta");
     bindLeadButtons();
     setupCarousel(fotos);
@@ -607,25 +607,50 @@
     app.querySelectorAll("[data-lead]").forEach((b) => b.onclick = () => openLead(b.dataset.lead, b.dataset.tipo || ""));
   }
 
+  // título da janela conforme o botão clicado: a pessoa recebe algo em troca dos dados
+  function tituloLead(e, tipo, extra) {
+    if (extra && extra.busca && /imo/.test(location.hash + (extra.slug || ""))) return "Receber minha simulação";
+    if (/lista de espera/.test(tipo)) return "Avisar quando surgir unidade";
+    if (tipo === "Plantas completas") return "Receber todas as plantas";
+    if (!e) return extra && extra.nome ? "Receber valores e condições" : "Receber lançamentos para o seu perfil";
+    if (tipo && tipo !== "Tabela de preços") return "Receber valores desta opção";
+    return "Receber tabela atualizada e unidades disponíveis";
+  }
+  function passoLead(n) {
+    $("#leadStep1").hidden = n !== 1; $("#leadStep2").hidden = n !== 2;
+    setTimeout(() => (n === 1 ? form.querySelector(".lf-opt") : $("#f-nome")).focus(), 30);
+  }
   function openLead(slug, tipo, extra) {
     const e = empBySlug(slug);
-    if (e) contar([{ t: "contato", slug: e.slug }]);
-    leadCtx = { e, tipo, extra: extra || null };
+    const cslug = e ? e.slug : "geral";
+    contar([{ t: "contato", slug: cslug }]);
+    leadCtx = { e, tipo, extra: extra || null, slug: cslug, digitou: false };
     $("#leadEyebrow").textContent = e ? e.nome + " " + e.assinatura : (extra && extra.nome) || "Atendimento";
-    $("#leadTitle").textContent = tipo === "Tabela de preços" ? "Receber tabela de preços" : "Falar no WhatsApp";
-    $("#leadIntro").textContent = e ? "Deixe seus dados e um consultor do " + e.nome + " responde no WhatsApp em instantes." : "Deixe seus dados e um consultor responde no WhatsApp.";
-    const opts = e ? e.unidades.map((u) => u.nome) : TIPOS.map((t) => t.label);
-    if (tipo && !opts.includes(tipo) && tipo !== "Tabela de preços" && tipo !== "Plantas completas") opts.unshift(tipo);
-    $("#f-tipo").innerHTML = `<option value="">Ainda não sei</option>` + opts.map((o) => `<option ${o === tipo ? "selected" : ""}>${esc(o)}</option>`).join("");
-    $("#leadSubmit").innerHTML = ICON.wa + " Continuar para o WhatsApp";
+    $("#leadTitle").textContent = tituloLead(e, tipo, extra);
+    $("#leadIntro").textContent = "Responda e receba em seguida no seu WhatsApp.";
+    $("#f-tipo").value = tipo && tipo !== "Tabela de preços" && tipo !== "Plantas completas" ? tipo : "";
+    $("#f-prazo").value = "";
+    form.querySelectorAll(".lf-opt").forEach((o) => o.setAttribute("aria-pressed", "false"));
+    $("#leadSubmit").innerHTML = ICON.wa + " Receber no WhatsApp";
     $("#leadSubmit").disabled = false;
     form.hidden = false; $("#leadOk").hidden = true;
     form.querySelectorAll(".err").forEach((x) => x.hidden = true);
     const saved = ls.get("leadDraft", {});
-    ["nome", "telefone", "email"].forEach((k) => { if (saved[k] && !form[k].value) form[k].value = saved[k]; });
+    ["nome", "telefone"].forEach((k) => { if (saved[k] && !form[k].value) form[k].value = saved[k]; });
     modal.hidden = false;
-    setTimeout(() => $("#f-nome").focus(), 30);
+    passoLead(1);
   }
+  form.querySelectorAll(".lf-opt").forEach((o) => o.onclick = () => {
+    form.querySelectorAll(".lf-opt").forEach((x) => x.setAttribute("aria-pressed", String(x === o)));
+    $("#f-prazo").value = o.dataset.prazo;
+    if (leadCtx) contar([{ t: "form_prazo", slug: leadCtx.slug }]);
+    passoLead(2);
+  });
+  $("#leadBack").onclick = () => passoLead(1);
+  // funil do formulário (só contagem, sem dados pessoais): começou a digitar nome ou telefone
+  ["#f-nome", "#f-tel"].forEach((sel) => $(sel).addEventListener("input", () => {
+    if (leadCtx && !leadCtx.digitou) { leadCtx.digitou = true; contar([{ t: "form_dados", slug: leadCtx.slug }]); }
+  }));
   function closeLead() { modal.hidden = true; }
   $("#leadClose").onclick = closeLead;
   modal.addEventListener("click", (ev) => { if (ev.target === modal) closeLead(); });
@@ -638,10 +663,11 @@
 
   form.addEventListener("submit", async (ev) => {
     ev.preventDefault();
-    const nome = form.nome.value.trim(), tel = form.telefone.value.replace(/\D/g, ""), email = form.email.value.trim();
-    const bad = { nome: nome.length < 2, telefone: tel.length < 10, email: !!email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) };
-    ["nome", "telefone", "email"].forEach((k) => form[k].closest(".field").querySelector(".err").hidden = !bad[k]);
-    if (bad.nome || bad.telefone || bad.email) return;
+    if (!form.prazo.value) return passoLead(1);
+    const nome = form.nome.value.trim(), tel = form.telefone.value.replace(/\D/g, ""), email = "";
+    const bad = { nome: nome.length < 2, telefone: tel.length < 10 || tel.length > 11 };
+    ["nome", "telefone"].forEach((k) => form[k].closest(".field").querySelector(".err").hidden = !bad[k]);
+    if (bad.nome || bad.telefone) { contar([{ t: "form_erro", slug: leadCtx.slug }]); return; }
 
     const e = leadCtx.e, ex = leadCtx.extra;
     const lead = {
@@ -660,7 +686,7 @@
       aceiteContato: $("#f-ok").checked,
       status: "Novo"
     };
-    ls.set("leadDraft", { nome, telefone: lead.telefone, email });
+    ls.set("leadDraft", { nome, telefone: lead.telefone });
     const btn = $("#leadSubmit"); btn.disabled = true; btn.textContent = "Enviando…";
     anunciosLead(lead);
     try { await Store.add(lead); } catch (err) { console.warn(err); }

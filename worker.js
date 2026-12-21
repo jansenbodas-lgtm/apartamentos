@@ -93,7 +93,7 @@ async function crmOnline(env) {
 }
 
 /* ---------- Acessos (contadores por dia, sem dados pessoais) ---------- */
-const TIPOS_ACESSO = ["visita", "pagina", "produto", "contato", "imovometro", "imo_contato"];
+const TIPOS_ACESSO = ["visita", "pagina", "produto", "contato", "imovometro", "imo_contato", "form_prazo", "form_dados", "form_erro"];
 // "lead" (formulário enviado) é contado pelo servidor, em POST /api/leads
 async function contarLead(env, slug) {
   try {
