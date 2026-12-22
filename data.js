@@ -77,7 +77,7 @@ window.EMPREENDIMENTOS = [
     incorporadora: "RJZ Cyrela e Leblon Realty",
     bairro: "Barra Olímpica · Cidade Jardim",
     endereco: "Av. Vice-Presidente José Alencar, 1.245 – Barra Olímpica, Rio de Janeiro",
-    chamada: "Studios, sala e quarto e 3 quartos dentro do bairro planejado Cidade Jardim, com pool houses debruçadas no Parque Linear.",
+    chamada: "Sala e quarto e 3 quartos dentro do bairro planejado Cidade Jardim, com pool houses debruçadas no Parque Linear.",
     descricao: "Dois edifícios (Boulevard e Park) num terreno de 14.664 m², com 6 mil m² de lazer e acesso a toda a estrutura do Cidade Jardim: parques, ciclovias, 5 quadras de tênis, campos society e a Jardineira que leva os moradores à praia todos os dias. Unidades compactas e eficientes, pensadas também para quem investe.",
     cor: "#2F6B4F",
     tema: {"escuro": "#1F3D2E", "acento": "#D2BC86"},
@@ -94,17 +94,17 @@ window.EMPREENDIMENTOS = [
                 },
                 {
                       "t": "Compacto, eficiente e rentável",
-                      "d": "Studios, opção sala e quarto e plantas de 3 quartos pensados para morar bem ou alugar com facilidade."
+                      "d": "Opção sala e quarto e plantas de 3 quartos pensadas para morar bem ou alugar com facilidade."
                 }
           ],
           "escassez": "Apenas dois edifícios dentro do bairro planejado mais desejado da Barra Olímpica.",
-          "urgencia": "Os studios são a tipologia mais procurada por investidores e costumam sair primeiro na tabela de lançamento.",
+          "urgencia": "Os studios e os 2 quartos já estão 100% vendidos. Há opções de sala e quarto e de 3 quartos.",
           "fomo": "Quem comprou no início do Cidade Jardim viu o bairro se valorizar a cada novo empreendimento. A próxima etapa começa agora.",
           "local": "No coração do Cidade Jardim, na Barra Olímpica: um bairro planejado com segurança, áreas verdes e transporte próprio para a praia, a poucos minutos do Shopping Metropolitano e do BarraShopping."
     },
     capa: "img/e/in-the-park/capa.webp",
     localFoto: "img/e/in-the-park/local.webp",
-    plantas: [{"src": "img/e/in-the-park/planta-0.webp", "tipo": "Studio ou sala e quarto"}, {"src": "img/e/in-the-park/planta-1.webp", "tipo": "Studio ou sala e quarto"}],
+    plantas: [{"src": "img/e/in-the-park/planta-0.webp", "tipo": "Sala e quarto ou studio (100% vendido)"}, {"src": "img/e/in-the-park/planta-1.webp", "tipo": "Sala e quarto ou studio (100% vendido)"}],
     galeria: [
       {"src": "img/e/in-the-park/00.webp", "legenda": "Acesso", "cat": "fachada"},
       {"src": "img/e/in-the-park/01.webp", "legenda": "Cidade Jardim ao entardecer", "cat": "vista"},
@@ -128,9 +128,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["6 mil m² de lazer", "Bairro planejado", "Airbnb-friendly", "Transporte para metrô e praia"],
     unidades: [
-      { tipo: "studio", nome: "Studio", area: "33 m²", preco: 455389 },
-      { tipo: "1q", nome: "Sala e quarto", area: "36 m²", preco: 477068 },
-      { tipo: "3q", nome: "3 quartos", area: "64 a 65 m²", preco: 770727 },
+      { tipo: "studio", nome: "Studio", area: "33 m²", preco: null, vendido: true },
+      { tipo: "1q", nome: "Sala e quarto", area: "36 m²", preco: 453215 },
+      { tipo: "3q", nome: "3 quartos", area: "64 a 65 m²", preco: 732191 },
       { tipo: "2q", nome: "2 quartos", area: "54 a 55 m²", preco: null, vendido: true }
     ],
     lazer: [
@@ -208,10 +208,10 @@ window.EMPREENDIMENTOS = [
     destaques: ["5.254 m² de lazer", "Rooftop sky lounge", "Gardens e coberturas", "BRT a 1 min"],
     unidades: [
       { tipo: "2q", nome: "2 quartos", area: "63 a 70 m²", preco: null, vendido: true },
-      { tipo: "3q", nome: "3 quartos", area: "83 a 84 m²", preco: 939904 },
-      { tipo: "4q", nome: "4 quartos", area: "100 a 118 m²", preco: 1095263 },
-      { tipo: "garden", nome: "Garden 2 suítes e 4 quartos", area: "106 a 184 m²", preco: 983755 },
-      { tipo: "cobertura", nome: "Cobertura duplex", area: "126 a 199 m²", preco: 1479265 }
+      { tipo: "3q", nome: "3 quartos", area: "83 a 84 m²", preco: 911707 },
+      { tipo: "4q", nome: "4 quartos", area: "100 a 118 m²", preco: 1062405 },
+      { tipo: "garden", nome: "Garden 2 suítes e 4 quartos", area: "106 a 184 m²", preco: 954242 },
+      { tipo: "cobertura", nome: "Cobertura duplex", area: "126 a 199 m²", preco: 1434887 }
     ],
     lazer: [
       "Piscina adulto raia 25 m", "Piscina com deck molhado", "Piscina infantil", "Pool house",
@@ -240,7 +240,7 @@ window.EMPREENDIMENTOS = [
     incorporadora: "RJZ Cyrela e J. Safra Properties",
     bairro: "Barra da Tijuca · Park Design by EDSA",
     endereco: "Via 4 do PAA 8997, 1.500 – Barra da Tijuca, Rio de Janeiro",
-    chamada: "3 e 4 quartos, gardens e coberturas em 55 mil m² de terreno para apenas 152 unidades.",
+    chamada: "4 quartos, gardens e coberturas em 55 mil m² de terreno para apenas 152 unidades.",
     descricao: "Parque privativo de 7.700 m² assinado pela EDSA (Atlantis, Madinat Jumeirah), área preservada in natura com mais de 19 mil m² e 11 mil m² de lazer com piscina de raia de 50 m, aqua park e cabanas privativas. Quatro edifícios (Breeze, Sky, Air e Wind) com plantas de 132 m² a 345 m².",
     cor: "#3E5A4A",
     tema: {"escuro": "#24332B", "acento": "#CFA67C"},
@@ -293,9 +293,9 @@ window.EMPREENDIMENTOS = [
     destaques: ["Apenas 152 unidades", "Parque privativo de 7.700 m²", "Piscina de 50 m", "19 mil m² preservados"],
     unidades: [
       { tipo: "3q", nome: "3 quartos", area: "132 a 133 m²", preco: null, vendido: true },
-      { tipo: "4q", nome: "4 quartos", area: "172 m²", preco: 3186151 },
-      { tipo: "garden", nome: "Garden 3 e 4 quartos", area: "228 a 288 m²", preco: 2943430 },
-      { tipo: "cobertura", nome: "Cobertura duplex 4 suítes", area: "311 m²", preco: 5350857 }
+      { tipo: "4q", nome: "4 quartos", area: "172 m²", preco: 3026843 },
+      { tipo: "garden", nome: "Garden 3 e 4 quartos", area: "228 a 288 m²", preco: 2796258 },
+      { tipo: "cobertura", nome: "Cobertura duplex 4 suítes", area: "311 m²", preco: 5083314 }
     ],
     lazer: [
       "Parque privativo by EDSA", "Área preservada in natura", "Piscina de raia 50 m",
@@ -373,10 +373,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Vista para o mar", "170 unidades", "Engenharia com Porsche Consulting", "Recarga para carro elétrico"],
     unidades: [
-      { tipo: "2q", nome: "2 quartos / 2 suítes", area: "84 a 88 m²", preco: 2314381 },
-      { tipo: "3q", nome: "3 quartos e 3 suítes", area: "128 a 146 m²", preco: 3321273 },
-      { tipo: "4q", nome: "4 quartos / 4 suítes", area: "225 a 246 m²", preco: 8165194 },
-      { tipo: "cobertura", nome: "Cobertura linear", area: "186 m²", preco: 5498824 }
+      { tipo: "2q", nome: "2 quartos / 2 suítes", area: "84 a 88 m²", preco: 2198662 },
+      { tipo: "3q", nome: "3 quartos e 3 suítes", area: "128 a 146 m²", preco: 3194972 },
+      { tipo: "4q", nome: "4 quartos / 4 suítes", area: "225 a 246 m²", preco: 7462600 },
+      { tipo: "cobertura", nome: "Cobertura linear", area: "186 m²", preco: 4948942 }
     ],
     lazer: [
       "Piscina adulto", "Piscina infantil", "Spa", "Massagem", "Fitness", "Coupé Bar",
@@ -400,7 +400,7 @@ window.EMPREENDIMENTOS = [
     incorporadora: "RJZ Cyrela",
     bairro: "Barra da Tijuca · Av. Cândido Portinari",
     endereco: "Av. Cândido Portinari, 170 – Barra da Tijuca, Rio de Janeiro",
-    chamada: "3 e 4 quartos e coberturas em um lazer de água inspirado nos beach clubs internacionais.",
+    chamada: "3 e 4 quartos em um lazer de água inspirado nos beach clubs internacionais.",
     descricao: "Quatro edifícios (Navagio, Tulum, Sancho e Venice) com arquitetura de Carlos Rossi e paisagismo de Benedito Abbud. O coração do projeto são as piscinas que se espalham entre ilhas de vegetação: piscina de 50 m, prainha, acqua play e pool houses com piscina própria.",
     cor: "#2E7C8C",
     tema: {"escuro": "#1E2A2E", "acento": "#CDA86E"},
@@ -421,7 +421,7 @@ window.EMPREENDIMENTOS = [
                 }
           ],
           "escassez": "Quatro edifícios com plantas de 3 e 4 quartos e coberturas de até 378 m².",
-          "urgencia": "As coberturas são poucas por edifício e são as primeiras a ser reservadas.",
+          "urgencia": "As coberturas já estão 100% vendidas. Há opções de 3 e 4 quartos.",
           "fomo": "Um lazer de água desse tamanho não cabe em qualquer terreno. Quando ele for vendido, não haverá outro igual por perto.",
           "local": "Na Av. Cândido Portinari, 170, Barra da Tijuca, com acesso fácil à Av. das Américas, ao Parque Olímpico, a shoppings e colégios."
     },
@@ -451,8 +451,8 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Piscina de 50 m", "Pool houses com piscina", "Paisagismo Benedito Abbud", "Quadra de tênis"],
     unidades: [
-      { tipo: "3q", nome: "3 quartos", area: "124 a 126 m²", preco: 1889652 },
-      { tipo: "4q", nome: "4 quartos", area: "188 a 191 m²", preco: 2905295 },
+      { tipo: "3q", nome: "3 quartos", area: "124 a 126 m²", preco: 1747928 },
+      { tipo: "4q", nome: "4 quartos", area: "188 a 191 m²", preco: 2687398 },
       { tipo: "cobertura", nome: "Cobertura", area: "184 a 378 m²", preco: null, vendido: true }
     ],
     lazer: [
@@ -478,7 +478,7 @@ window.EMPREENDIMENTOS = [
     incorporadora: "Carvalho Hosken e RJZ Cyrela",
     bairro: "Barra Olímpica · Cidade Jardim",
     endereco: "Cidade Jardim, Av. Embaixador Abelardo Bueno – Barra Olímpica, Rio de Janeiro",
-    chamada: "Apartamentos de 4 suítes e coberturas com piscina de até 343 m² no bairro planejado Cidade Jardim.",
+    chamada: "Apartamentos de 4 suítes no bairro planejado Cidade Jardim.",
     descricao: "Condomínio de alto padrão dentro do Cidade Jardim, ao lado do Shopping Metropolitano. Lobbies monumentais, piscina estrelada de 50 m com iluminação noturna, spa com hidromassagem e saunas, salões por faixa etária e concierge. Todas as coberturas têm piscina.",
     cor: "#B08D3E",
     tema: {"escuro": "#3B3220", "acento": "#D8B65A"},
@@ -498,7 +498,7 @@ window.EMPREENDIMENTOS = [
                       "d": "Iluminação noturna, spa com saunas e concierge."
                 }
           ],
-          "escassez": "Coberturas com piscina no Cidade Jardim são raras e de alta procura.",
+          "escassez": "As coberturas com piscina já estão 100% vendidas. Há opções de 4 suítes.",
           "urgencia": "Unidades disponíveis variam a cada semana. Consulte hoje a disponibilidade.",
           "fomo": "Morar ao lado do Shopping Metropolitano, num bairro planejado, com 4 suítes: quem conhece não quer outra coisa.",
           "local": "No Cidade Jardim, na Barra Olímpica, ao lado do Shopping Metropolitano, com parques, ciclovias e quadras do bairro planejado."
@@ -529,7 +529,7 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["4 suítes", "Coberturas com piscina", "Piscina de 50 m", "Ao lado do Shopping Metropolitano"],
     unidades: [
-      { tipo: "4q", nome: "4 suítes", area: "143 a 146 m²", preco: 1541218 },
+      { tipo: "4q", nome: "4 suítes", area: "143 a 146 m²", preco: 1472807 },
       { tipo: "cobertura", nome: "Cobertura com piscina", area: "294 a 343 m²", preco: null, vendido: true }
     ],
     lazer: [
@@ -603,9 +603,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Pronto para morar", "Shopping Metropolitano a 3 min", "Gardens com quintal", "3 condomínios"],
     unidades: [
-      { tipo: "2q",     nome: "2 quartos",           area: "41 a 43 m²", preco: 336982 },
-      { tipo: "2q",     nome: "2 quartos com suíte", area: "45 m²",      preco: 452699 },
-      { tipo: "garden", nome: "Garden 2 quartos",    area: "64 a 86 m²", preco: 405865 }
+      { tipo: "2q", nome: "2 quartos", area: "41 a 43 m²", preco: 326873 },
+      { tipo: "2q", nome: "2 quartos com suíte", area: "45 m²", preco: 439118 },
+      { tipo: "garden", nome: "Garden 2 quartos", area: "64 a 86 m²", preco: 393689 }
     ],
     lazer: [
       "Alameda de acesso", "Piscina adulto 25 m", "Deck molhado", "Solarium",
@@ -679,9 +679,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Mais de 1.300 m² de lazer", "Vista para a Pedra Branca", "Opções garden", "Parque Olímpico a 7 min"],
     unidades: [
-      { tipo: "2q", nome: "2 quartos (com ou sem suíte)", area: "37 a 44 m²", preco: 332737 },
-      { tipo: "3q", nome: "3 quartos com suíte", area: "56 m²", preco: 489630 },
-      { tipo: "garden", nome: "Garden 2 e 3 quartos", area: "59 a 85 m²", preco: 505102 }
+      { tipo: "2q", nome: "2 quartos (com ou sem suíte)", area: "37 a 44 m²", preco: 322755 },
+      { tipo: "3q", nome: "3 quartos com suíte", area: "56 m²", preco: 474941 },
+      { tipo: "garden", nome: "Garden 2 e 3 quartos", area: "59 a 85 m²", preco: 489949 }
     ],
     lazer: [
       "Pórtico de acesso", "Piscina adulto raia 25 m", "Piscina infantil", "Pool lounge & barbecue",
@@ -725,14 +725,14 @@ window.EMPREENDIMENTOS = [
                       "d": "Toda a estrutura do Cidade Jardim, com transporte para o metrô."
                 }
           ],
-          "escassez": "Os studios com garden são poucos e os mais disputados por investidores.",
+          "escassez": "Os gardens disponíveis são de 1 e 2 quartos, com 52 a 88 m².",
           "urgencia": "Quem entra na fase de lançamento compra pelo menor valor e captura a valorização até as chaves.",
           "fomo": "Cada mês sem um imóvel gerando renda é um mês de aluguel que poderia ser seu.",
           "local": "Na Av. Vice-Presidente José Alencar, 1.305, no Cidade Jardim, com transporte exclusivo para o metrô e perto do Shopping Metropolitano e do BarraShopping."
     },
     capa: "img/e/on-resort/capa.webp",
     localFoto: "img/e/on-resort/local.webp",
-    plantas: [{"src": "img/e/on-resort/planta-0.webp", "tipo": "Garden studio ou 1 quarto"}, {"src": "img/e/on-resort/planta-1.webp", "tipo": "Garden studio ou 1 quarto"}, {"src": "img/e/on-resort/planta-2.webp", "tipo": "Studio"}, {"src": "img/e/on-resort/planta-3.webp", "tipo": "Studio ou 1 quarto"}],
+    plantas: [{"src": "img/e/on-resort/planta-0.webp", "tipo": "Garden 1 quarto ou studio (100% vendido)"}, {"src": "img/e/on-resort/planta-1.webp", "tipo": "Garden 1 quarto ou studio (100% vendido)"}, {"src": "img/e/on-resort/planta-2.webp", "tipo": "Studio"}, {"src": "img/e/on-resort/planta-3.webp", "tipo": "Studio ou 1 quarto"}],
     galeria: [
       {"src": "img/e/on-resort/00.webp", "legenda": "Acesso", "cat": "fachada"},
       {"src": "img/e/on-resort/01.webp", "legenda": "Lobby", "cat": "fachada"},
@@ -756,10 +756,10 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Mais de 5 mil m² de lazer", "Ideal para investir", "Locação por temporada", "Bairro planejado"],
     unidades: [
-      { tipo: "studio", nome: "Studio", area: "33 a 34 m²", preco: 397604 },
-      { tipo: "1q", nome: "1 quarto", area: "39 a 41 m²", preco: 490428 },
-      { tipo: "2q", nome: "2 quartos", area: "59 a 61 m²", preco: 695008 },
-      { tipo: "garden", nome: "Garden studio, 1 e 2 quartos", area: "52 a 93 m²", preco: 542536 }
+      { tipo: "studio", nome: "Studio", area: "33 a 34 m²", preco: 389257 },
+      { tipo: "1q", nome: "1 quarto", area: "39 m²", preco: 509053 },
+      { tipo: "2q", nome: "2 quartos", area: "59 a 61 m²", preco: 663993 },
+      { tipo: "garden", nome: "Garden 1 e 2 quartos", area: "52 a 88 m²", preco: 522699 }
     ],
     lazer: [
       "Piscina de raia de 25 m", "Piscinas com deck", "Pool bar", "Spa", "Fitness", "Coworking",
@@ -784,7 +784,7 @@ window.EMPREENDIMENTOS = [
     incorporadora: "RJZ Cyrela",
     bairro: "Barra da Tijuca · Av. Rosauro Estellita",
     endereco: "Av. Rosauro Estellita, 155 – Barra da Tijuca, Rio de Janeiro",
-    chamada: "3 e 4 quartos e coberturas lineares ao lado do campo de golfe, com balsa até a Praia da Barra.",
+    chamada: "3 e 4 quartos ao lado do campo de golfe, com balsa até a Praia da Barra.",
     descricao: "Quatro edifícios (North, South, East e West) com 204 unidades num terreno de 17.080 m². Os moradores atravessam a Lagoa de Marapendi de balsa até a praia e têm shuttle exclusivo até o metrô Jardim Oceânico. Lazer com piscina recreativa de 25 m, aqua play, pool house com sauna e quadras.",
     cor: "#7A5A66",
     tema: {"escuro": "#3E2C33", "acento": "#D7AEB4"},
@@ -804,8 +804,8 @@ window.EMPREENDIMENTOS = [
                       "d": "Transporte exclusivo até a estação Jardim Oceânico."
                 }
           ],
-          "escassez": "Apenas 204 unidades em quatro edifícios, com poucas coberturas lineares.",
-          "urgencia": "As coberturas e as plantas de 4 quartos com vista para o golfe concentram a procura.",
+          "escassez": "Apenas 204 unidades em quatro edifícios.",
+          "urgencia": "As coberturas lineares já estão 100% vendidas. Há opções de 3 e 4 quartos.",
           "fomo": "Morar entre o golfe e a praia é um privilégio de poucos endereços. Quem fica de fora vê pela janela dos outros.",
           "local": "Na Av. Rosauro Estellita, 155, Barra da Tijuca, ao lado do Riserva Golf, com balsa para a Praia da Barra pela Lagoa de Marapendi e shuttle até o metrô Jardim Oceânico."
     },
@@ -836,8 +836,8 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Ao lado do campo de golfe", "Balsa até a praia", "Shuttle para o metrô", "204 unidades"],
     unidades: [
-      { tipo: "3q", nome: "3 quartos", area: "121 a 124 m²", preco: 1905876 },
-      { tipo: "4q", nome: "4 quartos", area: "185 a 188 m²", preco: 2821275 },
+      { tipo: "3q", nome: "3 quartos", area: "124 m²", preco: 1818547 },
+      { tipo: "4q", nome: "4 quartos", area: "188 m²", preco: 2823497 },
       { tipo: "cobertura", nome: "Cobertura linear", area: "180 a 372 m²", preco: null, vendido: true }
     ],
     lazer: [
@@ -863,7 +863,7 @@ window.EMPREENDIMENTOS = [
     incorporadora: "RJZ Cyrela",
     bairro: "Barra da Tijuca · Praia da Barra",
     endereco: "Barra da Tijuca, com vista para a Praia da Barra – Rio de Janeiro",
-    chamada: "2 a 4 suítes, gardens e coberturas com design Yoo Studio e vista para a Praia da Barra.",
+    chamada: "4 suítes e gardens de 3 e 4 suítes com design Yoo Studio e vista para a Praia da Barra.",
     descricao: "Quatro edifícios baixos (Sunrise, Sunshine, Sunset e Moonlight) com 166 unidades num terreno de 12.502 m², com design de interiores do Yoo Studio. Piscina de 25 m, Lounge Yoo, Lounge Wave, spa e bicicletário com pranchário para quem vai à praia.",
     cor: "#1F3A5C",
     tema: {"escuro": "#0F2140", "acento": "#D2A464"},
@@ -918,8 +918,8 @@ window.EMPREENDIMENTOS = [
     unidades: [
       { tipo: "2q", nome: "2 quartos", area: "76 a 98 m²", preco: null, vendido: true },
       { tipo: "3q", nome: "3 quartos / 3 suítes", area: "98 a 151 m²", preco: null, vendido: true },
-      { tipo: "4q", nome: "4 suítes", area: "165 a 200 m²", preco: 4959281 },
-      { tipo: "garden", nome: "Garden 3 e 4 suítes", area: "228 a 243 m²", preco: 4451482 },
+      { tipo: "4q", nome: "4 suítes", area: "165 a 200 m²", preco: 4463353 },
+      { tipo: "garden", nome: "Garden 3 e 4 suítes", area: "228 a 243 m²", preco: 4006334 },
       { tipo: "cobertura", nome: "Cobertura linear", area: "157 a 244 m²", preco: null, vendido: true }
     ],
     lazer: [
@@ -944,7 +944,7 @@ window.EMPREENDIMENTOS = [
     incorporadora: "RJZ Cyrela",
     bairro: "Barra da Tijuca · Av. Rosauro Estellita",
     endereco: "Av. Rosauro Estellita, 35 – Barra da Tijuca, Rio de Janeiro",
-    chamada: "3 e 4 suítes e coberturas lineares de até 414 m², com pool houses e balsa até a praia.",
+    chamada: "3 e 4 suítes, com pool houses e balsa até a praia.",
     descricao: "Dois edifícios (Form e Design) com 77 unidades num terreno de 8.573 m², paisagismo de Benedito Abbud e decoração de Carol Miluzzi. Pool houses sobre espelho d'água, spa com sauna e repouso, coworking, central de facilidades e transporte dos moradores à praia e ao metrô.",
     cor: "#3B3F9E",
     tema: {"escuro": "#1B1F5E", "acento": "#C6A8F0"},
@@ -995,8 +995,8 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Apenas 77 unidades", "Pool houses", "Transporte para a praia", "Paisagismo Benedito Abbud"],
     unidades: [
-      { tipo: "3q", nome: "3 suítes", area: "152 a 156 m²", preco: 2483637 },
-      { tipo: "4q", nome: "4 quartos / 4 suítes", area: "185 a 206 m²", preco: 2973116 },
+      { tipo: "3q", nome: "3 suítes", area: "152 a 156 m²", preco: 2247691 },
+      { tipo: "4q", nome: "4 quartos / 4 suítes", area: "185 a 206 m²", preco: 2690670 },
       { tipo: "cobertura", nome: "Cobertura linear", area: "259 a 414 m²", preco: null, vendido: true }
     ],
     lazer: [
@@ -1021,7 +1021,7 @@ window.EMPREENDIMENTOS = [
     incorporadora: "RJZ Cyrela e J. Safra Properties",
     bairro: "Barra da Tijuca · Park Design by EDSA",
     endereco: "Barra da Tijuca, no complexo Park Design by EDSA (vizinho ao OX) – Rio de Janeiro",
-    chamada: "3 e 4 quartos, gardens e coberturas no parque privativo assinado pela EDSA, com piscina de 50 m.",
+    chamada: "3 e 4 quartos e gardens no parque privativo assinado pela EDSA, com piscina de 50 m.",
     descricao: "Quatro edifícios (Bush, Park, Garden e Green) num terreno de 54 mil m², dentro do conceito de 110 mil m² de lazer a céu aberto criado pela EDSA. Parque privativo de 8.700 m², área preservada in natura com mais de 18 mil m² e 8.600 m² de lazer com piscina de raia de 50 m, cabanas Woods, spa e quadras.",
     cor: "#4E6B3A",
     tema: {"escuro": "#1F3524", "acento": "#C79A66"},
@@ -1041,7 +1041,7 @@ window.EMPREENDIMENTOS = [
                       "d": "Cabanas Woods com piscina, spa e quadras de tênis e areia."
                 }
           ],
-          "escassez": "Gardens e coberturas duplex são poucos e muito procurados.",
+          "escassez": "As coberturas já estão 100% vendidas. Há opções de 3 e 4 quartos e gardens.",
           "urgencia": "O vizinho OX já atraiu grande procura. O Woods é a nova chance no mesmo complexo.",
           "fomo": "Quem perdeu o OX tem agora a chance de morar no mesmo parque. Ela não vai durar muito.",
           "local": "Na Barra da Tijuca, no complexo Park Design by EDSA, vizinho ao OX, com transporte para o metrô Jardim Oceânico e perto das praias da Barra e da Reserva."
@@ -1073,9 +1073,9 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["Parque privativo de 8.700 m²", "Piscina de 50 m", "18 mil m² preservados", "Cabanas com piscina"],
     unidades: [
-      { tipo: "3q", nome: "3 quartos", area: "101 a 118 m²", preco: 1856797 },
-      { tipo: "4q", nome: "4 quartos", area: "116 m²", preco: 2160589 },
-      { tipo: "garden", nome: "Garden 3 e 4 quartos", area: "208 a 244 m²", preco: 2382027 },
+      { tipo: "3q", nome: "3 quartos", area: "101 a 118 m²", preco: 1763957 },
+      { tipo: "4q", nome: "4 quartos", area: "116 m²", preco: 2052560 },
+      { tipo: "garden", nome: "Garden 3 e 4 quartos", area: "208 a 244 m²", preco: 2143824 },
       { tipo: "cobertura", nome: "Cobertura duplex e linear", area: "202 a 234 m²", preco: null, vendido: true }
     ],
     lazer: [
@@ -1153,11 +1153,11 @@ window.EMPREENDIMENTOS = [
     ],
     destaques: ["8 mil m² de lazer", "Piscina indoor climatizada", "Bairro Península", "Endless Mall no térreo"],
     unidades: [
-      { tipo: "2q", nome: "2 quartos", area: "70 a 74 m²", preco: 1239671 },
-      { tipo: "3q", nome: "3 quartos", area: "91 a 92 m²", preco: 1405678 },
-      { tipo: "4q", nome: "4 quartos", area: "118 a 132 m²", preco: 1864879 },
-      { tipo: "garden", nome: "Garden 4 quartos", area: "201 a 237 m²", preco: 2326730 },
-      { tipo: "cobertura", nome: "Cobertura 3 e 4 suítes", area: "149 a 254 m²", preco: 2325870 }
+      { tipo: "2q", nome: "2 quartos", area: "70 a 74 m²", preco: 1156927 },
+      { tipo: "3q", nome: "3 quartos", area: "91 a 92 m²", preco: 1335394 },
+      { tipo: "4q", nome: "4 quartos", area: "118 a 132 m²", preco: 1697040 },
+      { tipo: "garden", nome: "Garden 4 quartos", area: "201 m²", preco: 2117324 },
+      { tipo: "cobertura", nome: "Cobertura 3 e 4 suítes", area: "149 a 254 m²", preco: 2209576 }
     ],
     lazer: [
       "Piscina de água salgada", "Piscina recreativa com raia de 25 m", "Piscina indoor climatizada de 25 m",
@@ -1181,7 +1181,7 @@ window.EMPREENDIMENTOS = [
     "incorporadora": "RJZ Cyrela",
     "bairro": "Barra Olímpica · Estrada Cel. Pedro Corrêa",
     "endereco": "Estrada Cel. Pedro Corrêa, 140 – Barra Olímpica, Rio de Janeiro",
-    "chamada": "2 e 3 quartos e coberturas duplex num clube residencial com mais de 6 mil m² de lazer, a minutos do Shopping Metropolitano.",
+    "chamada": "2 quartos e coberturas duplex num clube residencial com mais de 6 mil m² de lazer, a minutos do Shopping Metropolitano.",
     "descricao": "Quatro edifícios (Fun, Music, Sunset e Life) com 714 unidades e mais de 6 mil m² de lazer, com piscina de raia de 25 m, spa, quadras e espaços para todas as idades. Três edifícios já estão prontos e o Ed. Life entrega em abril de 2027. Shuttle exclusivo para moradores até o metrô, a praia e o Shopping Metropolitano.",
     "cor": "#9C4A2C",
     "tema": {
@@ -1218,7 +1218,7 @@ window.EMPREENDIMENTOS = [
       },
       {
         "src": "img/e/rjz-cyrela-like/planta-1.webp",
-        "tipo": "3 quartos"
+        "tipo": "3 quartos · 100% vendido"
       },
       {
         "src": "img/e/rjz-cyrela-like/planta-2.webp",
@@ -1356,13 +1356,14 @@ window.EMPREENDIMENTOS = [
         "tipo": "2q",
         "nome": "2 quartos",
         "area": "64 m²",
-        "preco": 604465
+        "preco": 601206
       },
       {
         "tipo": "3q",
         "nome": "3 quartos",
         "area": "77 m²",
-        "preco": 731430
+        "preco": null,
+        "vendido": true
       },
       {
         "tipo": "garden",
@@ -1375,7 +1376,7 @@ window.EMPREENDIMENTOS = [
         "tipo": "cobertura",
         "nome": "Cobertura duplex",
         "area": "162 a 168 m²",
-        "preco": 1256453
+        "preco": 1193630
       }
     ],
     "lazer": [
@@ -1873,7 +1874,7 @@ window.EMPREENDIMENTOS = [
       "escuro": "#0E3A4F",
       "acento": "#9BD54A"
     },
-    "chamada": "2 a 4 quartos e coberturas duplex prontos para morar, com acesso direto ao Parque Ilha Pura.",
+    "chamada": "3 e 4 quartos e coberturas duplex prontos para morar, com acesso direto ao Parque Ilha Pura.",
     "descricao": "Cinco edifícios (Íris, Jasmim, Lótus, Agave e Lírio) prontos no bairro planejado Ilha Pura. Plantas de 2 quartos com 86 m², 3 e 4 quartos de 110 a 126 m² e coberturas duplex de até 5 quartos. Lazer com piscina adulto com deck molhado, piscina aquecida, wet play, coworking, pub e acesso direto ao parque.",
     "pitch": {
       "titulo": "Pronto para viver tudo o que o Ilha Pura oferece.",
@@ -1891,7 +1892,7 @@ window.EMPREENDIMENTOS = [
           "d": "Wet play, brinquedoteca, piscina aquecida, coworking e pub com varanda."
         }
       ],
-      "escassez": "Últimas unidades prontas nos cinco edifícios do Elos.",
+      "escassez": "Os 2 quartos já estão 100% vendidos. Há opções de 3 e 4 quartos e coberturas duplex.",
       "urgencia": "Imóvel pronto: o financiamento sai em poucas semanas e a mudança é imediata.",
       "fomo": "Enquanto você espera um lançamento, quem compra no Elos já está morando no Ilha Pura.",
       "local": "No Elos, no bairro planejado Ilha Pura, com o Parque Ilha Pura (72 mil m², paisagismo Burle Marx), Ilha Pura Mall, Colégio pH e mercado a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
@@ -1901,13 +1902,14 @@ window.EMPREENDIMENTOS = [
         "tipo": "2q",
         "nome": "2 quartos",
         "area": "86 m²",
-        "preco": 938668
+        "preco": null,
+        "vendido": true
       },
       {
         "tipo": "3q",
         "nome": "3 quartos",
         "area": "110 a 125 m²",
-        "preco": 1172477
+        "preco": 1212572
       },
       {
         "tipo": "4q",
@@ -2066,7 +2068,7 @@ window.EMPREENDIMENTOS = [
     "plantas": [
       {
         "src": "img/e/elos/planta-0.webp",
-        "tipo": "2 quartos"
+        "tipo": "2 quartos · 100% vendido"
       },
       {
         "src": "img/e/elos/planta-1.webp",
@@ -2343,8 +2345,8 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "2q",
         "nome": "2 suítes (double suíte)",
-        "area": "79 a 83 m²",
-        "preco": 784292
+        "area": "83 m²",
+        "preco": 821762
       }
     ],
     "destaques": [
@@ -2469,7 +2471,7 @@ window.EMPREENDIMENTOS = [
   },
   {
     "slug": "viure",
-    "status": "pronto",
+    "status": "vendido",
     "entrega": "Pronto para morar",
     "nome": "Viure",
     "assinatura": "Ilha Pura",
@@ -2479,7 +2481,7 @@ window.EMPREENDIMENTOS = [
       "escuro": "#123A40",
       "acento": "#E3B65B"
     },
-    "chamada": "2 quartos de 85 m², pronto para morar no Ilha Pura. 3 quartos e coberturas já 100% vendidos.",
+    "chamada": "2 e 3 quartos e coberturas duplex no Ilha Pura. Empreendimento 100% vendido.",
     "descricao": "Edifícios Dalí, Miró, Picasso e Gaudí, com projeto de arquitetura da Raiar, decoração de Débora Aguiar e paisagismo de Benedito Abbud. Pensado para famílias jovens, com complexo de piscinas, piscina com raia de 25 m, cinema, garage band, espaço office e spa.",
     "pitch": {
       "titulo": "Espaços pensados para a família crescer junto.",
@@ -2494,12 +2496,12 @@ window.EMPREENDIMENTOS = [
         },
         {
           "t": "Pronto para morar",
-          "d": "Assine e mude, no bairro planejado Ilha Pura."
+          "d": "Condomínio entregue, no bairro planejado Ilha Pura."
         }
       ],
-      "escassez": "Os 3 quartos e as coberturas já estão 100% vendidos. Restam unidades de 2 quartos.",
-      "urgencia": "Com as outras tipologias esgotadas, os 2 quartos são a última chance de morar no Viure.",
-      "fomo": "Quem esperou ficou sem 3 quartos e sem cobertura. Os últimos 2 quartos vão pelo mesmo caminho.",
+      "escassez": "Todas as unidades do Viure já foram vendidas.",
+      "urgencia": "Entre na lista de espera para ser avisado se surgir uma unidade.",
+      "fomo": "No mesmo bairro, veja também o Elos, o Astra, o Millenio e o Saint Michel.",
       "local": "No Viure, no bairro planejado Ilha Pura, com o Parque Ilha Pura (72 mil m², paisagismo Burle Marx), Ilha Pura Mall, Colégio pH e mercado a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
     },
     "unidades": [
@@ -2507,7 +2509,8 @@ window.EMPREENDIMENTOS = [
         "tipo": "2q",
         "nome": "2 quartos",
         "area": "85 m²",
-        "preco": 890000
+        "preco": null,
+        "vendido": true
       },
       {
         "tipo": "3q",
@@ -2644,7 +2647,7 @@ window.EMPREENDIMENTOS = [
     "plantas": [
       {
         "src": "img/e/viure/planta-0.webp",
-        "tipo": "2 quartos"
+        "tipo": "2 quartos · 100% vendido"
       },
       {
         "src": "img/e/viure/planta-1.webp",
@@ -2689,8 +2692,8 @@ window.EMPREENDIMENTOS = [
         }
       ],
       "escassez": "Lançamento com mais de 500 unidades vendidas em menos de 48 horas.",
-      "urgencia": "A Fase 1 entrega em fevereiro de 2027. Quem fecha agora ainda escolhe entre as últimas unidades.",
-      "fomo": "Mais de 500 famílias garantiram o seu Astra em 48 horas. As unidades que restam são as últimas.",
+      "urgencia": "A Fase 1 (Selene e Luna) entrega em fevereiro de 2027 e a Fase 2 (Gaia), em abril de 2027.",
+      "fomo": "Mais de 500 famílias garantiram o seu Astra em 48 horas.",
       "local": "No Astra, no bairro planejado Ilha Pura, com o Parque Ilha Pura (72 mil m², paisagismo Burle Marx), Ilha Pura Mall e Colégio pH a pé, perto do Parque Olímpico, a 6 minutos da Av. das Américas e a 10 minutos da Praia do Recreio."
     },
     "capa": "img/e/astra/capa.webp",
@@ -2806,13 +2809,13 @@ window.EMPREENDIMENTOS = [
         "tipo": "2q",
         "nome": "2 quartos",
         "area": "87 a 94 m²",
-        "preco": 872439
+        "preco": 900996
       },
       {
         "tipo": "2q",
         "nome": "Double suítes",
         "area": "87 a 94 m²",
-        "preco": 854215
+        "preco": 862471
       }
     ],
     "lazer": [
@@ -3419,7 +3422,7 @@ window.EMPREENDIMENTOS = [
         "tipo": "3q",
         "nome": "3 suítes",
         "area": "123 a 126 m²",
-        "preco": 2544600
+        "preco": 2594720
       },
       {
         "tipo": "4q",
@@ -3655,8 +3658,8 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "casa",
         "nome": "Casa de 3 suítes",
-        "area": "324 a 435 m²",
-        "preco": 4975460,
+        "area": "337 a 435 m²",
+        "preco": 5275640,
         "tipos": [
           "3q"
         ]
@@ -3664,8 +3667,8 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "casa",
         "nome": "Casa de 4 suítes",
-        "area": "365 a 580 m²",
-        "preco": 5666150,
+        "area": "375 a 580 m²",
+        "preco": 5920760,
         "tipos": [
           "4q"
         ]
@@ -5140,7 +5143,7 @@ window.EMPREENDIMENTOS = [
       "escuro": "#0F2A2C",
       "acento": "#9FE0DA"
     },
-    "chamada": "Apartamentos de 2, 3 e 4 suítes de 120 a 220 m² e coberturas lineares de até 377 m², em frente ao campo de golfe olímpico.",
+    "chamada": "Apartamentos de 2, 3 e 4 suítes de 120 a 220 m² e cobertura linear de 290 m², em frente ao campo de golfe olímpico.",
     "descricao": "Três torres (Atlântico 1.000, 2.000 e 3.000) em frente ao Campo de Golfe Olímpico, com vista para o golfe, a Reserva de Marapendi, a Pedra da Gávea e o mar. Lazer com piscina de borda infinita, piscina com raia de cerca de 50 m, espelho-d'água de cerca de 180 m e cerca de 9.000 m² de área verde. Arquitetura Feu Arquitetura, paisagismo Benedito Abbud e interiores Fernanda Marques. Realização Patrimar.",
     "pitch": {
       "titulo": "O upgrade do upgrade.",
@@ -5302,7 +5305,7 @@ window.EMPREENDIMENTOS = [
           "4q"
         ],
         "nome": "Cobertura linear 4 suítes",
-        "area": "290 a 377 m²",
+        "area": "290 m²",
         "preco": 9544397
       }
     ],
@@ -6565,7 +6568,7 @@ window.EMPREENDIMENTOS = [
       "escuro": "#2E2418",
       "acento": "#E6CFA8"
     },
-    "chamada": "Studios, double suítes, 2 e 3 quartos, up gardens, townhouses e coberturas duplex de 30 a 166 m², com mais de 6 mil m² de verde e lazer no Cidade Arte.",
+    "chamada": "Double suítes, up gardens, townhouses e coberturas duplex de 36 a 166 m², com mais de 6 mil m² de verde e lazer no Cidade Arte.",
     "descricao": "Quatro edifícios na 5ª quadra do Cidade Arte, o bairro planejado da Calper na Barra Olímpica, cercados por natureza, lazer, serviços e comércio. Studios, double suítes com duas suítes independentes, apartamentos de 2 e 3 quartos, up gardens com terraço privativo, townhouses com pé-direito duplo, coberturas duplex e lojas voltadas para a rua. Parque aquático com piscina com raia, pool house, spa, academia, coworking e redário. Obra pelo regime de Gestão Compartilhada da Calper (preço de custo).",
     "pitch": {
       "titulo": "Mais do que morar, é investir em valor.",
@@ -6824,7 +6827,8 @@ window.EMPREENDIMENTOS = [
         "tipo": "studio",
         "nome": "Studio",
         "area": "30 m²",
-        "preco": 331376
+        "preco": null,
+        "vendido": true
       },
       {
         "tipo": "2q",
@@ -6836,13 +6840,15 @@ window.EMPREENDIMENTOS = [
         "tipo": "2q",
         "nome": "2 quartos",
         "area": "54 m²",
-        "preco": 481748
+        "preco": null,
+        "vendido": true
       },
       {
         "tipo": "3q",
         "nome": "3 quartos",
         "area": "64 m²",
-        "preco": 665308
+        "preco": null,
+        "vendido": true
       },
       {
         "tipo": "garden",
@@ -6867,8 +6873,8 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "garden",
         "nome": "Up garden 3 quartos",
-        "area": "82 a 166 m²",
-        "preco": 701785,
+        "area": "166 m²",
+        "preco": 1038831,
         "tipos": [
           "3q"
         ],
@@ -6898,11 +6904,12 @@ window.EMPREENDIMENTOS = [
         "tipo": "cobertura",
         "nome": "Cobertura duplex 3 quartos",
         "area": "123 m²",
-        "preco": 1090205,
+        "preco": null,
         "tipos": [
           "3q"
         ],
-        "grupo": "Coberturas duplex"
+        "grupo": "Coberturas duplex",
+        "vendido": true
       },
       {
         "tipo": "casa",
@@ -6911,6 +6918,15 @@ window.EMPREENDIMENTOS = [
         "preco": 519282,
         "tipos": [
           "studio"
+        ]
+      },
+      {
+        "tipo": "casa",
+        "nome": "Townhouse 3 quartos",
+        "area": "106 m²",
+        "preco": 978440,
+        "tipos": [
+          "3q"
         ]
       },
       {
@@ -7696,7 +7712,7 @@ window.EMPREENDIMENTOS = [
       "escuro": "#14263A",
       "acento": "#BFE3F2"
     },
-    "chamada": "Studios, double suítes, townhouses e coberturas duplex de 34 a 83 m², com piscina de surf indoor e rooftop com piscina de borda infinita.",
+    "chamada": "Studios, townhouses e coberturas duplex de 39 a 83 m², com piscina de surf indoor e rooftop com piscina de borda infinita.",
     "descricao": "Quatro edifícios na 4ª quadra do Cidade Arte, o bairro planejado da Calper na Barra Olímpica. Studios e double suítes com varanda, townhouses de 1 quarto com pé-direito duplo e terraço, up gardens, coberturas duplex com terraço e lojas. Piscina de surf indoor com tecnologia internacional, rooftop com piscina de borda infinita e sky lounge, restaurante exclusivo, spa, academia e coworking, com serviços de hotel para morar ou alugar. Obra pelo regime de Gestão Compartilhada da Calper (preço de custo).",
     "pitch": {
       "titulo": "Para morar, investir e surfar.",
@@ -7711,7 +7727,7 @@ window.EMPREENDIMENTOS = [
         },
         {
           "t": "Compacto e rentável",
-          "d": "Studios e double suítes com serviços de hotel e administradora de unidades para locação."
+          "d": "Studios com serviços de hotel e administradora de unidades para locação."
         }
       ],
       "escassez": "A disponibilidade é limitada na tabela de dezembro de 2026.",
@@ -7903,14 +7919,15 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "studio",
         "nome": "Studio",
-        "area": "34 a 39 m²",
-        "preco": 326835
+        "area": "39 m²",
+        "preco": 343213
       },
       {
         "tipo": "2q",
         "nome": "Double suítes",
         "area": "41 m²",
-        "preco": 415930
+        "preco": null,
+        "vendido": true
       },
       {
         "tipo": "casa",
@@ -10180,13 +10197,13 @@ window.EMPREENDIMENTOS = [
         "tipo": "studio",
         "nome": "Studio",
         "area": "34 a 39 m²",
-        "preco": 385245
+        "preco": 385550
       },
       {
         "tipo": "2q",
         "nome": "Double suítes",
         "area": "41 a 50 m²",
-        "preco": 455510
+        "preco": 495664
       },
       {
         "tipo": "casa",
@@ -10197,8 +10214,8 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "garden",
         "nome": "Up garden double suítes",
-        "area": "61 a 82 m²",
-        "preco": 572160,
+        "area": "82 m²",
+        "preco": 653950,
         "tipos": [
           "2q"
         ],
@@ -10558,7 +10575,7 @@ window.EMPREENDIMENTOS = [
       "escuro": "#1B262C",
       "acento": "#C9DCE3"
     },
-    "chamada": "2 e 3 quartos com suíte, de 54 a 119 m², com varanda com fechamento de vidro e rooftop com piscina de borda infinita, ao lado do Parque Frans Krajcberg.",
+    "chamada": "2 e 3 quartos com suíte, de 56 a 119 m², com varanda com fechamento de vidro e rooftop com piscina de borda infinita, ao lado do Parque Frans Krajcberg.",
     "descricao": "Três blocos da Calper na Barra Olímpica, ao lado do Parque Frans Krajcberg, com mais de 72 mil m², lagos e ciclovia. Apartamentos de 2 e 3 quartos com suíte e varanda entregue com fechamento de vidro, todos com vaga. Rooftop com piscina de borda infinita e deck molhado, piscina infantil, bar da piscina, sauna, churrasqueira e salão de festas gourmet, e no térreo academia, coworking, salão de jogos, quadra recreativa, brinquedoteca, play kids, pet place e minimercado. Projeto de Casé Lima, com obra por Gestão Compartilhada (preço de custo).",
     "pitch": {
       "titulo": "A excelência em evolução.",
@@ -10577,7 +10594,7 @@ window.EMPREENDIMENTOS = [
         }
       ],
       "escassez": "A disponibilidade nos três blocos é limitada.",
-      "urgencia": "Tabela de dezembro de 2026, direto com a construtora. Bloco 1: 10% de sinal, 32,5% em 6 mensais, 32,5% em intermediária em março de 2027 e 25% em julho de 2027. Bloco 3: 75% de sinal e 25% em parcela única.",
+      "urgencia": "Tabela de dezembro de 2026, direto com a construtora. Bloco 1: 10% de sinal, 32,5% em 6 mensais, 32,5% em intermediária em março de 2027 e 25% em julho de 2027. Bloco 2: condições a confirmar. Bloco 3: 75% de sinal e 25% em parcela única.",
       "fomo": "Na Gestão Compartilhada da Calper, você paga o preço de custo da obra, sem juros e sem intermediários financeiros.",
       "local": "Na Barra Olímpica, com acesso pela Av. Salvador Allende e pela Estrada dos Bandeirantes, perto do Parque Olímpico, do Riocentro, do Shopping Metropolitano, da Transolímpica e da Linha Amarela."
     },
@@ -10734,14 +10751,14 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "2q",
         "nome": "2 quartos com suíte",
-        "area": "54 a 56 m²",
-        "preco": 429760
+        "area": "56 m²",
+        "preco": 457830
       },
       {
         "tipo": "3q",
         "nome": "3 quartos com suíte",
         "area": "61 a 119 m²",
-        "preco": 471725
+        "preco": 466837
       }
     ],
     "disponiveis": [
@@ -11085,7 +11102,7 @@ window.EMPREENDIMENTOS = [
       "escuro": "#1F2A17",
       "acento": "#D6E4B8"
     },
-    "chamada": "2 e 3 quartos com suíte, townhouses de 2 e 4 quartos e coberturas duplex de 60 a 163 m², com parque aquático e mais de 8 mil m² de verde e lazer.",
+    "chamada": "3 quartos com suíte, townhouses de 2 e 4 quartos e coberturas duplex de 74 a 163 m², com parque aquático e mais de 8 mil m² de verde e lazer.",
     "descricao": "Quatro edifícios na 2ª quadra do Cidade Arte, o bairro planejado da Calper na Barra Olímpica, com jardineiras na fachada e o paisagismo da Mata Atlântica como protagonista. Apartamentos de 2 e 3 quartos com suíte e varanda, townhouses com pé-direito duplo e terraço, up gardens, coberturas duplex e lojas na esquina do projeto. Parque aquático com piscina com raia de 25 m, piscina infantil com toboágua, spa, academia, home cinema, espaço gamer e coworking. Obra pelo regime de Gestão Compartilhada da Calper (preço de custo).",
     "pitch": {
       "titulo": "A natureza da Mata Atlântica para dentro da sua vida.",
@@ -11281,7 +11298,7 @@ window.EMPREENDIMENTOS = [
       },
       {
         "src": "img/e/arte-botanica/planta-19.webp",
-        "tipo": "Apartamento 2 quartos (plantas das unidades 503 do Bloco 2 e 411 do Bloco 3)",
+        "tipo": "Apartamento 2 quartos (plantas das unidades 503 do Bloco 2 e 411 do Bloco 3) · 100% vendido",
         "disp": "2 quartos",
         "grupo": "Apartamentos",
         "rot": "2 quartos"
@@ -11482,13 +11499,14 @@ window.EMPREENDIMENTOS = [
         "tipo": "2q",
         "nome": "2 quartos com suíte",
         "area": "60 a 61 m²",
-        "preco": 514920
+        "preco": null,
+        "vendido": true
       },
       {
         "tipo": "3q",
         "nome": "3 quartos com suíte",
         "area": "74 m²",
-        "preco": 717260
+        "preco": 636968
       },
       {
         "tipo": "casa",
@@ -11513,8 +11531,8 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "casa",
         "nome": "Townhouse 4 quartos com jirau",
-        "area": "126 a 144 m²",
-        "preco": 998296,
+        "area": "130 a 144 m²",
+        "preco": 1039310,
         "tipos": [
           "4q"
         ],
@@ -11524,7 +11542,7 @@ window.EMPREENDIMENTOS = [
         "tipo": "cobertura",
         "nome": "Cobertura duplex 2 quartos",
         "area": "120 m²",
-        "preco": 1207660,
+        "preco": 1020218,
         "tipos": [
           "2q"
         ],
@@ -11534,7 +11552,7 @@ window.EMPREENDIMENTOS = [
         "tipo": "cobertura",
         "nome": "Cobertura duplex 3 quartos",
         "area": "145 m²",
-        "preco": 1396790,
+        "preco": 1241259,
         "tipos": [
           "3q"
         ],
@@ -12667,14 +12685,14 @@ window.EMPREENDIMENTOS = [
       {
         "tipo": "2q",
         "nome": "2 quartos",
-        "area": "67 a 82 m²",
-        "preco": 1242800
+        "area": "73 a 81 m²",
+        "preco": 1309900
       },
       {
         "tipo": "3q",
         "nome": "3 quartos",
-        "area": "98 a 135 m²",
-        "preco": 1864000
+        "area": "98 a 123 m²",
+        "preco": 1834600
       },
       {
         "tipo": "garden",

@@ -3,7 +3,7 @@
 const fs = require("fs"), path = require("path");
 global.window = {};
 require(path.join(__dirname, "..", "data.js"));
-const STATUS = { lancamento: "Lançamento", obras: "Em obras", pronto: "Pronto para morar" };
+const STATUS = { lancamento: "Lançamento", obras: "Em obras", pronto: "Pronto para morar", vendido: "100% vendido" };
 const out = window.EMPREENDIMENTOS.map((e) => {
   const tip = (e.unidades || []).map((u) => ({
     tipologia: u.nome,

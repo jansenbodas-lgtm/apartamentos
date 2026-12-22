@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-14",
+  "geradoEm": "2026-12-22",
   "fonte": "data.js do portal apartamentos.lancamentobarra.com.br (tabelas de dezembro de 2026)",
   "observacao": "Valores em reais, 'a partir de', sujeitos a alteração e disponibilidade. valor null = sem preço publicado (tipologia vendida).",
   "total": 42,
@@ -13,28 +13,28 @@
       "endereco": "Av. Vice-Presidente José Alencar, 1.245 – Barra Olímpica, Rio de Janeiro",
       "status": "Lançamento",
       "entrega": "Maio de 2029",
-      "precoAPartirDe": 455389,
+      "precoAPartirDe": 453215,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "Studio",
           "metragem": "33 m²",
-          "vendido": false,
-          "valor": 455389,
-          "valorTipo": "a partir de"
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
         },
         {
           "tipologia": "Sala e quarto",
           "metragem": "36 m²",
           "vendido": false,
-          "valor": 477068,
+          "valor": 453215,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "3 quartos",
           "metragem": "64 a 65 m²",
           "vendido": false,
-          "valor": 770727,
+          "valor": 732191,
           "valorTipo": "a partir de"
         },
         {
@@ -56,7 +56,7 @@
       "endereco": "Av. das Américas, 12.800 – Barra da Tijuca, Rio de Janeiro",
       "status": "Lançamento",
       "entrega": "Maio e agosto de 2029",
-      "precoAPartirDe": 939904,
+      "precoAPartirDe": 911707,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
@@ -70,28 +70,28 @@
           "tipologia": "3 quartos",
           "metragem": "83 a 84 m²",
           "vendido": false,
-          "valor": 939904,
+          "valor": 911707,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "4 quartos",
           "metragem": "100 a 118 m²",
           "vendido": false,
-          "valor": 1095263,
+          "valor": 1062405,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Garden 2 suítes e 4 quartos",
           "metragem": "106 a 184 m²",
           "vendido": false,
-          "valor": 983755,
+          "valor": 954242,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Cobertura duplex",
           "metragem": "126 a 199 m²",
           "vendido": false,
-          "valor": 1479265,
+          "valor": 1434887,
           "valorTipo": "a partir de"
         }
       ],
@@ -106,7 +106,7 @@
       "endereco": "Via 4 do PAA 8997, 1.500 – Barra da Tijuca, Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Fevereiro de 2028",
-      "precoAPartirDe": 2943430,
+      "precoAPartirDe": 2796258,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
@@ -120,21 +120,21 @@
           "tipologia": "4 quartos",
           "metragem": "172 m²",
           "vendido": false,
-          "valor": 3186151,
+          "valor": 3026843,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Garden 3 e 4 quartos",
           "metragem": "228 a 288 m²",
           "vendido": false,
-          "valor": 2943430,
+          "valor": 2796258,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Cobertura duplex 4 suítes",
           "metragem": "311 m²",
           "vendido": false,
-          "valor": 5350857,
+          "valor": 5083314,
           "valorTipo": "a partir de"
         }
       ],
@@ -149,35 +149,35 @@
       "endereco": "Av. Antônio Evaristo de Moraes – Barra da Tijuca, Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Janeiro de 2029",
-      "precoAPartirDe": 2314381,
+      "precoAPartirDe": 2198662,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "2 quartos / 2 suítes",
           "metragem": "84 a 88 m²",
           "vendido": false,
-          "valor": 2314381,
+          "valor": 2198662,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "3 quartos e 3 suítes",
           "metragem": "128 a 146 m²",
           "vendido": false,
-          "valor": 3321273,
+          "valor": 3194972,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "4 quartos / 4 suítes",
           "metragem": "225 a 246 m²",
           "vendido": false,
-          "valor": 8165194,
+          "valor": 7462600,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Cobertura linear",
           "metragem": "186 m²",
           "vendido": false,
-          "valor": 5498824,
+          "valor": 4948942,
           "valorTipo": "a partir de"
         }
       ],
@@ -192,21 +192,21 @@
       "endereco": "Av. Cândido Portinari, 170 – Barra da Tijuca, Rio de Janeiro",
       "status": "Pronto para morar",
       "entrega": "Pronto para morar",
-      "precoAPartirDe": 1889652,
+      "precoAPartirDe": 1747928,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "3 quartos",
           "metragem": "124 a 126 m²",
           "vendido": false,
-          "valor": 1889652,
+          "valor": 1747928,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "4 quartos",
           "metragem": "188 a 191 m²",
           "vendido": false,
-          "valor": 2905295,
+          "valor": 2687398,
           "valorTipo": "a partir de"
         },
         {
@@ -228,14 +228,14 @@
       "endereco": "Cidade Jardim, Av. Embaixador Abelardo Bueno – Barra Olímpica, Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Ed. Topázio: julho de 2027",
-      "precoAPartirDe": 1541218,
+      "precoAPartirDe": 1472807,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "4 suítes",
           "metragem": "143 a 146 m²",
           "vendido": false,
-          "valor": 1541218,
+          "valor": 1472807,
           "valorTipo": "a partir de"
         },
         {
@@ -257,28 +257,28 @@
       "endereco": "Barra Olímpica, ao lado do Cidade Jardim – Rio de Janeiro",
       "status": "Pronto para morar",
       "entrega": "Pronto para morar",
-      "precoAPartirDe": 336982,
+      "precoAPartirDe": 326873,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "2 quartos",
           "metragem": "41 a 43 m²",
           "vendido": false,
-          "valor": 336982,
+          "valor": 326873,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "2 quartos com suíte",
           "metragem": "45 m²",
           "vendido": false,
-          "valor": 452699,
+          "valor": 439118,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Garden 2 quartos",
           "metragem": "64 a 86 m²",
           "vendido": false,
-          "valor": 405865,
+          "valor": 393689,
           "valorTipo": "a partir de"
         }
       ],
@@ -293,28 +293,28 @@
       "endereco": "Barra Olímpica, próximo ao Parque Olímpico – Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Janeiro de 2027",
-      "precoAPartirDe": 332737,
+      "precoAPartirDe": 322755,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "2 quartos (com ou sem suíte)",
           "metragem": "37 a 44 m²",
           "vendido": false,
-          "valor": 332737,
+          "valor": 322755,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "3 quartos com suíte",
           "metragem": "56 m²",
           "vendido": false,
-          "valor": 489630,
+          "valor": 474941,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Garden 2 e 3 quartos",
           "metragem": "59 a 85 m²",
           "vendido": false,
-          "valor": 505102,
+          "valor": 489949,
           "valorTipo": "a partir de"
         }
       ],
@@ -329,35 +329,35 @@
       "endereco": "Av. Vice-Presidente José Alencar, 1.305 – Barra Olímpica, Rio de Janeiro",
       "status": "Lançamento",
       "entrega": "Dezembro de 2029",
-      "precoAPartirDe": 397604,
+      "precoAPartirDe": 389257,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "Studio",
           "metragem": "33 a 34 m²",
           "vendido": false,
-          "valor": 397604,
+          "valor": 389257,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "1 quarto",
-          "metragem": "39 a 41 m²",
+          "metragem": "39 m²",
           "vendido": false,
-          "valor": 490428,
+          "valor": 509053,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "2 quartos",
           "metragem": "59 a 61 m²",
           "vendido": false,
-          "valor": 695008,
+          "valor": 663993,
           "valorTipo": "a partir de"
         },
         {
-          "tipologia": "Garden studio, 1 e 2 quartos",
-          "metragem": "52 a 93 m²",
+          "tipologia": "Garden 1 e 2 quartos",
+          "metragem": "52 a 88 m²",
           "vendido": false,
-          "valor": 542536,
+          "valor": 522699,
           "valorTipo": "a partir de"
         }
       ],
@@ -372,21 +372,21 @@
       "endereco": "Av. Rosauro Estellita, 155 – Barra da Tijuca, Rio de Janeiro",
       "status": "Pronto para morar",
       "entrega": "Pronto para morar",
-      "precoAPartirDe": 1905876,
+      "precoAPartirDe": 1818547,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "3 quartos",
-          "metragem": "121 a 124 m²",
+          "metragem": "124 m²",
           "vendido": false,
-          "valor": 1905876,
+          "valor": 1818547,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "4 quartos",
-          "metragem": "185 a 188 m²",
+          "metragem": "188 m²",
           "vendido": false,
-          "valor": 2821275,
+          "valor": 2823497,
           "valorTipo": "a partir de"
         },
         {
@@ -408,7 +408,7 @@
       "endereco": "Barra da Tijuca, com vista para a Praia da Barra – Rio de Janeiro",
       "status": "Pronto para morar",
       "entrega": "Pronto para morar",
-      "precoAPartirDe": 4451482,
+      "precoAPartirDe": 4006334,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
@@ -429,14 +429,14 @@
           "tipologia": "4 suítes",
           "metragem": "165 a 200 m²",
           "vendido": false,
-          "valor": 4959281,
+          "valor": 4463353,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Garden 3 e 4 suítes",
           "metragem": "228 a 243 m²",
           "vendido": false,
-          "valor": 4451482,
+          "valor": 4006334,
           "valorTipo": "a partir de"
         },
         {
@@ -458,21 +458,21 @@
       "endereco": "Av. Rosauro Estellita, 35 – Barra da Tijuca, Rio de Janeiro",
       "status": "Pronto para morar",
       "entrega": "Pronto para morar",
-      "precoAPartirDe": 2483637,
+      "precoAPartirDe": 2247691,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "3 suítes",
           "metragem": "152 a 156 m²",
           "vendido": false,
-          "valor": 2483637,
+          "valor": 2247691,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "4 quartos / 4 suítes",
           "metragem": "185 a 206 m²",
           "vendido": false,
-          "valor": 2973116,
+          "valor": 2690670,
           "valorTipo": "a partir de"
         },
         {
@@ -494,28 +494,28 @@
       "endereco": "Barra da Tijuca, no complexo Park Design by EDSA (vizinho ao OX) – Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Abril de 2028",
-      "precoAPartirDe": 1856797,
+      "precoAPartirDe": 1763957,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "3 quartos",
           "metragem": "101 a 118 m²",
           "vendido": false,
-          "valor": 1856797,
+          "valor": 1763957,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "4 quartos",
           "metragem": "116 m²",
           "vendido": false,
-          "valor": 2160589,
+          "valor": 2052560,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Garden 3 e 4 quartos",
           "metragem": "208 a 244 m²",
           "vendido": false,
-          "valor": 2382027,
+          "valor": 2143824,
           "valorTipo": "a partir de"
         },
         {
@@ -537,42 +537,42 @@
       "endereco": "Rua Tamarindos da Península, 55 – Barra da Tijuca, Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Fevereiro de 2029 (Ed. Lagoa: agosto de 2029)",
-      "precoAPartirDe": 1239671,
+      "precoAPartirDe": 1156927,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "2 quartos",
           "metragem": "70 a 74 m²",
           "vendido": false,
-          "valor": 1239671,
+          "valor": 1156927,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "3 quartos",
           "metragem": "91 a 92 m²",
           "vendido": false,
-          "valor": 1405678,
+          "valor": 1335394,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "4 quartos",
           "metragem": "118 a 132 m²",
           "vendido": false,
-          "valor": 1864879,
+          "valor": 1697040,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Garden 4 quartos",
-          "metragem": "201 a 237 m²",
+          "metragem": "201 m²",
           "vendido": false,
-          "valor": 2326730,
+          "valor": 2117324,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Cobertura 3 e 4 suítes",
           "metragem": "149 a 254 m²",
           "vendido": false,
-          "valor": 2325870,
+          "valor": 2209576,
           "valorTipo": "a partir de"
         }
       ],
@@ -587,22 +587,22 @@
       "endereco": "Estrada Cel. Pedro Corrêa, 140 – Barra Olímpica, Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Ed. Life: abril de 2027",
-      "precoAPartirDe": 604465,
+      "precoAPartirDe": 601206,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "2 quartos",
           "metragem": "64 m²",
           "vendido": false,
-          "valor": 604465,
+          "valor": 601206,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "3 quartos",
           "metragem": "77 m²",
-          "vendido": false,
-          "valor": 731430,
-          "valorTipo": "a partir de"
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
         },
         {
           "tipologia": "Garden 2 e 3 quartos",
@@ -615,7 +615,7 @@
           "tipologia": "Cobertura duplex",
           "metragem": "162 a 168 m²",
           "vendido": false,
-          "valor": 1256453,
+          "valor": 1193630,
           "valorTipo": "a partir de"
         }
       ],
@@ -702,21 +702,21 @@
       "endereco": "Rua Escritor Rodrigo Melo Franco, 580 – Ilha Pura, Barra Olímpica, Rio de Janeiro – CEP 22783-124",
       "status": "Pronto para morar",
       "entrega": "Pronto para morar",
-      "precoAPartirDe": 938668,
+      "precoAPartirDe": 1212572,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "2 quartos",
           "metragem": "86 m²",
-          "vendido": false,
-          "valor": 938668,
-          "valorTipo": "a partir de"
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
         },
         {
           "tipologia": "3 quartos",
           "metragem": "110 a 125 m²",
           "vendido": false,
-          "valor": 1172477,
+          "valor": 1212572,
           "valorTipo": "a partir de"
         },
         {
@@ -781,14 +781,14 @@
       "endereco": "Av. Abraham Medina, 355 – Ilha Pura, Barra Olímpica, Rio de Janeiro",
       "status": "Pronto para morar",
       "entrega": "Pronto para morar",
-      "precoAPartirDe": 784292,
+      "precoAPartirDe": 821762,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "2 suítes (double suíte)",
-          "metragem": "79 a 83 m²",
+          "metragem": "83 m²",
           "vendido": false,
-          "valor": 784292,
+          "valor": 821762,
           "valorTipo": "a partir de"
         }
       ],
@@ -801,17 +801,17 @@
       "incorporadora": "Ilha Pura Empreendimento Imobiliário",
       "bairro": "Barra Olímpica · Ilha Pura",
       "endereco": "Rua Escritor Rodrigo Melo Franco, 400 – Ilha Pura, Barra Olímpica, Rio de Janeiro",
-      "status": "Pronto para morar",
+      "status": "100% vendido",
       "entrega": "Pronto para morar",
-      "precoAPartirDe": 890000,
+      "precoAPartirDe": null,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "2 quartos",
           "metragem": "85 m²",
-          "vendido": false,
-          "valor": 890000,
-          "valorTipo": "a partir de"
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
         },
         {
           "tipologia": "3 quartos",
@@ -839,21 +839,21 @@
       "endereco": "Av. Abraham Medina, 655 – Ilha Pura, Barra Olímpica, Rio de Janeiro – CEP 22783-123",
       "status": "Em obras",
       "entrega": "Fase 1 (Selene e Luna): fevereiro de 2027 · Fase 2 (Gaia): abril de 2027",
-      "precoAPartirDe": 854215,
+      "precoAPartirDe": 862471,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "2 quartos",
           "metragem": "87 a 94 m²",
           "vendido": false,
-          "valor": 872439,
+          "valor": 900996,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Double suítes",
           "metragem": "87 a 94 m²",
           "vendido": false,
-          "valor": 854215,
+          "valor": 862471,
           "valorTipo": "a partir de"
         }
       ],
@@ -904,14 +904,14 @@
       "endereco": "Av. Evandro Lins e Silva, 335 – Barra da Tijuca, Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Agosto de 2027",
-      "precoAPartirDe": 2544600,
+      "precoAPartirDe": 2594720,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "3 suítes",
           "metragem": "123 a 126 m²",
           "vendido": false,
-          "valor": 2544600,
+          "valor": 2594720,
           "valorTipo": "a partir de"
         },
         {
@@ -954,21 +954,21 @@
       "endereco": "Av. Prefeito Dulcídio Cardoso, 2.900 – Parque das Rosas, Barra da Tijuca, Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Março de 2027",
-      "precoAPartirDe": 4975460,
+      "precoAPartirDe": 5275640,
       "unidadesDisponiveis": null,
       "tipologias": [
         {
           "tipologia": "Casa de 3 suítes",
-          "metragem": "324 a 435 m²",
+          "metragem": "337 a 435 m²",
           "vendido": false,
-          "valor": 4975460,
+          "valor": 5275640,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Casa de 4 suítes",
-          "metragem": "365 a 580 m²",
+          "metragem": "375 a 580 m²",
           "vendido": false,
-          "valor": 5666150,
+          "valor": 5920760,
           "valorTipo": "a partir de"
         }
       ],
@@ -1294,7 +1294,7 @@
         },
         {
           "tipologia": "Cobertura linear 4 suítes",
-          "metragem": "290 a 377 m²",
+          "metragem": "290 m²",
           "vendido": false,
           "valor": 9544397,
           "valorTipo": "a partir de"
@@ -1482,15 +1482,15 @@
       "endereco": "Avenida Antônio Gallotti, 920 – Cidade Arte, Barra Olímpica, Rio de Janeiro",
       "status": "Lançamento",
       "entrega": "Fevereiro de 2030",
-      "precoAPartirDe": 331376,
+      "precoAPartirDe": 454611,
       "unidadesDisponiveis": 102,
       "tipologias": [
         {
           "tipologia": "Studio",
           "metragem": "30 m²",
-          "vendido": false,
-          "valor": 331376,
-          "valorTipo": "a partir de"
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
         },
         {
           "tipologia": "Double suítes",
@@ -1502,16 +1502,16 @@
         {
           "tipologia": "2 quartos",
           "metragem": "54 m²",
-          "vendido": false,
-          "valor": 481748,
-          "valorTipo": "a partir de"
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
         },
         {
           "tipologia": "3 quartos",
           "metragem": "64 m²",
-          "vendido": false,
-          "valor": 665308,
-          "valorTipo": "a partir de"
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
         },
         {
           "tipologia": "Up garden studio",
@@ -1529,9 +1529,9 @@
         },
         {
           "tipologia": "Up garden 3 quartos",
-          "metragem": "82 a 166 m²",
+          "metragem": "166 m²",
           "vendido": false,
-          "valor": 701785,
+          "valor": 1038831,
           "valorTipo": "a partir de"
         },
         {
@@ -1551,15 +1551,22 @@
         {
           "tipologia": "Cobertura duplex 3 quartos",
           "metragem": "123 m²",
-          "vendido": false,
-          "valor": 1090205,
-          "valorTipo": "a partir de"
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
         },
         {
           "tipologia": "Townhouse studio",
           "metragem": "59 a 61 m²",
           "vendido": false,
           "valor": 519282,
+          "valorTipo": "a partir de"
+        },
+        {
+          "tipologia": "Townhouse 3 quartos",
+          "metragem": "106 m²",
+          "vendido": false,
+          "valor": 978440,
           "valorTipo": "a partir de"
         },
         {
@@ -1581,22 +1588,22 @@
       "endereco": "Avenida 8, 215 – Cidade Arte, Barra Olímpica, Rio de Janeiro",
       "status": "Lançamento",
       "entrega": "Julho de 2029",
-      "precoAPartirDe": 326835,
+      "precoAPartirDe": 343213,
       "unidadesDisponiveis": 32,
       "tipologias": [
         {
           "tipologia": "Studio",
-          "metragem": "34 a 39 m²",
+          "metragem": "39 m²",
           "vendido": false,
-          "valor": 326835,
+          "valor": 343213,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Double suítes",
           "metragem": "41 m²",
-          "vendido": false,
-          "valor": 415930,
-          "valorTipo": "a partir de"
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
         },
         {
           "tipologia": "Townhouse 1 quarto",
@@ -1631,21 +1638,21 @@
       "endereco": "Avenida 8, 115 – Cidade Arte, Barra Olímpica, Rio de Janeiro",
       "status": "Lançamento",
       "entrega": "Dezembro de 2028",
-      "precoAPartirDe": 385245,
+      "precoAPartirDe": 385550,
       "unidadesDisponiveis": 40,
       "tipologias": [
         {
           "tipologia": "Studio",
           "metragem": "34 a 39 m²",
           "vendido": false,
-          "valor": 385245,
+          "valor": 385550,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Double suítes",
           "metragem": "41 a 50 m²",
           "vendido": false,
-          "valor": 455510,
+          "valor": 495664,
           "valorTipo": "a partir de"
         },
         {
@@ -1657,9 +1664,9 @@
         },
         {
           "tipologia": "Up garden double suítes",
-          "metragem": "61 a 82 m²",
+          "metragem": "82 m²",
           "vendido": false,
-          "valor": 572160,
+          "valor": 653950,
           "valorTipo": "a partir de"
         },
         {
@@ -1695,21 +1702,21 @@
       "endereco": "Av. Salvador Allende – Barra Olímpica, Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Julho de 2027",
-      "precoAPartirDe": 429760,
+      "precoAPartirDe": 457830,
       "unidadesDisponiveis": 14,
       "tipologias": [
         {
           "tipologia": "2 quartos com suíte",
-          "metragem": "54 a 56 m²",
+          "metragem": "56 m²",
           "vendido": false,
-          "valor": 429760,
+          "valor": 457830,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "3 quartos com suíte",
           "metragem": "61 a 119 m²",
           "vendido": false,
-          "valor": 471725,
+          "valor": 466837,
           "valorTipo": "a partir de"
         }
       ],
@@ -1746,21 +1753,21 @@
       "endereco": "Avenida Antônio Gallotti, 2.4 SE – Cidade Arte, Barra Olímpica, Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Maio de 2028",
-      "precoAPartirDe": 514920,
+      "precoAPartirDe": 636968,
       "unidadesDisponiveis": 30,
       "tipologias": [
         {
           "tipologia": "2 quartos com suíte",
           "metragem": "60 a 61 m²",
-          "vendido": false,
-          "valor": 514920,
-          "valorTipo": "a partir de"
+          "vendido": true,
+          "valor": null,
+          "valorTipo": "100% vendido"
         },
         {
           "tipologia": "3 quartos com suíte",
           "metragem": "74 m²",
           "vendido": false,
-          "valor": 717260,
+          "valor": 636968,
           "valorTipo": "a partir de"
         },
         {
@@ -1779,23 +1786,23 @@
         },
         {
           "tipologia": "Townhouse 4 quartos com jirau",
-          "metragem": "126 a 144 m²",
+          "metragem": "130 a 144 m²",
           "vendido": false,
-          "valor": 998296,
+          "valor": 1039310,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Cobertura duplex 2 quartos",
           "metragem": "120 m²",
           "vendido": false,
-          "valor": 1207660,
+          "valor": 1020218,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "Cobertura duplex 3 quartos",
           "metragem": "145 m²",
           "vendido": false,
-          "valor": 1396790,
+          "valor": 1241259,
           "valorTipo": "a partir de"
         },
         {
@@ -1839,21 +1846,21 @@
       "endereco": "Avenida das Américas, 1300 – Barra da Tijuca, Rio de Janeiro",
       "status": "Em obras",
       "entrega": "Setembro de 2028",
-      "precoAPartirDe": 1242800,
+      "precoAPartirDe": 1309900,
       "unidadesDisponiveis": 217,
       "tipologias": [
         {
           "tipologia": "2 quartos",
-          "metragem": "67 a 82 m²",
+          "metragem": "73 a 81 m²",
           "vendido": false,
-          "valor": 1242800,
+          "valor": 1309900,
           "valorTipo": "a partir de"
         },
         {
           "tipologia": "3 quartos",
-          "metragem": "98 a 135 m²",
+          "metragem": "98 a 123 m²",
           "vendido": false,
-          "valor": 1864000,
+          "valor": 1834600,
           "valorTipo": "a partir de"
         },
         {

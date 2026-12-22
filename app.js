@@ -116,9 +116,12 @@
     else if (h === "momento-planta") { state.planta = true; }
   }
 
+  // empreendimento sem nenhuma unidade disponível: "status": "vendido" no data.js
+  const esgotado = (e) => e.status === "vendido";
   const momentoOk = (e, id) => id === "pronto" ? e.status === "pronto" : id === "planta" ? (e.status === "obras" || e.status === "lancamento") : false;
   const statusTxt = (e) => {
     const ent = (e.entrega || "").replace(/^(Janeiro|Fevereiro|Março|Abril|Maio|Junho|Julho|Agosto|Setembro|Outubro|Novembro|Dezembro|A confirmar)/, (m) => m.toLowerCase());
+    if (esgotado(e)) return "100% vendido";
     if (e.status === "pronto") return "Pronto para morar";
     if (e.status === "obras") return "Em obras · entrega " + ent;
     if (e.status === "lancamento") return "Lançamento · entrega " + ent;
@@ -330,7 +333,7 @@
       <article class="card">
         <a class="card-media" href="#${e.slug}" tabindex="-1" aria-hidden="true">
           <span class="media-clip">${imgMini(e.capa, 'class="card-img" alt="" loading="lazy" decoding="async"')}</span>
-          <span class="price-pill">${de != null ? `${temFiltro() ? "Na sua busca, a partir de" : "A partir de"} <b>${brl(de)}</b>` : "Valores sob consulta"}</span>
+          <span class="price-pill">${de != null ? `${temFiltro() ? "Na sua busca, a partir de" : "A partir de"} <b>${brl(de)}</b>` : esgotado(e) ? "100% vendido" : "Valores sob consulta"}</span>
           <div class="card-over"><h3>${esc(e.nome)}</h3><span>${esc(e.assinatura)}</span></div>
           <div class="thumbs">${thumbsDe(e).map((g) => `<div class="thumb">${imgMini(g.src, 'alt="" loading="lazy" decoding="async"')}</div>`).join("")}</div>
         </a>
@@ -408,10 +411,10 @@
           <h1>${esc(e.nome)} <span>${esc(e.assinatura)}</span></h1>
           <p class="e-claim">${esc(p.titulo || e.chamada)}</p>
           <div class="e-hero-row">
-            <div class="e-price"><small>${minPreco(e) == null ? "Valores" : "Unidades a partir de"}</small><b>${minPreco(e) == null ? "Sob consulta" : brl(minPreco(e))}</b><small>${esc(tipos)}</small></div>
+            <div class="e-price"><small>${esgotado(e) ? "Unidades" : minPreco(e) == null ? "Valores" : "Unidades a partir de"}</small><b>${esgotado(e) ? "100% vendido" : minPreco(e) == null ? "Sob consulta" : brl(minPreco(e))}</b><small>${esc(tipos)}</small></div>
             <div class="e-hero-cta">
-              <button class="btn e-btn-acc" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela e plantas</button>
-              <button class="btn btn-wa" type="button" data-lead="${e.slug}">Consultar unidades</button>
+              <button class="btn e-btn-acc" type="button" data-lead="${e.slug}" data-tipo="${esgotado(e) ? "Lista de espera" : "Tabela de preços"}">${esgotado(e) ? "Entrar na lista de espera" : "Receber tabela e plantas"}</button>
+              <button class="btn btn-wa" type="button" data-lead="${e.slug}">${esgotado(e) ? "Falar com consultor" : "Consultar unidades"}</button>
             </div>
           </div>
           ${p.escassez ? `<p class="e-scarcity"><span class="dot"></span>${esc(p.escassez)}</p>` : ""}
@@ -449,7 +452,7 @@
       <section class="wrap e-section" id="precos">
         <div class="e-head">
           <span class="e-kicker">Plantas e valores</span>
-          <h2>${minPreco(e) == null ? "Valores sob consulta" : minPreco(e) === maxPreco(e) ? "A partir de " + brl(minPreco(e)) : "De " + brl(minPreco(e)) + " a " + brl(maxPreco(e))}</h2>
+          <h2>${esgotado(e) ? "100% vendido" : minPreco(e) == null ? "Valores sob consulta" : minPreco(e) === maxPreco(e) ? "A partir de " + brl(minPreco(e)) : "De " + brl(minPreco(e)) + " a " + brl(maxPreco(e))}</h2>
         </div>
         <div class="e-plans">${e.unidades.map((u) => `
           <article class="e-plan${u.vendido ? " is-sold" : ""}">
@@ -461,7 +464,7 @@
           </article>`).join("")}
         </div>
         <!-- lista de unidades disponíveis removida das páginas (pedido de 14/12/2026) -->
-        ${p.urgencia ? `<div class="e-urgency"><div><b>Atenção</b><p>${esc(p.urgencia)}</p></div><button class="btn e-btn-dark" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Garantir condição atual</button></div>` : ""}
+        ${p.urgencia ? `<div class="e-urgency"><div><b>Atenção</b><p>${esc(p.urgencia)}</p></div><button class="btn e-btn-dark" type="button" data-lead="${e.slug}" data-tipo="${esgotado(e) ? "Lista de espera" : "Tabela de preços"}">${esgotado(e) ? "Entrar na lista de espera" : "Garantir condição atual"}</button></div>` : ""}
         <p class="note">Valores de referência, sujeitos a disponibilidade e alteração sem aviso.</p>
       </section>
 
@@ -515,8 +518,8 @@
           <span class="e-kicker e-kicker-light">Não fique de fora</span>
           <h2>${esc(p.fomo || "Fale com um consultor e garanta a sua unidade.")}</h2>
           <div class="e-hero-cta">
-            <button class="btn e-btn-acc" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela e plantas</button>
-            <button class="btn btn-wa" type="button" data-lead="${e.slug}">Consultar unidades</button>
+            <button class="btn e-btn-acc" type="button" data-lead="${e.slug}" data-tipo="${esgotado(e) ? "Lista de espera" : "Tabela de preços"}">${esgotado(e) ? "Entrar na lista de espera" : "Receber tabela e plantas"}</button>
+            <button class="btn btn-wa" type="button" data-lead="${e.slug}">${esgotado(e) ? "Falar com consultor" : "Consultar unidades"}</button>
           </div>
           <p class="e-final-small">Realização: ${esc(e.incorporadora)}</p>
         </div>
