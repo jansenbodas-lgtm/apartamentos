@@ -4238,7 +4238,8 @@ window.EMPREENDIMENTOS = [
       "fomo": "Terrenos deste tamanho de frente para o mar da Barra não existem mais. É uma oportunidade única.",
       "local": "Na Av. Lúcio Costa, 4.900, entre os Postos 6 e 7, de frente para a Praia da Barra da Tijuca, em um dos trechos mais nobres da orla."
     },
-    "capa": "img/e/riio/capa.webp",
+    "capa": "img/e/riio/20.webp",
+    "capaPos": "30% 50%",
     "plantas": [
       {
         "src": "img/e/riio/planta-0.webp",
@@ -4262,6 +4263,11 @@ window.EMPREENDIMENTOS = [
       }
     ],
     "galeria": [
+      {
+        "src": "img/e/riio/capa.webp",
+        "legenda": "Edifícios vistos da Praia da Barra",
+        "cat": "fachada"
+      },
       {
         "src": "img/e/riio/00.webp",
         "legenda": "Fachada lateral",
