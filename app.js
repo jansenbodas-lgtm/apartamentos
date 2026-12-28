@@ -367,8 +367,13 @@
   const SEM_DISP = true; // não exibir unidades disponíveis nas páginas dos empreendimentos
   // estilo do book (por empreendimento): fontes carregadas só quando a página pede; vale também para a barra do celular e o formulário
   const FONTES_BOOK = { riio: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" };
+  let heroObs = null;
+  const COR_BARRA = { riio: "#E3D5BC" };
   function estiloBook(nome) {
     document.body.dataset.estilo = nome || "";
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) { if (!meta.dataset.padrao) meta.dataset.padrao = meta.content; meta.content = (nome && COR_BARRA[nome]) || meta.dataset.padrao; }
+    if (!nome) document.body.classList.remove("hero-visivel");
     const href = nome && FONTES_BOOK[nome];
     if (href && !document.querySelector(`link[data-fonte="${nome}"]`)) {
       const l = document.createElement("link"); l.rel = "stylesheet"; l.href = href; l.dataset.fonte = nome; document.head.appendChild(l);
@@ -544,6 +549,13 @@
       </div>
       <div class="mobile-cta"><button class="btn btn-wa btn-block" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela e unidades disponíveis</button></div>`;
     document.body.classList.add("has-mobile-cta");
+    // barra fixa do celular some enquanto a primeira dobra está na tela (o botão da capa já faz o mesmo)
+    if (heroObs) heroObs.disconnect();
+    document.body.classList.add("hero-visivel");
+    if ("IntersectionObserver" in window) {
+      heroObs = new IntersectionObserver(([x]) => document.body.classList.toggle("hero-visivel", x.isIntersecting), { threshold: 0.15 });
+      heroObs.observe(app.querySelector(".e-hero"));
+    }
     bindLeadButtons();
     setupCarousel(fotos);
     const showDisp = (k) => { const b = $("#dispBox"); if (!b || !dispOpts[k]) return; b.innerHTML = dispHTML(dispOpts[k].t); bindLeadButtons(b); };
