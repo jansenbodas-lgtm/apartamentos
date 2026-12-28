@@ -4246,7 +4246,7 @@ window.EMPREENDIMENTOS = [
         }
       ],
       "escassez": "São apenas 132 unidades na orla, e a penthouse de 1.042 m² é a única de 6 suítes do projeto.",
-      "urgencia": "Tabela de outubro de 2026: 10% de ato, 22% em 33 mensais, parcela única e 2 anuais até as chaves e 65% no financiamento, em outubro de 2029.",
+      "urgencia": "Condição de pagamento: 10% de ato, 22% em mensais, parcela única e 2 anuais até as chaves e 65% no financiamento na entrega, em outubro de 2029. Quanto antes a compra, mais mensais para diluir os 22%.",
       "fomo": "Terrenos deste tamanho de frente para o mar da Barra não existem mais. É uma oportunidade única.",
       "local": "Na Av. Lúcio Costa, 4.900, entre os Postos 6 e 7, de frente para a Praia da Barra da Tijuca, em um dos trechos mais nobres da orla."
     },
