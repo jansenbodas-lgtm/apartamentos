@@ -709,6 +709,55 @@ footer .jbi{color:var(--muted)}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .emp .e-btn-dark{background:var(--e-acc);color:color-mix(in srgb,var(--e-dark) 55%,#000);border-color:transparent}}
 :root[data-theme="dark"] .emp .e-btn-dark{background:var(--e-acc);color:color-mix(in srgb,var(--e-dark) 55%,#000);border-color:transparent}
 #fotos,#plantas,#precos,#lazer,#localizacao{scroll-margin-top:76px}
+
+/* ===== Estilo do book: Riio by Piero Lissoni (Tegra) =====
+   Book: azul-marinho #173552, areia e dourado, títulos em serifada fina (Portrait → Cormorant Garamond),
+   texto em sans geométrica (TT Norms → Jost), seções numeradas "IT | PT", cantos retos e muito respiro. */
+body[data-estilo="riio"]{--f-display:"Cormorant Garamond",Georgia,"Times New Roman",serif;--f-body:"Jost","Segoe UI",system-ui,sans-serif;--rb-navy:#173552;--rb-sand:#E3D5BC;--rb-gold:#B8955A;--r:0;--r-sm:0;font-variant-numeric:lining-nums}
+:root:not([data-theme="dark"]) body[data-estilo="riio"]{--lagoon:#173552;--lagoon-ink:#F7F4EE;--bg:#F7F4EE;--surface:#FFFFFF;--surface-2:#EFE9DE;--ink:#173552;--muted:#5A6878;--line:#DDD5C6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) body[data-estilo="riio"]{--lagoon:#E3D5BC;--lagoon-ink:#173552;--bg:#0E1B2A;--surface:#132438;--surface-2:#1A2E45;--ink:#EDE6D8;--muted:#A9B4C0;--line:#26405C}}
+:root[data-theme="dark"] body[data-estilo="riio"]{--lagoon:#E3D5BC;--lagoon-ink:#173552;--bg:#0E1B2A;--surface:#132438;--surface-2:#1A2E45;--ink:#EDE6D8;--muted:#A9B4C0;--line:#26405C}
+body[data-estilo="riio"] h1,body[data-estilo="riio"] h2,body[data-estilo="riio"] h3{font-weight:400;letter-spacing:0}
+body[data-estilo="riio"] b,body[data-estilo="riio"] strong{font-weight:500}
+body[data-estilo="riio"] .btn{border-radius:0;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem;padding:14px 22px}
+body[data-estilo="riio"] .btn-wa,body[data-estilo="riio"] .emp .e-btn-dark{background:var(--rb-navy);color:#F7F4EE;border:1px solid var(--rb-navy)}
+body[data-estilo="riio"] .emp .e-btn-acc{background:var(--rb-sand);color:var(--rb-navy);box-shadow:none}
+body[data-estilo="riio"] .e-hero .btn-wa,body[data-estilo="riio"] .e-final .btn-wa{background:transparent;color:#F7F4EE;border:1px solid rgba(247,244,238,.7)}
+body[data-estilo="riio"] .emp .btn-ghost{border:1px solid var(--ink);color:var(--ink)}
+body[data-estilo="riio"] .emp *:not(img){border-radius:0!important}
+body[data-estilo="riio"] .e-hero::after{background:linear-gradient(90deg,rgba(15,30,48,.72) 0%,rgba(15,30,48,.45) 45%,rgba(15,30,48,0) 75%),linear-gradient(180deg,rgba(15,30,48,.35) 0%,rgba(15,30,48,0) 22%,rgba(15,30,48,0) 45%,rgba(15,30,48,.8) 100%)}
+@media (max-width:700px){body[data-estilo="riio"] .e-hero::after{background:linear-gradient(180deg,rgba(15,30,48,.45) 0%,rgba(15,30,48,.55) 40%,rgba(15,30,48,.85) 100%)}}
+body[data-estilo="riio"] .e-hero h1{font-family:"Jost",var(--f-body);font-weight:300;text-transform:uppercase;letter-spacing:.32em;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1}
+body[data-estilo="riio"] .e-hero h1 span{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;text-transform:none;letter-spacing:.02em;font-size:.48em;color:var(--rb-sand);margin-top:14px}
+body[data-estilo="riio"] .e-claim{font-style:italic;font-weight:400;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+body[data-estilo="riio"] .e-price b{font-weight:400}
+body[data-estilo="riio"] .e-eyebrow,body[data-estilo="riio"] .e-back,body[data-estilo="riio"] .e-status,body[data-estilo="riio"] .e-scarcity{font-weight:400;letter-spacing:.06em}
+body[data-estilo="riio"] .e-status.st-lancamento{background:var(--rb-navy);border:1px solid rgba(227,213,188,.5)}
+body[data-estilo="riio"] .e-kicker{font-weight:400;letter-spacing:.06em;text-transform:none;font-size:.82rem;color:var(--ink)}
+body[data-estilo="riio"] .e-kicker::before{width:40px;height:1px;background:var(--rb-gold)}
+body[data-estilo="riio"] .e-kicker-light{color:var(--rb-sand)}
+body[data-estilo="riio"] .e-head h2,body[data-estilo="riio"] .e-loc-txt h2,body[data-estilo="riio"] .e-final h2{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.15}
+body[data-estilo="riio"] .e-section{padding-block:clamp(64px,9vw,120px)}
+body[data-estilo="riio"] .e-want{border:0;border-top:1px solid var(--rb-gold);background:transparent;padding:22px 0 0}
+body[data-estilo="riio"] .e-want h3{font-size:1.5rem}
+body[data-estilo="riio"] .e-want p{color:var(--ink);opacity:.78}
+body[data-estilo="riio"] .e-plan{border-color:var(--line);box-shadow:none}
+body[data-estilo="riio"] .e-plan h3{font-size:1.45rem}
+body[data-estilo="riio"] .e-plan-type{font-weight:400;letter-spacing:.14em;color:var(--muted)}
+body[data-estilo="riio"] .e-plan-price{font-weight:400;font-size:1.8rem}
+body[data-estilo="riio"] .e-urgency{background:var(--surface-2);border:0;border-left:2px solid var(--rb-gold)}
+body[data-estilo="riio"] .e-urgency b{font-weight:500;color:var(--ink)}
+body[data-estilo="riio"] .e-urgency p{font-weight:400}
+body[data-estilo="riio"] .e-chip{font-weight:400;letter-spacing:.04em}
+body[data-estilo="riio"] .e-lazer li{font-weight:400;background:transparent}
+body[data-estilo="riio"] .e-near b{font-weight:500}
+body[data-estilo="riio"] .e-zoom{font-weight:400}
+body[data-estilo="riio"] .mobile-cta .btn{background:var(--rb-navy);color:#F7F4EE}
+body[data-estilo="riio"] .dialog{border-radius:0}
+body[data-estilo="riio"] .dialog h3{font-weight:400;font-size:1.6rem}
+body[data-estilo="riio"] .lf-opt,body[data-estilo="riio"] .field input,body[data-estilo="riio"] .lf-trust{border-radius:0}
+body[data-estilo="riio"] .lf-opt{font-weight:400}
+body[data-estilo="riio"] .lf-q,body[data-estilo="riio"] .field label{font-weight:500}
 </style>
 <!-- Google Ads (tag do Google AW-10894823435) com conversões otimizadas -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-10894823435"></script>

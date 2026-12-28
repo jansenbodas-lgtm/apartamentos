@@ -365,6 +365,15 @@
   }
 
   const SEM_DISP = true; // não exibir unidades disponíveis nas páginas dos empreendimentos
+  // estilo do book (por empreendimento): fontes carregadas só quando a página pede; vale também para a barra do celular e o formulário
+  const FONTES_BOOK = { riio: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" };
+  function estiloBook(nome) {
+    document.body.dataset.estilo = nome || "";
+    const href = nome && FONTES_BOOK[nome];
+    if (href && !document.querySelector(`link[data-fonte="${nome}"]`)) {
+      const l = document.createElement("link"); l.rel = "stylesheet"; l.href = href; l.dataset.fonte = nome; document.head.appendChild(l);
+    }
+  }
   function renderEmp(e) {
     document.title = e.nome + " " + e.assinatura;
     if (e.soDisp && e.plantas) {
@@ -387,6 +396,8 @@
       </table></div>`;
     };
     const t = e.tema || { escuro: "#0D2A30", acento: "#E9A23B" };
+    const K = (id, padrao) => esc((e.kickers && e.kickers[id]) || padrao);
+    estiloBook(e.estilo);
     const p = e.pitch || {};
     const maps = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.endereco);
     const fotos = [{ src: e.capa, legenda: e.nome + " " + e.assinatura, cat: "lazer" }].concat(e.galeria.filter((g) => g.src !== e.capa))
@@ -398,7 +409,7 @@
     }))].join(", ");
 
     app.innerHTML = `
-      <div class="emp" style="--e-dark:${t.escuro};--e-acc:${t.acento};--e-cor:${e.cor}">
+      <div class="emp${e.estilo ? " estilo-" + esc(e.estilo) : ""}" style="--e-dark:${t.escuro};--e-acc:${t.acento};--e-cor:${e.cor}">
       <section class="e-hero">
         <img class="e-hero-img" src="${esc(e.capa)}" alt="" fetchpriority="high"${e.capaPos ? ` style="object-position:${esc(e.capaPos)}"` : ""}>
         <div class="wrap e-hero-in">
@@ -420,7 +431,7 @@
 
       <section class="wrap e-section">
         <div class="e-head">
-          <span class="e-kicker">Por que morar aqui</span>
+          <span class="e-kicker">${K("porque", "Por que morar aqui")}</span>
           <h2>${esc(e.chamada)}</h2>
         </div>
         <div class="e-wants">${(p.desejos || []).map((d) => `<article class="e-want"><h3>${esc(d.t)}</h3><p>${esc(d.d)}</p></article>`).join("")}</div>
@@ -429,7 +440,7 @@
       <section class="e-gallery-band" id="fotos">
         <div class="wrap e-section">
           <div class="e-head e-head-row">
-            <div><span class="e-kicker e-kicker-light">Galeria</span><h2>Conheça cada espaço</h2></div>
+            <div><span class="e-kicker e-kicker-light">${K("galeria", "Galeria")}</span><h2>Conheça cada espaço</h2></div>
             <div class="e-chips" role="tablist" aria-label="Filtrar fotos">
               <button type="button" class="e-chip" data-cat="" aria-pressed="true">Todas</button>
               ${catsUsadas.map((c) => `<button type="button" class="e-chip" data-cat="${c.id}" aria-pressed="false">${c.label}</button>`).join("")}
@@ -448,7 +459,7 @@
 
       <section class="wrap e-section" id="precos">
         <div class="e-head">
-          <span class="e-kicker">Plantas e valores</span>
+          <span class="e-kicker">${K("precos", "Plantas e valores")}</span>
           <h2>${minPreco(e) == null ? "Valores sob consulta" : minPreco(e) === maxPreco(e) ? "A partir de " + brl(minPreco(e)) : "De " + brl(minPreco(e)) + " a " + brl(maxPreco(e))}</h2>
         </div>
         <div class="e-plans">${e.unidades.map((u) => `
@@ -470,7 +481,7 @@
       <section class="e-plans-band" id="plantas">
         <div class="wrap e-section">
           <div class="e-head e-head-row">
-            <div><span class="e-kicker">Plantas</span><h2>Escolha a planta ideal para você</h2></div>
+            <div><span class="e-kicker">${K("plantas", "Plantas")}</span><h2>Escolha a planta ideal para você</h2></div>
             ${plGrupos.length > 1 ? `<div class="e-chips e-chips-dark" id="plGrupos" role="group" aria-label="Tipos de planta">${plGrupos.map((g, k) => `<button type="button" class="e-chip" data-plg="${k}" aria-pressed="${k === 0}">${esc(g)} <small>${e.plantas.filter((pl) => grupoDe(pl) === g).length}</small></button>`).join("")}</div>` : ""}
           </div>
           <div class="e-chips e-chips-dark pl-opts" id="plTabs" role="group" aria-label="Opções de planta"></div>
@@ -487,7 +498,7 @@
       </section>` : ""}
       ${(e.lazer || []).length ? `<section class="wrap e-section" id="lazer">
         <div class="e-head">
-          <span class="e-kicker">Lazer</span>
+          <span class="e-kicker">${K("lazer", "Lazer")}</span>
           <h2>${e.lazer.length} espaços para viver o condomínio</h2>
         </div>
         <ul class="e-lazer">${e.lazer.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
@@ -497,7 +508,7 @@
         ${e.localFoto ? `<figure class="e-loc-photo"><img src="${esc(e.localFoto)}" alt="Região do ${esc(e.nome)}" loading="lazy"><figcaption>${esc(e.bairro)}</figcaption></figure>` : ""}
         <div class="e-loc">
           <div class="e-loc-txt">
-            <span class="e-kicker">Localização</span>
+            <span class="e-kicker">${K("local", "Localização")}</span>
             <h2>${esc(e.bairro.split(" · ")[0])}</h2>
             <p>${esc(p.local || "")}</p>
             <p class="e-addr">${ICON.pin}<span>${esc(e.endereco)}</span></p>
@@ -512,7 +523,7 @@
 
       <section class="e-final">
         <div class="wrap e-final-in">
-          <span class="e-kicker e-kicker-light">Não fique de fora</span>
+          <span class="e-kicker e-kicker-light">${K("final", "Não fique de fora")}</span>
           <h2>${esc(p.fomo || "Fale com um consultor e garanta a sua unidade.")}</h2>
           <div class="e-hero-cta">
             <button class="btn e-btn-acc" type="button" data-lead="${e.slug}" data-tipo="Tabela de preços">Receber tabela e plantas</button>
@@ -737,6 +748,7 @@
     if (silent) { silent = false; return; }
     const h = currentRoute();
     document.body.classList.remove("has-mobile-cta");
+    estiloBook("");
     closeLead();
     const e = empBySlug(h);
     contarRota(h, e);
