@@ -2906,8 +2906,8 @@ window.EMPREENDIMENTOS = [
       "fomo": "Imóveis novos de frente para o mar na Lúcio Costa praticamente não existem mais. Quando estas unidades forem vendidas, não haverá outras iguais.",
       "local": "Na Av. Lúcio Costa, 4.260, de frente para a Praia da Barra da Tijuca, em um trecho nobre da orla, com comércio, restaurantes e serviços da Barra por perto."
     },
-    "capa": "img/e/cyano/k00.webp",
-    "capaPos": "50% 28%",
+    "capa": "img/e/cyano/k03.webp",
+    "capaPos": "50% 60%",
     "localFoto": "img/e/cyano/local.webp",
     "plantas": [
       {
