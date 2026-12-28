@@ -2859,7 +2859,7 @@ window.EMPREENDIMENTOS = [
     "cor": "#19B5A8",
     "tema": {
       "escuro": "#0B3B3F",
-      "acento": "#1CD4C6"
+      "acento": "#E6D6B8"
     },
     "estilo": "cyano",
     "kickers": {
