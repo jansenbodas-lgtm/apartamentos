@@ -366,11 +366,13 @@
 
   const SEM_DISP = true; // não exibir unidades disponíveis nas páginas dos empreendimentos
   // estilo do book (por empreendimento): fontes carregadas só quando a página pede; vale também para a barra do celular e o formulário
-  const FONTES_BOOK = { riio: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" };
+  const FONTES_BOOK = { riio: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap",
+    cyano: "https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" };
   let heroObs = null;
-  const COR_BARRA = { riio: "#173552" };
+  const COR_BARRA = { riio: "#173552", cyano: "#0B3B3F" };
   function estiloBook(nome) {
     document.body.dataset.estilo = nome || "";
+    document.body.classList.toggle("book", !!nome);
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) { if (!meta.dataset.padrao) meta.dataset.padrao = meta.content; meta.content = (nome && COR_BARRA[nome]) || meta.dataset.padrao; }
     if (!nome) document.body.classList.remove("hero-visivel");
