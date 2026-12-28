@@ -8,6 +8,18 @@
   const DB = window.IMO_DB;
   if (!DB) return;
 
+  // mensais que vão diminuindo com o tempo: "mAte" = mês da última mensal (AAAA-MM).
+  // Conta da compra deste mês: a 1ª mensal vence no mês seguinte e a última em mAte.
+  (function () {
+    const hoje = new Date(), base = hoje.getFullYear() * 12 + hoje.getMonth();
+    (DB.P || []).forEach((p) => {
+      const f = p.flow; if (!f || !f.mAte) return;
+      const [a, mm] = f.mAte.split("-").map(Number);
+      f.m = Math.max(1, a * 12 + (mm - 1) - base);
+      f.lbl = f.lbl.replace("{m}", f.m);
+    });
+  })();
+
   // id da tabela -> página do empreendimento neste site
   const PAGINA = {
     "orygem": "orygem", "concept": "concept", "latitud": "latitud", "we-barra": "we-barra-living",
