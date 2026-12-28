@@ -428,6 +428,15 @@
           ${p.escassez ? `<p class="e-scarcity"><span class="dot"></span>${esc(p.escassez)}</p>` : ""}
         </div>
       </section>
+      ${e.manifesto ? `<section class="e-manifesto"><div class="wrap"><blockquote><p>${esc(e.manifesto.frase)}</p>${e.manifesto.autor ? `<cite>${esc(e.manifesto.autor)}</cite>` : ""}</blockquote></div></section>` : ""}
+      ${e.arquiteto ? `<section class="wrap e-section e-arq">
+        ${e.arquiteto.foto ? `<figure class="e-arq-foto"><img src="${esc(e.arquiteto.foto)}" alt="${esc(e.arquiteto.legenda || "")}" loading="lazy"></figure>` : ""}
+        <div class="e-head">
+          <span class="e-kicker">${K("arquiteto", "Arquitetura")}</span>
+          <h2>${esc(e.arquiteto.titulo)}</h2>
+          <p class="e-arq-txt">${esc(e.arquiteto.texto)}</p>
+        </div>
+      </section>` : ""}
 
       <section class="wrap e-section">
         <div class="e-head">
@@ -521,7 +530,7 @@
         </div>
       </section>
 
-      <section class="e-final">
+      <section class="e-final${e.fundoFinal ? " tem-fundo" : ""}"${e.fundoFinal ? ` style="--e-final-img:url('${esc(e.fundoFinal)}')"` : ""}>
         <div class="wrap e-final-in">
           <span class="e-kicker e-kicker-light">${K("final", "Não fique de fora")}</span>
           <h2>${esc(p.fomo || "Fale com um consultor e garanta a sua unidade.")}</h2>

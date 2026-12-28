@@ -4207,14 +4207,26 @@ window.EMPREENDIMENTOS = [
     },
     "estilo": "riio",
     "kickers": {
-      "porque": "01. IL PROGETTO | O Projeto",
-      "galeria": "02. GALLERIA | Galeria",
-      "precos": "03. RESIDENZE | Plantas e valores",
-      "plantas": "04. PLANIMETRIE | Plantas",
-      "lazer": "05. UN RESORT RESIDENZIALE | Lazer",
-      "local": "06. POSIZIONE | Localização",
-      "final": "07. L'INCONTRO | O Encontro"
+      "arquiteto": "01. PIERO LISSONI | O Arquiteto",
+      "porque": "02. IL PROGETTO | O Projeto",
+      "galeria": "03. GALLERIA | Galeria",
+      "precos": "04. RESIDENZE | Plantas e valores",
+      "plantas": "05. PLANIMETRIE | Plantas",
+      "lazer": "06. UN RESORT RESIDENZIALE | Lazer",
+      "local": "07. POSIZIONE | Localização",
+      "final": "08. L'INCONTRO | O Encontro"
     },
+    "manifesto": {
+      "frase": "O encontro icônico entre a elegância italiana e a vivacidade brasileira.",
+      "autor": "Tegra + Lissoni"
+    },
+    "arquiteto": {
+      "titulo": "Um dos mestres do design contemporâneo.",
+      "texto": "Arquiteto, diretor de arte e designer, Piero Lissoni desenvolve há mais de 30 anos projetos de arquitetura, paisagismo, interiores e design ao redor do mundo. É diretor de arte de marcas como Boffi, Living Divani e Sanlorenzo, e recebeu o Prêmio de Carreira Compasso d’Oro, o Good Design Award e o Red Dot Award.",
+      "foto": "img/e/riio/lissoni.webp",
+      "legenda": "Piero Lissoni"
+    },
+    "fundoFinal": "img/e/riio/00.webp",
     "chamada": "Apartamentos de 4 e 5 suítes de 262 a 507 m² e penthouses de até 1.042 m², de frente para o mar, com projeto de Piero Lissoni. A partir de R$ 7,8 milhões.",
     "descricao": "Nove edifícios baixos (Sole, Mare, Brezza, Freschezza, Aria, Orlo, Luce, Alba e Acqua) em um terreno de 30 mil m² na Av. Lúcio Costa, 4.900, entre os Postos 6 e 7. São 132 unidades: apartamentos de 4 e 5 suítes de 262 a 507 m² e penthouses de 5 e 6 suítes de 524 a 1.042 m². Arquitetura, interiores e design Lissoni & Partners, paisagismo Benedito Abbud e academia operada pela Cia Athletica. Realização Tegra.",
     "pitch": {
