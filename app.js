@@ -368,7 +368,7 @@
   // estilo do book (por empreendimento): fontes carregadas só quando a página pede; vale também para a barra do celular e o formulário
   const FONTES_BOOK = { riio: "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" };
   let heroObs = null;
-  const COR_BARRA = { riio: "#E3D5BC" };
+  const COR_BARRA = { riio: "#173552" };
   function estiloBook(nome) {
     document.body.dataset.estilo = nome || "";
     const meta = document.querySelector('meta[name="theme-color"]');
