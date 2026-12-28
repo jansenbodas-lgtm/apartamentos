@@ -2858,13 +2858,35 @@ window.EMPREENDIMENTOS = [
     "endereco": "Av. Lúcio Costa, 4.260 – Barra da Tijuca, Rio de Janeiro",
     "cor": "#19B5A8",
     "tema": {
-      "escuro": "#0E4448",
-      "acento": "#7EE3D6"
+      "escuro": "#0B3B3F",
+      "acento": "#1CD4C6"
     },
+    "estilo": "cyano",
+    "kickers": {
+      "arquiteto": "Dois arquitetos de renome",
+      "porque": "Mansões suspensas · De frente para o mar",
+      "galeria": "Não diga nada, apenas admire",
+      "precos": "Plantas e valores",
+      "plantas": "Plantas",
+      "lazer": "Até a área comum é incomum",
+      "local": "Av. Lúcio Costa, 4.260 · Posto 6",
+      "final": "Apenas inédito. E incomparável."
+    },
+    "manifesto": {
+      "frase": "Apenas mais para quem achava que já tinha tudo.",
+      "autor": "Cyano Exclusive Residences"
+    },
+    "arquiteto": {
+      "titulo": "Apenas tudo que há de inovação e sofisticação. E em dobro.",
+      "texto": "Alexandre Feu assina arquitetura, fachada, interiores e paisagismo, e Casé Lima, a arquitetura. O projeto traz a praia da Barra para dentro do condomínio: espelhos d’água e piscinas fluentes entre os prédios, com cores e materiais que dão continuidade à areia e ao mar.",
+      "foto": "img/e/cyano/h01.webp",
+      "legenda": "Detalhe da fachada do Cyano"
+    },
+    "fundoFinal": "img/e/cyano/06.webp",
     "chamada": "Mansões suspensas de frente para o mar: 4 e 6 suítes de 286 a 871 m² e coberturas lineares de até 889 m², prontas para morar.",
     "descricao": "Apenas 45 unidades em três edifícios baixos de cinco andares (Mare, Sabbia e Cielo), na Av. Lúcio Costa, de frente para a Praia da Barra. São 40 apartamentos e 5 coberturas lineares, todos voltados para o mar, com varanda gourmet, acesso exclusivo por edifício e box privativo na garagem em parte das unidades. Lazer com piscina de raia de 25 m, piscina climatizada, spa, wine bar e fitness. Realização Gafisa e desenvolvimento Calçada.",
     "pitch": {
-      "titulo": "Admire. Respire. Inspire-se.",
+      "titulo": "Apenas 45 mansões suspensas de frente para o mar.",
       "desejos": [
         {
           "t": "De frente para o mar",
@@ -2917,11 +2939,6 @@ window.EMPREENDIMENTOS = [
       {
         "src": "img/e/cyano/k00.webp",
         "legenda": "Fachada na Av. Lúcio Costa, 4.260",
-        "cat": "fachada"
-      },
-      {
-        "src": "img/e/cyano/capa.webp",
-        "legenda": "Edifícios voltados para o mar",
         "cat": "fachada"
       },
       {
